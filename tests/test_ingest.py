@@ -47,6 +47,35 @@ def test_top_ids_fall_back_to_catalog_order(monkeypatch):
     assert ingest.fetch_top_ids(2, catalog) == [84, 1342]
 
 
+def test_short_gutendex_listing_is_topped_up_from_the_catalog(monkeypatch):
+    class Page:
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return {"results": [{"id": 1342}, {"id": 11}], "next": "https://gutendex.com/books/?page=2"}
+
+    pages = iter([Page()])
+
+    def get(url, timeout):
+        try:
+            return next(pages)
+        except StopIteration:
+            raise requests.ConnectionError("read timed out")
+
+    monkeypatch.setattr(ingest.SESSION, "get", get)
+    monkeypatch.setattr(ingest.time, "sleep", lambda seconds: None)
+    catalog = {"books": {"84": {}, "1342": {}, "2701": {}, "98": {}}}
+    assert ingest.fetch_top_ids(4, catalog) == [1342, 11, 84, 2701]
+
+
+def test_untitled_built_books_are_listed_for_a_metadata_refresh(tree):
+    write_built(tree, 105)
+    write_built(tree, 84)
+    catalog = {"books": {"105": {"id": 105}, "84": {"id": 84, "title": "Frankenstein"}, "36": {"id": 36}}}
+    assert ingest.untitled_built_ids(catalog) == [105]
+
+
 def test_top_ids_exit_when_no_source_has_titles(monkeypatch):
     monkeypatch.setattr(ingest.SESSION, "get", forbidden)
     with pytest.raises(SystemExit):
