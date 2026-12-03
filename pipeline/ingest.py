@@ -304,7 +304,8 @@ def main():
         book_ids = args.ids
     else:
         book_ids = fetch_top_ids(args.limit, catalog)
-        book_ids += [i for i in untitled_built_ids(catalog) if i not in set(book_ids)]
+        untitled = untitled_built_ids(catalog)
+        book_ids = untitled + [i for i in book_ids if i not in set(untitled)]
 
     map_version = get_map_version()
     deadline = time.monotonic() + args.time_budget * 60 if args.time_budget else None

@@ -76,6 +76,22 @@ def test_untitled_built_books_are_listed_for_a_metadata_refresh(tree):
     assert ingest.untitled_built_ids(catalog) == [105]
 
 
+def test_untitled_built_books_go_first_and_only_once(tree, monkeypatch):
+    write_built(tree, 105)
+    write_built(tree, 11)
+    catalog_path = tree / "data" / "gutenberg-catalog.json"
+    catalog_path.write_text(json.dumps({"books": {"84": {"id": 84, "title": "Frankenstein"}, "11": {"id": 11}, "105": {"id": 105}}}))
+    monkeypatch.setattr(ingest, "CATALOG_PATH", catalog_path)
+    monkeypatch.setattr(built, "MAP_PATH", tree / "antonym-map.json")
+    monkeypatch.setattr(ingest, "fetch_top_ids", lambda limit, catalog: [84, 11])
+    monkeypatch.setattr(ingest.time, "sleep", lambda seconds: None)
+    visited = []
+    monkeypatch.setattr(ingest, "ingest_book", lambda book_id, *args, **kwargs: visited.append(book_id))
+    monkeypatch.setattr("sys.argv", ["ingest.py"])
+    ingest.main()
+    assert visited == [11, 105, 84]
+
+
 def test_top_ids_exit_when_no_source_has_titles(monkeypatch):
     monkeypatch.setattr(ingest.SESSION, "get", forbidden)
     with pytest.raises(SystemExit):
