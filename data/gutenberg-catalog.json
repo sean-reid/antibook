@@ -1,15 +1,28 @@
 {
   "_meta": {
-    "last_updated": "2026-11-29T14:24:39.847296+00:00",
-    "total_titles": 1238
+    "last_updated": "2026-12-03T02:04:58.500291+00:00",
+    "total_titles": 1240
   },
   "books": {
     "84": {
       "id": 84,
       "word_count": 75042,
       "raw_path": "data/raw/84.txt",
-      "ingested_at": "2026-11-22T12:22:22.716995+00:00",
-      "stripped_path": "data/raw/84_stripped.txt"
+      "ingested_at": "2026-12-03T02:03:14.177246+00:00",
+      "stripped_path": "data/raw/84_stripped.txt",
+      "title": "Frankenstein; or, The modern Prometheus",
+      "author": "Shelley, Mary Wollstonecraft",
+      "language": "en",
+      "subjects": [
+        "Science fiction",
+        "Horror tales",
+        "Gothic fiction",
+        "Scientists -- Fiction",
+        "Monsters -- Fiction",
+        "Frankenstein, Victor (Fictitious character) -- Fiction",
+        "Frankenstein's monster (Fictitious character) -- Fiction",
+        "PR"
+      ]
     },
     "33170": {
       "id": 33170,
@@ -44,22 +57,66 @@
       "id": 1342,
       "word_count": 127360,
       "raw_path": "data/raw/1342.txt",
-      "ingested_at": "2026-11-22T12:22:18.164254+00:00",
-      "stripped_path": "data/raw/1342_stripped.txt"
+      "ingested_at": "2026-12-03T02:03:12.698127+00:00",
+      "stripped_path": "data/raw/1342_stripped.txt",
+      "title": "Pride and Prejudice",
+      "author": "Austen, Jane",
+      "language": "en",
+      "subjects": [
+        "England -- Fiction",
+        "Young women -- Fiction",
+        "Love stories",
+        "Sisters -- Fiction",
+        "Domestic fiction",
+        "Courtship -- Fiction",
+        "Social classes -- Fiction",
+        "PR"
+      ]
     },
     "2701": {
       "id": 2701,
       "word_count": 212796,
       "raw_path": "data/raw/2701.txt",
       "ingested_at": "2026-11-29T13:11:25.389566+00:00",
-      "stripped_path": "data/raw/2701_stripped.txt"
+      "stripped_path": "data/raw/2701_stripped.txt",
+      "title": "Moby Dick; Or, The Whale",
+      "author": "Melville, Herman",
+      "language": "en",
+      "subjects": [
+        "Whaling -- Fiction",
+        "Sea stories",
+        "Psychological fiction",
+        "Ship captains -- Fiction",
+        "Adventure stories",
+        "Mentally ill -- Fiction",
+        "Ahab, Captain (Fictitious character) -- Fiction",
+        "Whales -- Fiction",
+        "Whaling ships -- Fiction",
+        "PS"
+      ]
     },
     "768": {
       "id": 768,
       "word_count": 115945,
       "raw_path": "data/raw/768.txt",
       "ingested_at": "2026-11-29T13:39:12.476468+00:00",
-      "stripped_path": "data/raw/768_stripped.txt"
+      "stripped_path": "data/raw/768_stripped.txt",
+      "title": "Wuthering Heights",
+      "author": "Brontë, Emily",
+      "language": "en",
+      "subjects": [
+        "Revenge -- Fiction",
+        "Psychological fiction",
+        "Rejection (Psychology) -- Fiction",
+        "Love stories",
+        "Domestic fiction",
+        "Yorkshire (England) -- Fiction",
+        "Foundlings -- Fiction",
+        "Rural families -- Fiction",
+        "Heathcliff (Fictitious character : Brontë) -- Fiction",
+        "Triangles (Interpersonal relations) -- Fiction",
+        "PR"
+      ]
     },
     "1513": {
       "id": 1513,
@@ -78,7 +135,7 @@
       ],
       "word_count": 25958,
       "raw_path": "data/raw/1513.txt",
-      "ingested_at": "2026-03-07T06:06:14.188222+00:00",
+      "ingested_at": "2026-12-03T02:03:20.418479+00:00",
       "stripped_path": "data/raw/1513_stripped.txt"
     },
     "11": {
@@ -86,7 +143,18 @@
       "word_count": 26525,
       "raw_path": "data/raw/11.txt",
       "ingested_at": "2026-11-29T13:05:47.877448+00:00",
-      "stripped_path": "data/raw/11_stripped.txt"
+      "stripped_path": "data/raw/11_stripped.txt",
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Carroll, Lewis",
+      "language": "en",
+      "subjects": [
+        "Fantasy fiction",
+        "Children's stories",
+        "Imaginary places -- Juvenile fiction",
+        "Alice (Fictitious character from Carroll) -- Juvenile fiction",
+        "PR",
+        "PZ"
+      ]
     },
     "64317": {
       "id": 64317,
@@ -103,22 +171,49 @@
       ],
       "word_count": 48208,
       "raw_path": "data/raw/64317.txt",
-      "ingested_at": "2026-03-07T06:06:16.904792+00:00",
+      "ingested_at": "2026-12-03T02:03:52.754723+00:00",
       "stripped_path": "data/raw/64317_stripped.txt"
     },
     "43": {
       "id": 43,
       "word_count": 25631,
       "raw_path": "data/raw/43.txt",
-      "ingested_at": "2026-11-22T12:22:46.656139+00:00",
-      "stripped_path": "data/raw/43_stripped.txt"
+      "ingested_at": "2026-12-03T02:03:34.951496+00:00",
+      "stripped_path": "data/raw/43_stripped.txt",
+      "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+      "author": "Stevenson, Robert Louis",
+      "language": "en",
+      "subjects": [
+        "Science fiction",
+        "Horror tales",
+        "London (England) -- Fiction",
+        "Physicians -- Fiction",
+        "Psychological fiction",
+        "Self-experimentation in medicine -- Fiction",
+        "Multiple personality -- Fiction",
+        "PR"
+      ]
     },
     "174": {
       "id": 174,
       "word_count": 78979,
       "raw_path": "data/raw/174.txt",
       "ingested_at": "2026-11-29T13:29:09.039065+00:00",
-      "stripped_path": "data/raw/174_stripped.txt"
+      "stripped_path": "data/raw/174_stripped.txt",
+      "title": "The Picture of Dorian Gray",
+      "author": "Wilde, Oscar",
+      "language": "en",
+      "subjects": [
+        "Didactic fiction",
+        "Supernatural -- Fiction",
+        "Conduct of life -- Fiction",
+        "Portraits -- Fiction",
+        "Great Britain -- History -- Victoria, 1837-1901 -- Fiction",
+        "London (England) -- History -- 1800-1950 -- Fiction",
+        "Appearance (Philosophy) -- Fiction",
+        "Paranormal fiction",
+        "PR"
+      ]
     },
     "2641": {
       "id": 2641,
@@ -135,29 +230,63 @@
       ],
       "word_count": 66599,
       "raw_path": "data/raw/2641.txt",
-      "ingested_at": "2026-03-07T06:06:19.253142+00:00",
+      "ingested_at": "2026-12-03T02:03:48.712298+00:00",
       "stripped_path": "data/raw/2641_stripped.txt"
     },
     "2542": {
       "id": 2542,
       "word_count": 26479,
       "raw_path": "data/raw/2542.txt",
-      "ingested_at": "2026-11-22T12:22:47.860860+00:00",
-      "stripped_path": "data/raw/2542_stripped.txt"
+      "ingested_at": "2026-12-03T02:04:56.427484+00:00",
+      "stripped_path": "data/raw/2542_stripped.txt",
+      "title": "A Doll's House : a play",
+      "author": "Ibsen, Henrik",
+      "language": "en",
+      "subjects": [
+        "Marriage -- Drama",
+        "Man-woman relationships -- Drama",
+        "Norwegian drama -- Translations into English",
+        "Wives -- Drama",
+        "PT"
+      ]
     },
     "100": {
       "id": 100,
       "word_count": 963460,
       "raw_path": "data/raw/100.txt",
-      "ingested_at": "2026-11-22T12:24:03.035186+00:00",
-      "stripped_path": "data/raw/100_stripped.txt"
+      "ingested_at": "2026-12-03T02:03:34.218429+00:00",
+      "stripped_path": "data/raw/100_stripped.txt",
+      "title": "The Complete Works of William Shakespeare",
+      "author": "Shakespeare, William",
+      "language": "en",
+      "subjects": [
+        "English drama -- Early modern and Elizabethan, 1500-1600",
+        "PR"
+      ]
     },
     "1260": {
       "id": 1260,
       "word_count": 185390,
       "raw_path": "data/raw/1260.txt",
       "ingested_at": "2026-11-29T13:40:56.484495+00:00",
-      "stripped_path": "data/raw/1260_stripped.txt"
+      "stripped_path": "data/raw/1260_stripped.txt",
+      "title": "Jane Eyre: An Autobiography",
+      "author": "Brontë, Charlotte",
+      "language": "en",
+      "subjects": [
+        "Orphans -- Fiction",
+        "England -- Fiction",
+        "Young women -- Fiction",
+        "Love stories",
+        "Governesses -- Fiction",
+        "Fathers and daughters -- Fiction",
+        "Mentally ill women -- Fiction",
+        "Charity-schools -- Fiction",
+        "Married people -- Fiction",
+        "Country homes -- Fiction",
+        "Bildungsromans",
+        "PR"
+      ]
     },
     "145": {
       "id": 145,
@@ -177,7 +306,7 @@
       ],
       "word_count": 316381,
       "raw_path": "data/raw/145.txt",
-      "ingested_at": "2026-03-07T06:06:23.779233+00:00",
+      "ingested_at": "2026-12-03T02:03:39.010148+00:00",
       "stripped_path": "data/raw/145_stripped.txt"
     },
     "67979": {
@@ -198,7 +327,7 @@
       ],
       "word_count": 68274,
       "raw_path": "data/raw/67979.txt",
-      "ingested_at": "2026-03-07T06:06:24.558473+00:00",
+      "ingested_at": "2026-12-03T02:03:43.620426+00:00",
       "stripped_path": "data/raw/67979_stripped.txt"
     },
     "37106": {
@@ -221,43 +350,95 @@
       ],
       "word_count": 192557,
       "raw_path": "data/raw/37106.txt",
-      "ingested_at": "2026-03-07T06:06:25.437398+00:00",
+      "ingested_at": "2026-12-03T02:03:51.601944+00:00",
       "stripped_path": "data/raw/37106_stripped.txt"
     },
     "345": {
       "id": 345,
       "word_count": 161321,
       "raw_path": "data/raw/345.txt",
-      "ingested_at": "2026-11-22T12:22:58.172162+00:00",
-      "stripped_path": "data/raw/345_stripped.txt"
+      "ingested_at": "2026-12-03T02:03:22.687008+00:00",
+      "stripped_path": "data/raw/345_stripped.txt",
+      "title": "Dracula",
+      "author": "Stoker, Bram",
+      "language": "en",
+      "subjects": [
+        "Horror tales",
+        "Epistolary fiction",
+        "Gothic fiction",
+        "Vampires -- Fiction",
+        "Dracula, Count (Fictitious character) -- Fiction",
+        "Transylvania (Romania) -- Fiction",
+        "Whitby (England) -- Fiction",
+        "PR"
+      ]
     },
     "2554": {
       "id": 2554,
       "word_count": 203612,
       "raw_path": "data/raw/2554.txt",
-      "ingested_at": "2026-11-22T12:24:14.777375+00:00",
-      "stripped_path": "data/raw/2554_stripped.txt"
+      "ingested_at": "2026-12-03T02:03:45.953603+00:00",
+      "stripped_path": "data/raw/2554_stripped.txt",
+      "title": "Crime and Punishment",
+      "author": "Dostoyevsky, Fyodor",
+      "language": "en",
+      "subjects": [
+        "Detective and mystery stories",
+        "Psychological fiction",
+        "Saint Petersburg (Russia) -- Fiction",
+        "Murder -- Fiction",
+        "Crime -- Psychological aspects -- Fiction",
+        "PG"
+      ]
     },
     "844": {
       "id": 844,
       "word_count": 20714,
       "raw_path": "data/raw/844.txt",
       "ingested_at": "2026-11-29T13:42:54.070744+00:00",
-      "stripped_path": "data/raw/844_stripped.txt"
+      "stripped_path": "data/raw/844_stripped.txt",
+      "title": "The Importance of Being Earnest: A Trivial Comedy for Serious People",
+      "author": "Wilde, Oscar",
+      "language": "en",
+      "subjects": [
+        "Comedy plays",
+        "England -- Drama",
+        "Identity (Psychology) -- Drama",
+        "Foundlings -- Drama",
+        "PR"
+      ]
     },
     "1080": {
       "id": 1080,
       "word_count": 3420,
       "raw_path": "data/raw/1080.txt",
       "ingested_at": "2026-11-29T13:17:22.947875+00:00",
-      "stripped_path": "data/raw/1080_stripped.txt"
+      "stripped_path": "data/raw/1080_stripped.txt",
+      "title": "A Modest Proposal&#13;\nFor preventing the children of poor people in Ireland, from being a burden on their parents or country, and for making them beneficial to the publick",
+      "author": "Swift, Jonathan",
+      "language": "en",
+      "subjects": [
+        "Political satire, English",
+        "Religious satire, English",
+        "Ireland -- Politics and government -- 18th century -- Humor",
+        "PR"
+      ]
     },
     "1661": {
       "id": 1661,
       "word_count": 104506,
       "raw_path": "data/raw/1661.txt",
       "ingested_at": "2026-11-29T13:08:15.910394+00:00",
-      "stripped_path": "data/raw/1661_stripped.txt"
+      "stripped_path": "data/raw/1661_stripped.txt",
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Doyle, Arthur Conan",
+      "language": "en",
+      "subjects": [
+        "Holmes, Sherlock (Fictitious character) -- Fiction",
+        "Private investigators -- England -- Fiction",
+        "Detective and mystery stories, English",
+        "PR"
+      ]
     },
     "5197": {
       "id": 5197,
@@ -271,7 +452,7 @@
       ],
       "word_count": 219572,
       "raw_path": "data/raw/5197.txt",
-      "ingested_at": "2026-03-07T06:06:30.574106+00:00",
+      "ingested_at": "2026-12-03T02:04:42.168428+00:00",
       "stripped_path": "data/raw/5197_stripped.txt"
     },
     "98": {
@@ -279,7 +460,22 @@
       "word_count": 135886,
       "raw_path": "data/raw/98.txt",
       "ingested_at": "2026-11-29T13:09:04.518671+00:00",
-      "stripped_path": "data/raw/98_stripped.txt"
+      "stripped_path": "data/raw/98_stripped.txt",
+      "title": "A Tale of Two Cities",
+      "author": "Dickens, Charles",
+      "language": "en",
+      "subjects": [
+        "Historical fiction",
+        "France -- History -- Revolution, 1789-1799 -- Fiction",
+        "London (England) -- History -- 18th century -- Fiction",
+        "War stories",
+        "Executions and executioners -- Fiction",
+        "French -- England -- London -- Fiction",
+        "Lookalikes -- Fiction",
+        "British -- France -- Paris -- Fiction",
+        "Paris (France) -- History -- 1789-1799 -- Fiction",
+        "PR"
+      ]
     },
     "1259": {
       "id": 1259,
@@ -292,7 +488,7 @@
       ],
       "word_count": 242057,
       "raw_path": "data/raw/1259.txt",
-      "ingested_at": "2026-03-07T06:06:32.293125+00:00",
+      "ingested_at": "2026-12-03T02:04:05.234890+00:00",
       "stripped_path": "data/raw/1259_stripped.txt"
     },
     "76": {
@@ -300,7 +496,24 @@
       "word_count": 111085,
       "raw_path": "data/raw/76.txt",
       "ingested_at": "2026-11-29T13:12:30.600310+00:00",
-      "stripped_path": "data/raw/76_stripped.txt"
+      "stripped_path": "data/raw/76_stripped.txt",
+      "title": "Adventures of Huckleberry Finn",
+      "author": "Twain, Mark",
+      "language": "en",
+      "subjects": [
+        "Humorous stories",
+        "Bildungsromans",
+        "Boys -- Fiction",
+        "Male friendship -- Fiction",
+        "Adventure stories",
+        "Missouri -- Fiction",
+        "Race relations -- Fiction",
+        "Runaway children -- Fiction",
+        "Finn, Huckleberry (Fictitious character) -- Fiction",
+        "Fugitive slaves -- Fiction",
+        "Mississippi River -- Fiction",
+        "PS"
+      ]
     },
     "16389": {
       "id": 16389,
@@ -317,7 +530,7 @@
       ],
       "word_count": 78258,
       "raw_path": "data/raw/16389.txt",
-      "ingested_at": "2026-03-07T06:06:33.939548+00:00",
+      "ingested_at": "2026-12-03T02:04:10.955262+00:00",
       "stripped_path": "data/raw/16389_stripped.txt"
     },
     "6593": {
@@ -336,7 +549,7 @@
       ],
       "word_count": 350588,
       "raw_path": "data/raw/6593.txt",
-      "ingested_at": "2026-03-07T06:06:34.869420+00:00",
+      "ingested_at": "2026-12-03T02:04:26.550887+00:00",
       "stripped_path": "data/raw/6593_stripped.txt"
     },
     "394": {
@@ -355,7 +568,7 @@
       ],
       "word_count": 70985,
       "raw_path": "data/raw/394.txt",
-      "ingested_at": "2026-03-07T06:06:35.652619+00:00",
+      "ingested_at": "2026-12-03T02:04:08.155715+00:00",
       "stripped_path": "data/raw/394_stripped.txt"
     },
     "2160": {
@@ -371,7 +584,7 @@
       ],
       "word_count": 148355,
       "raw_path": "data/raw/2160.txt",
-      "ingested_at": "2026-03-07T06:06:36.520678+00:00",
+      "ingested_at": "2026-12-03T02:04:09.993244+00:00",
       "stripped_path": "data/raw/2160_stripped.txt"
     },
     "6761": {
@@ -386,7 +599,7 @@
       ],
       "word_count": 161655,
       "raw_path": "data/raw/6761.txt",
-      "ingested_at": "2026-03-07T06:06:37.390733+00:00",
+      "ingested_at": "2026-12-03T02:04:28.640192+00:00",
       "stripped_path": "data/raw/6761_stripped.txt"
     },
     "4085": {
@@ -407,7 +620,7 @@
       ],
       "word_count": 190589,
       "raw_path": "data/raw/4085.txt",
-      "ingested_at": "2026-03-07T06:06:38.606446+00:00",
+      "ingested_at": "2026-12-03T02:04:33.598454+00:00",
       "stripped_path": "data/raw/4085_stripped.txt"
     },
     "1184": {
@@ -415,7 +628,20 @@
       "word_count": 460965,
       "raw_path": "data/raw/1184.txt",
       "ingested_at": "2026-11-29T13:35:27.747835+00:00",
-      "stripped_path": "data/raw/1184_stripped.txt"
+      "stripped_path": "data/raw/1184_stripped.txt",
+      "title": "The Count of Monte Cristo",
+      "author": "Dumas, Alexandre",
+      "language": "en",
+      "subjects": [
+        "Historical fiction",
+        "Revenge -- Fiction",
+        "Adventure stories",
+        "Prisoners -- Fiction",
+        "France -- History -- 19th century -- Fiction",
+        "Pirates -- Fiction",
+        "Dantès, Edmond (Fictitious character) -- Fiction",
+        "PQ"
+      ]
     },
     "8492": {
       "id": 8492,
@@ -428,9 +654,9 @@
         "United States -- Social life and customs -- 19th century -- Fiction",
         "PS"
       ],
-      "word_count": 71645,
+      "word_count": 71644,
       "raw_path": "data/raw/8492.txt",
-      "ingested_at": "2026-03-07T06:06:40.328753+00:00",
+      "ingested_at": "2026-12-03T02:04:55.720328+00:00",
       "stripped_path": "data/raw/8492_stripped.txt"
     },
     "1952": {
@@ -438,14 +664,34 @@
       "word_count": 6085,
       "raw_path": "data/raw/1952.txt",
       "ingested_at": "2026-11-29T13:11:27.414070+00:00",
-      "stripped_path": "data/raw/1952_stripped.txt"
+      "stripped_path": "data/raw/1952_stripped.txt",
+      "title": "The Yellow Wallpaper",
+      "author": "Gilman, Charlotte Perkins",
+      "language": "en",
+      "subjects": [
+        "Psychological fiction",
+        "Mentally ill women -- Fiction",
+        "Feminist fiction",
+        "Married women -- Psychology -- Fiction",
+        "Sex role -- Fiction",
+        "PS"
+      ]
     },
     "16328": {
       "id": 16328,
       "word_count": 39170,
       "raw_path": "data/raw/16328.txt",
       "ingested_at": "2026-11-29T13:39:43.701185+00:00",
-      "stripped_path": "data/raw/16328_stripped.txt"
+      "stripped_path": "data/raw/16328_stripped.txt",
+      "title": "Beowulf: An Anglo-Saxon Epic Poem",
+      "author": "Hall, J. Lesslie (John Lesslie)",
+      "language": "en",
+      "subjects": [
+        "Epic poetry, English (Old)",
+        "Monsters -- Poetry",
+        "Dragons -- Poetry",
+        "PR"
+      ]
     },
     "3296": {
       "id": 3296,
@@ -461,7 +707,7 @@
       ],
       "word_count": 111821,
       "raw_path": "data/raw/3296.txt",
-      "ingested_at": "2026-03-07T06:06:42.587456+00:00",
+      "ingested_at": "2026-12-03T02:04:47.114185+00:00",
       "stripped_path": "data/raw/3296_stripped.txt"
     },
     "45": {
@@ -469,28 +715,66 @@
       "word_count": 102501,
       "raw_path": "data/raw/45.txt",
       "ingested_at": "2026-11-29T14:16:21.047219+00:00",
-      "stripped_path": "data/raw/45_stripped.txt"
+      "stripped_path": "data/raw/45_stripped.txt",
+      "title": "Anne of Green Gables",
+      "author": "Montgomery, L. M. (Lucy Maud)",
+      "language": "en",
+      "subjects": [
+        "Orphans -- Fiction",
+        "Islands -- Fiction",
+        "Friendship -- Fiction",
+        "Bildungsromans",
+        "Girls -- Fiction",
+        "Country life -- Prince Edward Island -- Fiction",
+        "Prince Edward Island -- History -- 20th century -- Fiction",
+        "Canada -- History -- 1867-1914 -- Fiction",
+        "Shirley, Anne (Fictitious character) -- Fiction",
+        "PZ"
+      ]
     },
     "3207": {
       "id": 3207,
       "word_count": 213346,
       "raw_path": "data/raw/3207.txt",
-      "ingested_at": "2026-11-22T12:26:46.960210+00:00",
-      "stripped_path": "data/raw/3207_stripped.txt"
+      "ingested_at": "2026-12-03T02:04:13.886501+00:00",
+      "stripped_path": "data/raw/3207_stripped.txt",
+      "title": "Leviathan",
+      "author": "Hobbes, Thomas",
+      "language": "en",
+      "subjects": [
+        "Political science -- Early works to 1800",
+        "State, The -- Early works to 1800",
+        "JC"
+      ]
     },
     "5200": {
       "id": 5200,
       "word_count": 21935,
       "raw_path": "data/raw/5200.txt",
       "ingested_at": "2026-11-29T13:19:27.298741+00:00",
-      "stripped_path": "data/raw/5200_stripped.txt"
+      "stripped_path": "data/raw/5200_stripped.txt",
+      "title": "Metamorphosis",
+      "author": "Kafka, Franz",
+      "language": "en",
+      "subjects": [
+        "Psychological fiction",
+        "Metamorphosis -- Fiction",
+        "PT"
+      ]
     },
     "2591": {
       "id": 2591,
       "word_count": 101111,
       "raw_path": "data/raw/2591.txt",
       "ingested_at": "2026-11-29T13:55:38.988948+00:00",
-      "stripped_path": "data/raw/2591_stripped.txt"
+      "stripped_path": "data/raw/2591_stripped.txt",
+      "title": "Grimms' Fairy Tales",
+      "author": "Grimm, Jacob",
+      "language": "en",
+      "subjects": [
+        "Fairy tales -- Germany",
+        "PT"
+      ]
     },
     "28054": {
       "id": 28054,
@@ -504,9 +788,9 @@
         "Brothers -- Fiction",
         "PG"
       ],
-      "word_count": 350849,
+      "word_count": 350685,
       "raw_path": "data/raw/28054.txt",
-      "ingested_at": "2026-03-07T06:06:47.439562+00:00",
+      "ingested_at": "2026-12-03T02:04:52.597229+00:00",
       "stripped_path": "data/raw/28054_stripped.txt"
     },
     "25344": {
@@ -514,7 +798,24 @@
       "word_count": 83826,
       "raw_path": "data/raw/25344.txt",
       "ingested_at": "2026-11-29T13:37:52.782425+00:00",
-      "stripped_path": "data/raw/25344_stripped.txt"
+      "stripped_path": "data/raw/25344_stripped.txt",
+      "title": "The Scarlet Letter",
+      "author": "Hawthorne, Nathaniel",
+      "language": "en",
+      "subjects": [
+        "Adultery -- Fiction",
+        "Historical fiction",
+        "Revenge -- Fiction",
+        "Psychological fiction",
+        "Married women -- Fiction",
+        "Clergy -- Fiction",
+        "Triangles (Interpersonal relations) -- Fiction",
+        "Illegitimate children -- Fiction",
+        "Women immigrants -- Fiction",
+        "Puritans -- Fiction",
+        "Boston (Mass.) -- History -- Colonial period, ca. 1600-1775 -- Fiction",
+        "PS"
+      ]
     },
     "23": {
       "id": 23,
@@ -530,7 +831,7 @@
       ],
       "word_count": 40750,
       "raw_path": "data/raw/23.txt",
-      "ingested_at": "2026-03-07T06:06:49.038812+00:00",
+      "ingested_at": "2026-12-03T02:04:14.544206+00:00",
       "stripped_path": "data/raw/23_stripped.txt"
     },
     "78116": {
@@ -547,22 +848,61 @@
       "id": 1400,
       "word_count": 184478,
       "raw_path": "data/raw/1400.txt",
-      "ingested_at": "2026-11-22T12:24:08.781573+00:00",
-      "stripped_path": "data/raw/1400_stripped.txt"
+      "ingested_at": "2026-12-03T02:04:31.037208+00:00",
+      "stripped_path": "data/raw/1400_stripped.txt",
+      "title": "Great Expectations",
+      "author": "Dickens, Charles",
+      "language": "en",
+      "subjects": [
+        "Orphans -- Fiction",
+        "England -- Fiction",
+        "Revenge -- Fiction",
+        "Bildungsromans",
+        "Young men -- Fiction",
+        "Man-woman relationships -- Fiction",
+        "Ex-convicts -- Fiction",
+        "Benefactors -- Fiction",
+        "PR"
+      ]
     },
     "1232": {
       "id": 1232,
       "word_count": 49943,
       "raw_path": "data/raw/1232.txt",
       "ingested_at": "2026-11-29T13:46:07.979227+00:00",
-      "stripped_path": "data/raw/1232_stripped.txt"
+      "stripped_path": "data/raw/1232_stripped.txt",
+      "title": "The Prince",
+      "author": "Machiavelli, Niccolò",
+      "language": "en",
+      "subjects": [
+        "State, The -- Early works to 1800",
+        "Political science -- Philosophy -- Early works to 1800",
+        "Political ethics -- Early works to 1800",
+        "JC"
+      ]
     },
     "74": {
       "id": 74,
       "word_count": 70800,
       "raw_path": "data/raw/74.txt",
       "ingested_at": "2026-11-29T13:13:04.454132+00:00",
-      "stripped_path": "data/raw/74_stripped.txt"
+      "stripped_path": "data/raw/74_stripped.txt",
+      "title": "The Adventures of Tom Sawyer, Complete",
+      "author": "Twain, Mark",
+      "language": "en",
+      "subjects": [
+        "Humorous stories",
+        "Bildungsromans",
+        "Boys -- Fiction",
+        "Male friendship -- Fiction",
+        "Adventure stories",
+        "Missouri -- Fiction",
+        "Sawyer, Tom (Fictitious character) -- Fiction",
+        "Child witnesses -- Fiction",
+        "Runaway children -- Fiction",
+        "Mississippi River Valley -- Fiction",
+        "PS"
+      ]
     },
     "27673": {
       "id": 27673,
@@ -597,8 +937,18 @@
       "id": 244,
       "word_count": 43427,
       "raw_path": "data/raw/244.txt",
-      "ingested_at": "2026-11-22T12:26:11.904373+00:00",
-      "stripped_path": "data/raw/244_stripped.txt"
+      "ingested_at": "2026-12-03T02:04:44.857170+00:00",
+      "stripped_path": "data/raw/244_stripped.txt",
+      "title": "A Study in Scarlet",
+      "author": "Doyle, Arthur Conan",
+      "language": "en",
+      "subjects": [
+        "Holmes, Sherlock (Fictitious character) -- Fiction",
+        "Private investigators -- England -- Fiction",
+        "Detective and mystery stories",
+        "England -- Fiction",
+        "PR"
+      ]
     },
     "2852": {
       "id": 2852,
@@ -627,15 +977,24 @@
       ],
       "word_count": 71957,
       "raw_path": "data/raw/2680.txt",
-      "ingested_at": "2026-03-07T06:06:58.326973+00:00",
+      "ingested_at": "2026-12-03T02:03:47.540738+00:00",
       "stripped_path": "data/raw/2680_stripped.txt"
     },
     "1727": {
       "id": 1727,
       "word_count": 129571,
       "raw_path": "data/raw/1727.txt",
-      "ingested_at": "2026-11-22T12:25:48.140279+00:00",
-      "stripped_path": "data/raw/1727_stripped.txt"
+      "ingested_at": "2026-12-03T02:04:06.818388+00:00",
+      "stripped_path": "data/raw/1727_stripped.txt",
+      "title": "The Odyssey&#13;\nRendered into English prose for the use of those who cannot read the original",
+      "author": "Homer",
+      "language": "en",
+      "subjects": [
+        "Homer -- Translations into English",
+        "Epic poetry, Greek -- Translations into English",
+        "Odysseus, King of Ithaca (Mythological character)",
+        "PA"
+      ]
     },
     "829": {
       "id": 829,
@@ -673,29 +1032,65 @@
       ],
       "word_count": 115813,
       "raw_path": "data/raw/205.txt",
-      "ingested_at": "2026-03-07T06:07:00.802155+00:00",
+      "ingested_at": "2026-12-03T02:04:54.299201+00:00",
       "stripped_path": "data/raw/205_stripped.txt"
     },
     "4300": {
       "id": 4300,
       "word_count": 265059,
       "raw_path": "data/raw/4300.txt",
-      "ingested_at": "2026-11-22T12:23:11.828660+00:00",
-      "stripped_path": "data/raw/4300_stripped.txt"
+      "ingested_at": "2026-12-03T02:04:37.469960+00:00",
+      "stripped_path": "data/raw/4300_stripped.txt",
+      "title": "Ulysses",
+      "author": "Joyce, James",
+      "language": "en",
+      "subjects": [
+        "City and town life -- Fiction",
+        "Psychological fiction",
+        "Domestic fiction",
+        "Married people -- Fiction",
+        "Male friendship -- Fiction",
+        "Dublin (Ireland) -- Fiction",
+        "Epic literature",
+        "Artists -- Fiction",
+        "Jewish men -- Fiction",
+        "Alienation (Social psychology) -- Fiction",
+        "PR"
+      ]
     },
     "2600": {
       "id": 2600,
       "word_count": 563286,
       "raw_path": "data/raw/2600.txt",
-      "ingested_at": "2026-11-22T12:23:31.036234+00:00",
-      "stripped_path": "data/raw/2600_stripped.txt"
+      "ingested_at": "2026-12-03T02:04:02.274581+00:00",
+      "stripped_path": "data/raw/2600_stripped.txt",
+      "title": "War and Peace",
+      "author": "Tolstoy, Leo, graf",
+      "language": "en",
+      "subjects": [
+        "Historical fiction",
+        "War stories",
+        "Napoleonic Wars, 1800-1815 -- Campaigns -- Russia -- Fiction",
+        "Russia -- History -- Alexander I, 1801-1825 -- Fiction",
+        "Aristocracy (Social class) -- Russia -- Fiction",
+        "PG"
+      ]
     },
     "7370": {
       "id": 7370,
       "word_count": 56517,
       "raw_path": "data/raw/7370.txt",
       "ingested_at": "2026-11-29T14:07:16.338789+00:00",
-      "stripped_path": "data/raw/7370_stripped.txt"
+      "stripped_path": "data/raw/7370_stripped.txt",
+      "title": "Second Treatise of Government",
+      "author": "Locke, John",
+      "language": "en",
+      "subjects": [
+        "Political science -- Early works to 1800",
+        "Toleration -- Early works to 1800",
+        "Liberty -- Early works to 1800",
+        "JC"
+      ]
     },
     "8800": {
       "id": 8800,
@@ -746,7 +1141,27 @@
       "word_count": 39649,
       "raw_path": "data/raw/55.txt",
       "ingested_at": "2026-11-29T14:12:10.392447+00:00",
-      "stripped_path": "data/raw/55_stripped.txt"
+      "stripped_path": "data/raw/55_stripped.txt",
+      "title": "The Wonderful Wizard of Oz",
+      "author": "Baum, L. Frank (Lyman Frank)",
+      "language": "en",
+      "subjects": [
+        "Oz (Imaginary place) -- Juvenile fiction",
+        "Fantasy literature",
+        "Courage -- Juvenile fiction",
+        "Home -- Juvenile fiction",
+        "Good and evil -- Juvenile fiction",
+        "Dreams -- Juvenile fiction",
+        "Gale, Dorothy (Fictitious character) -- Juvenile fiction",
+        "Cowardly Lion (Fictitious character) -- Juvenile fiction",
+        "Cyclones -- Juvenile fiction",
+        "Scarecrow (Fictitious character from Baum) -- Juvenile fiction",
+        "Toto (Fictitious character) -- Juvenile fiction",
+        "Witches -- Juvenile fiction",
+        "Wizard of Oz (Fictitious character) -- Juvenile fiction",
+        "Tin Woodman (Fictitious character) -- Juvenile fiction",
+        "PZ"
+      ]
     },
     "1998": {
       "id": 1998,
@@ -770,7 +1185,7 @@
       ],
       "word_count": 68637,
       "raw_path": "data/raw/120.txt",
-      "ingested_at": "2026-03-07T06:07:09.157977+00:00",
+      "ingested_at": "2026-12-03T02:04:58.225155+00:00",
       "stripped_path": "data/raw/120_stripped.txt"
     },
     "7142": {
@@ -881,7 +1296,7 @@
       "language": "en",
       "word_count": 63879,
       "raw_path": "data/raw/78118.txt",
-      "ingested_at": "2026-03-07T06:07:16.890558+00:00",
+      "ingested_at": "2026-12-03T02:04:48.088928+00:00",
       "stripped_path": "data/raw/78118_stripped.txt"
     },
     "42324": {
@@ -908,8 +1323,25 @@
       "id": 161,
       "word_count": 118860,
       "raw_path": "data/raw/161.txt",
-      "ingested_at": "2026-11-22T12:24:19.445088+00:00",
-      "stripped_path": "data/raw/161_stripped.txt"
+      "ingested_at": "2026-12-03T02:04:43.677038+00:00",
+      "stripped_path": "data/raw/161_stripped.txt",
+      "title": "Sense and Sensibility",
+      "author": "Austen, Jane",
+      "language": "en",
+      "subjects": [
+        "England -- Social life and customs -- 19th century -- Fiction",
+        "Inheritance and succession -- Fiction",
+        "England -- Fiction",
+        "Young women -- Fiction",
+        "Love stories",
+        "Sisters -- Fiction",
+        "Domestic fiction",
+        "Mate selection -- Fiction",
+        "Social classes -- Fiction",
+        "Gentry -- England -- Fiction",
+        "Regency fiction",
+        "PR"
+      ]
     },
     "45368": {
       "id": 45368,
@@ -1540,9 +1972,9 @@
         "English language -- Dictionaries",
         "PE"
       ],
-      "word_count": 314616,
+      "word_count": 314570,
       "raw_path": "data/raw/37683.txt",
-      "ingested_at": "2026-03-07T20:11:44.624730+00:00",
+      "ingested_at": "2026-12-03T02:03:19.922962+00:00",
       "stripped_path": "data/raw/37683_stripped.txt"
     },
     "135": {
@@ -1670,7 +2102,15 @@
       "word_count": 12214,
       "raw_path": "data/raw/41.txt",
       "ingested_at": "2026-11-29T14:14:36.322522+00:00",
-      "stripped_path": "data/raw/41_stripped.txt"
+      "stripped_path": "data/raw/41_stripped.txt",
+      "title": "The Legend of Sleepy Hollow",
+      "author": "Irving, Washington",
+      "language": "en",
+      "subjects": [
+        "Ghosts -- Fiction",
+        "New York (State) -- History -- 1775-1865 -- Fiction",
+        "PS"
+      ]
     },
     "26": {
       "id": 26,
@@ -2068,7 +2508,7 @@
       ],
       "word_count": 74617,
       "raw_path": "data/raw/65238.txt",
-      "ingested_at": "2026-03-07T21:09:11.895214+00:00",
+      "ingested_at": "2026-12-03T02:03:53.953005+00:00",
       "stripped_path": "data/raw/65238_stripped.txt"
     },
     "599": {
@@ -4020,7 +4460,7 @@
       ],
       "word_count": 436684,
       "raw_path": "data/raw/59828.txt",
-      "ingested_at": "2026-03-07T21:10:56.161987+00:00",
+      "ingested_at": "2026-12-03T02:04:21.928894+00:00",
       "stripped_path": "data/raw/59828_stripped.txt"
     },
     "51143": {
@@ -16589,7 +17029,7 @@
       ],
       "word_count": 209552,
       "raw_path": "data/raw/49008.txt",
-      "ingested_at": "2026-04-26T06:12:07.070352+00:00",
+      "ingested_at": "2026-12-03T02:04:17.458805+00:00",
       "stripped_path": "data/raw/49008_stripped.txt"
     },
     "51960": {
@@ -18908,6 +19348,34 @@
       "raw_path": "data/raw/26849.txt",
       "ingested_at": "2026-05-31T07:51:10.979758+00:00",
       "stripped_path": "data/raw/26849_stripped.txt"
+    },
+    "49297": {
+      "id": 49297,
+      "title": "The Works of William Shakespeare [Cambridge Edition] [Vol. 5 of 9]",
+      "author": "Shakespeare, William",
+      "language": "en",
+      "subjects": [
+        "English drama",
+        "PR"
+      ],
+      "word_count": 220441,
+      "raw_path": "data/raw/49297.txt",
+      "ingested_at": "2026-12-03T02:03:42.516559+00:00",
+      "stripped_path": "data/raw/49297_stripped.txt"
+    },
+    "78033": {
+      "id": 78033,
+      "title": "The silent Baltic : $b or, Detained near Kiel",
+      "author": "Knox, Marcus",
+      "language": "en",
+      "subjects": [
+        "World War, 1914-1918 -- Personal narratives",
+        "D501"
+      ],
+      "word_count": 9374,
+      "raw_path": "data/raw/78033.txt",
+      "ingested_at": "2026-12-03T02:04:38.480913+00:00",
+      "stripped_path": "data/raw/78033_stripped.txt"
     }
   }
 }
