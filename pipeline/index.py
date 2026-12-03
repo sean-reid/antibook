@@ -8,10 +8,12 @@ Outputs:
     dist/index-stats.json — build stats
 
 Usage:
-    python pipeline/index.py
+    python pipeline/index.py [--min-books N]
 """
 
+import argparse
 import json
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -60,14 +62,18 @@ def write_stats(entries: list[dict]):
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Build the search catalog.")
+    parser.add_argument("--min-books", type=int, default=1,
+                        help="Fail when fewer books than this are indexed")
+    args = parser.parse_args()
+
     DIST_DIR.mkdir(parents=True, exist_ok=True)
 
     print("Building search catalog …")
     entries = build_catalog()
 
-    if not entries:
-        print("No entries found. Run chunk.py first.")
-        return
+    if len(entries) < max(args.min_books, 1):
+        sys.exit(f"Only {len(entries)} books indexed, expected at least {args.min_books}; refusing to publish.")
 
     # Sort by title for deterministic output
     entries.sort(key=lambda e: e.get("title", "").lower())

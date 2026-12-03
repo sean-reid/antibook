@@ -27,6 +27,8 @@ from nltk.stem import WordNetLemmatizer
 from nltk.wsd import lesk as _nltk_lesk
 from tqdm import tqdm
 
+from built import get_map_version, is_built
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 ANTIBOOK_DIR = DATA_DIR / "antibooks"
@@ -438,9 +440,9 @@ def count_words(text: str) -> int:
 # Book-level transform
 # ---------------------------------------------------------------------------
 
-def transform_book(book_id: int, meta: dict, antonym_map: dict, force: bool = False) -> bool:
+def transform_book(book_id: int, meta: dict, antonym_map: dict, map_version: str, force: bool = False) -> bool:
     out_path = ANTIBOOK_DIR / f"{book_id}.txt"
-    if not force and out_path.exists():
+    if not force and (out_path.exists() or is_built(book_id, map_version)):
         return False
 
     stripped_path = ROOT / meta.get("stripped_path", "")
@@ -485,10 +487,11 @@ def main():
     print(f"Antonym map loaded: {len(antonym_map):,} entries")
     print(f"Books to transform: {len(book_items)}")
 
+    map_version = get_map_version()
     new_count = skipped = failed = 0
     for book_id_str, meta in tqdm(book_items, desc="Transforming"):
         try:
-            result = transform_book(int(book_id_str), meta, antonym_map, force=args.force)
+            result = transform_book(int(book_id_str), meta, antonym_map, map_version, force=args.force)
             if result:
                 new_count += 1
             else:

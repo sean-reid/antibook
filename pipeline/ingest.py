@@ -5,9 +5,11 @@ Gutenberg ingestion: download plain-text files, strip boilerplate,
 extract metadata, and update data/gutenberg-catalog.json.
 
 Usage:
-    python pipeline/ingest.py [--limit N] [--ids 1 2 3 ...]
+    python pipeline/ingest.py [--limit N] [--ids 1 2 3 ...] [--time-budget MINUTES]
 
-The top-500 most-downloaded English works are fetched by default.
+The top-500 most-downloaded English works are fetched by default. When the
+Gutendex popularity listing is unreachable, the committed catalog supplies
+the title list in its stored order.
 """
 
 import argparse
@@ -20,7 +22,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
+from requests.adapters import HTTPAdapter
 from tqdm import tqdm
+from urllib3.util.retry import Retry
+
+from built import get_map_version, is_built
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -40,7 +46,30 @@ MIRRORS = [
 
 # Gutendex: open REST API for Gutenberg (gutendex.com), 32 results per page
 GUTENDEX_URL = "https://gutendex.com/books/?languages=en&sort=popular"
-CATALOG_RDF_BASE = "https://www.gutenberg.org/ebooks/{id}.rdf"
+RDF_URLS = [
+    "https://gutenberg.pglaf.org/cache/epub/{id}/pg{id}.rdf",
+    "https://www.gutenberg.org/ebooks/{id}.rdf",
+]
+
+USER_AGENT = "antibook-pipeline (+https://github.com/sean-reid/antibook)"
+
+
+def _make_session() -> requests.Session:
+    retry = Retry(
+        total=2,
+        backoff_factor=2,
+        status_forcelist=(429, 500, 502, 503, 504),
+        allowed_methods=("GET",),
+        respect_retry_after_header=True,
+        raise_on_status=False,
+    )
+    session = requests.Session()
+    session.headers["User-Agent"] = USER_AGENT
+    session.mount("https://", HTTPAdapter(max_retries=retry))
+    return session
+
+
+SESSION = _make_session()
 
 # The well-known Gutenberg boilerplate delimiters
 START_MARKERS = [
@@ -53,11 +82,10 @@ END_MARKERS = [
 ]
 
 
-def fetch_top_ids(limit: int = 500) -> list[int]:
+def fetch_top_ids(limit: int, catalog: dict) -> list[int]:
     """
-    Fetch the most popular English Gutenberg book IDs via the Gutendex API.
-    Gutendex returns 32 results per page sorted by download count; we paginate
-    until we have enough IDs or run out of pages.
+    Most popular English Gutenberg book IDs, from Gutendex (32 per page,
+    sorted by download count). Falls back to the catalog's stored order.
     """
     print(f"Fetching top {limit} Gutenberg IDs via Gutendex …")
     ids: list[int] = []
@@ -66,7 +94,7 @@ def fetch_top_ids(limit: int = 500) -> list[int]:
 
     while url and len(ids) < limit:
         try:
-            resp = requests.get(url, timeout=30)
+            resp = SESSION.get(url, timeout=30)
             resp.raise_for_status()
             data = resp.json()
         except (requests.RequestException, ValueError) as e:
@@ -85,36 +113,27 @@ def fetch_top_ids(limit: int = 500) -> list[int]:
         time.sleep(0.2)  # polite pacing between API pages
 
     if not ids:
-        print("  Gutendex returned no results; falling back to known top IDs.")
-        return _fallback_top_ids()[:limit]
+        ids = [int(book_id) for book_id in catalog.get("books", {})]
+        if not ids:
+            sys.exit("Gutendex returned no results and the catalog is empty; no titles to ingest.")
+        print(f"  Gutendex returned no results; using the {len(ids)} titles in the catalog.")
 
     print(f"  {len(ids[:limit])} IDs collected.")
     return ids[:limit]
 
 
-def _fallback_top_ids() -> list[int]:
-    """Hard-coded list of canonical top Gutenberg works (used as fallback)."""
-    return [
-        1342, 11, 84, 1661, 98, 2701, 1952, 76, 74, 43,
-        2542, 514, 1080, 345, 2852, 5200, 4300, 2600, 100, 1400,
-        2554, 174, 161, 730, 1184, 46, 25344, 4517, 768, 113,
-        16328, 1260, 2148, 219, 844, 236, 158, 1232, 135, 996,
-        2097, 1727, 2814, 203, 2591, 30254, 105, 45, 244, 1399,
-        863, 1998, 17192, 2500, 516, 521, 5740, 7370, 2097, 2800,
-        3207, 1251, 4363, 1, 55, 35, 36, 37, 38, 39,
-        40, 41, 42, 44, 45, 46, 47, 48, 49, 50,
-        51, 52, 53, 54, 56, 57, 58, 59, 60, 61,
-    ]
-
-
 def fetch_metadata_rdf(book_id: int) -> dict:
-    """Fetch book metadata from Gutenberg's RDF catalog."""
-    url = CATALOG_RDF_BASE.format(id=book_id)
-    try:
-        resp = requests.get(url, timeout=(10, 20))
-        resp.raise_for_status()
-        text = resp.text
-    except requests.RequestException:
+    """Fetch book metadata from Gutenberg's RDF catalog; {} when no mirror answers."""
+    text = None
+    for template in RDF_URLS:
+        try:
+            resp = SESSION.get(template.format(id=book_id), timeout=(10, 20))
+            resp.raise_for_status()
+            text = resp.text
+            break
+        except requests.RequestException:
+            continue
+    if text is None:
         return {}
 
     meta = {"id": book_id}
@@ -146,7 +165,7 @@ def download_text(book_id: int) -> str | None:
         url = template.format(id=book_id)
         try:
             # connect_timeout=10 so blocked mirrors fail fast; read timeout=60
-            resp = requests.get(url, timeout=(10, 60))
+            resp = SESSION.get(url, timeout=(10, 60))
             if resp.status_code == 200:
                 # Gutenberg serves Latin-1 or UTF-8; try both
                 for enc in ("utf-8", "latin-1"):
@@ -189,54 +208,59 @@ def is_english(meta: dict) -> bool:
     return lang in ("en", "english", "") or lang.startswith("en")
 
 
-def ingest_book(book_id: int, catalog: dict, force: bool = False) -> bool:
-    """
-    Download, strip, and save a single book. Returns True if newly processed.
-    Skips books already in catalog unless force=True.
-    """
-    raw_path = RAW_DIR / f"{book_id}.txt"
+class DownloadError(Exception):
+    pass
 
-    if not force and str(book_id) in catalog.get("books", {}):
-        # Still re-download if the stripped file is missing (e.g. fresh CI checkout)
-        existing_meta = catalog["books"][str(book_id)]
-        stripped_path = ROOT / existing_meta.get("stripped_path", "")
-        if stripped_path.exists():
-            return False
 
-    meta = fetch_metadata_rdf(book_id)
-    if not meta:
-        meta = {"id": book_id}
+def ingest_book(book_id: int, catalog: dict, map_version: str, force: bool = False) -> bool:
+    """
+    Download, strip, and save a single book. Returns True if the catalog changed.
+    Skips the download for books dist/ already holds unless force=True.
+    """
+    books = catalog.setdefault("books", {})
+    key = str(book_id)
+    known = key in books
+    meta = dict(books.get(key, {"id": book_id}))
+    changed = False
+
+    if force or not meta.get("title"):
+        fetched = fetch_metadata_rdf(book_id)
+        if any(meta.get(k) != v for k, v in fetched.items()):
+            meta.update(fetched)
+            changed = True
 
     if not is_english(meta):
         return False
 
-    # Download if not already cached locally
+    if changed and known:
+        books[key] = meta
+
+    stripped_path = RAW_DIR / f"{book_id}_stripped.txt"
+    if not force and (is_built(book_id, map_version) or (known and stripped_path.exists())):
+        return changed
+
+    raw_path = RAW_DIR / f"{book_id}.txt"
     if raw_path.exists():
         raw_text = raw_path.read_text(encoding="utf-8", errors="replace")
     else:
         raw_text = download_text(book_id)
         if raw_text is None:
-            print(f"  [{book_id}] Download failed — skipping.")
-            return False
+            raise DownloadError("no mirror returned the text")
         raw_path.write_text(raw_text, encoding="utf-8")
 
     body = strip_boilerplate(raw_text)
     if len(body) < 1000:
         print(f"  [{book_id}] Body too short after stripping — skipping.")
-        return False
+        return changed
 
-    # Count words
-    word_count = len(body.split())
-    meta["word_count"] = word_count
+    meta["word_count"] = len(body.split())
     meta["raw_path"] = str(raw_path.relative_to(ROOT))
     meta["ingested_at"] = datetime.now(timezone.utc).isoformat()
 
-    # Save stripped body
-    stripped_path = RAW_DIR / f"{book_id}_stripped.txt"
     stripped_path.write_text(body, encoding="utf-8")
     meta["stripped_path"] = str(stripped_path.relative_to(ROOT))
 
-    catalog.setdefault("books", {})[str(book_id)] = meta
+    books[key] = meta
     return True
 
 
@@ -257,6 +281,8 @@ def main():
     parser.add_argument("--limit", type=int, default=500, help="Number of top books to ingest")
     parser.add_argument("--ids", type=int, nargs="*", help="Specific book IDs to ingest")
     parser.add_argument("--force", action="store_true", help="Re-ingest books already in catalog")
+    parser.add_argument("--time-budget", type=float, default=None, metavar="MINUTES",
+                        help="Stop starting new books after this long; the rest wait for the next run")
     args = parser.parse_args()
 
     catalog = load_catalog()
@@ -264,17 +290,19 @@ def main():
     if args.ids:
         book_ids = args.ids
     else:
-        book_ids = fetch_top_ids(args.limit)
+        book_ids = fetch_top_ids(args.limit, catalog)
 
-    new_count = 0
-    skipped = 0
-    failed = 0
+    map_version = get_map_version()
+    deadline = time.monotonic() + args.time_budget * 60 if args.time_budget else None
+    changed = skipped = failed = deferred = 0
 
-    for book_id in tqdm(book_ids, desc="Ingesting books"):
+    for i, book_id in enumerate(tqdm(book_ids, desc="Ingesting books")):
+        if deadline and time.monotonic() > deadline:
+            deferred = len(book_ids) - i
+            break
         try:
-            result = ingest_book(book_id, catalog, force=args.force)
-            if result:
-                new_count += 1
+            if ingest_book(book_id, catalog, map_version, force=args.force):
+                changed += 1
                 save_catalog(catalog)  # save incrementally
             else:
                 skipped += 1
@@ -283,8 +311,7 @@ def main():
             failed += 1
         time.sleep(0.1)  # polite rate limiting
 
-    save_catalog(catalog)
-    print(f"\nDone. New: {new_count}  Skipped: {skipped}  Failed: {failed}")
+    print(f"\nDone. Changed: {changed}  Skipped: {skipped}  Failed: {failed}  Deferred: {deferred}")
     print(f"Total in catalog: {len(catalog.get('books', {}))}")
 
 
