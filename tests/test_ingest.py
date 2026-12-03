@@ -119,6 +119,13 @@ def test_chunk_carries_a_recovered_title_into_a_built_book(tree):
     assert (book_meta["title"], book_meta["author"]) == ("Frankenstein", "Shelley")
 
 
+def test_chunk_leaves_a_corrupt_built_book_for_the_rebuild(tree):
+    meta_path = write_built(tree, 84)
+    meta_path.write_text("{")
+    chunk.refresh_metadata(meta_path, {"id": 84, "title": "Frankenstein"})
+    assert built.is_built(84, "v1") is False
+
+
 def test_index_refuses_to_publish_fewer_books_than_before(tree, monkeypatch):
     write_built(tree, 84, title="Frankenstein")
     monkeypatch.setattr("sys.argv", ["index.py", "--min-books", "2"])

@@ -118,7 +118,10 @@ def make_preview(antibook_text: str, word_limit: int = 200) -> str:
 
 def refresh_metadata(meta_path: Path, meta: dict) -> None:
     """Carry catalog title, author, and subjects into an already-built book."""
-    book_meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    try:
+        book_meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    except ValueError:
+        return
     fresh = {k: meta[k] for k in ("title", "author", "subjects") if meta.get(k)}
     if any(book_meta.get(k) != v for k, v in fresh.items()):
         book_meta.update(fresh)

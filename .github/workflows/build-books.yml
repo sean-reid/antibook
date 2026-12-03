@@ -169,11 +169,12 @@ jobs:
         run: |
           ARCHIVE="dist-books-${{ github.run_id }}.tar.gz"
           tar -czf "$RUNNER_TEMP/$ARCHIVE" -C dist .
-          if ! gh release view books-data > /dev/null 2>&1; then
-            gh release create books-data --latest=false --title "Built books" \
+          if gh release view books-data > /dev/null 2>&1; then
+            gh release upload books-data "$RUNNER_TEMP/$ARCHIVE" --clobber
+          else
+            gh release create books-data "$RUNNER_TEMP/$ARCHIVE" --latest=false --title "Built books" \
               --notes "The chunked books the site serves. The Build Books workflow replaces the archive on every run."
           fi
-          gh release upload books-data "$RUNNER_TEMP/$ARCHIVE" --clobber
           gh release view books-data --json assets --jq '.assets[].name' \
             | { grep -vxF "$ARCHIVE" || true; } \
             | xargs -r -n1 gh release delete-asset books-data --yes
