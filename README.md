@@ -6,8 +6,6 @@ A static website that lets users search the Project Gutenberg catalog, select a 
 > becomes
 > *"It wasn't the worst of places, it wasn't the best of places…"*
 
-See [ARCHITECTURE.md](ARCHITECTURE.md) for the full design document.
-
 ---
 
 ## Quick Start
