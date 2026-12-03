@@ -70,7 +70,8 @@ jobs:
       - name: Restore published books
         run: |
           .github/scripts/restore-books.sh
-          PREVIOUS=$(find dist/books -mindepth 1 -maxdepth 1 -type d 2>/dev/null | wc -l | tr -d ' ')
+          mkdir -p dist/books
+          PREVIOUS=$(find dist/books -mindepth 2 -maxdepth 2 -name meta.json | wc -l | tr -d ' ')
           echo "PREVIOUS_BOOKS=$PREVIOUS" >> "$GITHUB_ENV"
           echo "Books published before this run: $PREVIOUS"
 
@@ -174,7 +175,7 @@ jobs:
           fi
           gh release upload books-data "$RUNNER_TEMP/$ARCHIVE" --clobber
           gh release view books-data --json assets --jq '.assets[].name' \
-            | grep -vxF "$ARCHIVE" \
+            | { grep -vxF "$ARCHIVE" || true; } \
             | xargs -r -n1 gh release delete-asset books-data --yes
 
       # Deploy is triggered automatically via workflow_run on deploy.yml

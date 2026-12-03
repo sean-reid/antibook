@@ -25,4 +25,4 @@ fi
 gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "$latest" --dir "$RUNNER_TEMP" --clobber
 mkdir -p dist
 tar -xzf "$RUNNER_TEMP/$latest" -C dist
-echo "Restored $(find dist/books -mindepth 1 -maxdepth 1 -type d | wc -l | tr -d ' ') books from $latest."
+echo "Restored $(find dist/books -mindepth 2 -maxdepth 2 -name meta.json | wc -l | tr -d ' ') books from $latest."

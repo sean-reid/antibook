@@ -237,7 +237,7 @@ def ingest_book(book_id: int, catalog: dict, map_version: str, force: bool = Fal
 
     stripped_path = RAW_DIR / f"{book_id}_stripped.txt"
     if not force and (is_built(book_id, map_version) or (known and stripped_path.exists())):
-        return changed
+        return changed and known
 
     raw_path = RAW_DIR / f"{book_id}.txt"
     if raw_path.exists():

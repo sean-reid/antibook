@@ -90,6 +90,28 @@ def test_missing_title_is_refetched_for_a_built_book(tree, monkeypatch):
     assert catalog["books"]["84"]["title"] == "Frankenstein"
 
 
+def test_built_book_missing_from_the_catalog_is_left_out(tree, monkeypatch):
+    write_built(tree, 84)
+    monkeypatch.setattr(ingest, "fetch_metadata_rdf", lambda book_id: {"id": 84, "title": "Frankenstein"})
+    catalog = {"books": {}}
+    assert ingest.ingest_book(84, catalog, "v1") is False
+    assert catalog["books"] == {}
+
+
+def test_time_budget_defers_the_remaining_books(tree, monkeypatch, capsys):
+    catalog_path = tree / "data" / "gutenberg-catalog.json"
+    catalog_path.write_text(json.dumps({"books": {}}))
+    monkeypatch.setattr(ingest, "CATALOG_PATH", catalog_path)
+    monkeypatch.setattr(built, "MAP_PATH", tree / "antonym-map.json")
+    clock = iter([0.0, 30.0, 90.0, 90.0, 90.0])
+    monkeypatch.setattr(ingest.time, "monotonic", lambda: next(clock))
+    monkeypatch.setattr(ingest.time, "sleep", lambda seconds: None)
+    monkeypatch.setattr("sys.argv", ["ingest.py", "--ids", "84", "1342", "11", "--time-budget", "1"])
+    ingest.main()
+    assert "Changed: 1  Skipped: 0  Failed: 0  Deferred: 2" in capsys.readouterr().out
+    assert list(json.loads(catalog_path.read_text())["books"]) == ["84"]
+
+
 def test_chunk_carries_a_recovered_title_into_a_built_book(tree):
     meta_path = write_built(tree, 84, title="Book 84", author="Unknown")
     chunk.refresh_metadata(meta_path, {"id": 84, "title": "Frankenstein", "author": "Shelley"})
