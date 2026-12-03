@@ -47,6 +47,51 @@ def test_top_ids_fall_back_to_catalog_order(monkeypatch):
     assert ingest.fetch_top_ids(2, catalog) == [84, 1342]
 
 
+def test_short_gutendex_listing_is_topped_up_from_the_catalog(monkeypatch):
+    class Page:
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return {"results": [{"id": 1342}, {"id": 11}], "next": "https://gutendex.com/books/?page=2"}
+
+    pages = iter([Page()])
+
+    def get(url, timeout):
+        try:
+            return next(pages)
+        except StopIteration:
+            raise requests.ConnectionError("read timed out")
+
+    monkeypatch.setattr(ingest.SESSION, "get", get)
+    monkeypatch.setattr(ingest.time, "sleep", lambda seconds: None)
+    catalog = {"books": {"84": {}, "1342": {}, "2701": {}, "98": {}}}
+    assert ingest.fetch_top_ids(4, catalog) == [1342, 11, 84, 2701]
+
+
+def test_untitled_built_books_are_listed_for_a_metadata_refresh(tree):
+    write_built(tree, 105)
+    write_built(tree, 84)
+    catalog = {"books": {"105": {"id": 105}, "84": {"id": 84, "title": "Frankenstein"}, "36": {"id": 36}}}
+    assert ingest.untitled_built_ids(catalog) == [105]
+
+
+def test_untitled_built_books_go_first_and_only_once(tree, monkeypatch):
+    write_built(tree, 105)
+    write_built(tree, 11)
+    catalog_path = tree / "data" / "gutenberg-catalog.json"
+    catalog_path.write_text(json.dumps({"books": {"84": {"id": 84, "title": "Frankenstein"}, "11": {"id": 11}, "105": {"id": 105}}}))
+    monkeypatch.setattr(ingest, "CATALOG_PATH", catalog_path)
+    monkeypatch.setattr(built, "MAP_PATH", tree / "antonym-map.json")
+    monkeypatch.setattr(ingest, "fetch_top_ids", lambda limit, catalog: [84, 11])
+    monkeypatch.setattr(ingest.time, "sleep", lambda seconds: None)
+    visited = []
+    monkeypatch.setattr(ingest, "ingest_book", lambda book_id, *args, **kwargs: visited.append(book_id))
+    monkeypatch.setattr("sys.argv", ["ingest.py"])
+    ingest.main()
+    assert visited == [11, 105, 84]
+
+
 def test_top_ids_exit_when_no_source_has_titles(monkeypatch):
     monkeypatch.setattr(ingest.SESSION, "get", forbidden)
     with pytest.raises(SystemExit):
@@ -110,6 +155,14 @@ def test_time_budget_defers_the_remaining_books(tree, monkeypatch, capsys):
     ingest.main()
     assert "Changed: 1  Skipped: 0  Failed: 0  Deferred: 2" in capsys.readouterr().out
     assert list(json.loads(catalog_path.read_text())["books"]) == ["84"]
+
+
+def test_recovered_metadata_is_kept_for_a_non_english_book(tree, monkeypatch):
+    write_built(tree, 105)
+    monkeypatch.setattr(ingest, "fetch_metadata_rdf", lambda book_id: {"id": 105, "title": "Candide", "language": "fr"})
+    catalog = {"books": {"105": {"id": 105}}}
+    assert ingest.ingest_book(105, catalog, "v1") is True
+    assert ingest.untitled_built_ids(catalog) == []
 
 
 def test_chunk_carries_a_recovered_title_into_a_built_book(tree):

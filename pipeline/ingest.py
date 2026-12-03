@@ -26,6 +26,7 @@ from requests.adapters import HTTPAdapter
 from tqdm import tqdm
 from urllib3.util.retry import Retry
 
+import built
 from built import get_map_version, is_built
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -85,7 +86,8 @@ END_MARKERS = [
 def fetch_top_ids(limit: int, catalog: dict) -> list[int]:
     """
     Most popular English Gutenberg book IDs, from Gutendex (32 per page,
-    sorted by download count). Falls back to the catalog's stored order.
+    sorted by download count). A short or empty listing is topped up from
+    the catalog's stored order.
     """
     print(f"Fetching top {limit} Gutenberg IDs via Gutendex …")
     ids: list[int] = []
@@ -112,11 +114,13 @@ def fetch_top_ids(limit: int, catalog: dict) -> list[int]:
         print(f"  Page {page}: {len(results)} books (total so far: {len(ids)})")
         time.sleep(0.2)  # polite pacing between API pages
 
-    if not ids:
-        ids = [int(book_id) for book_id in catalog.get("books", {})]
+    if len(ids) < limit:
+        listed = len(ids)
+        seen = set(ids)
+        ids += [int(book_id) for book_id in catalog.get("books", {}) if int(book_id) not in seen]
         if not ids:
             sys.exit("Gutendex returned no results and the catalog is empty; no titles to ingest.")
-        print(f"  Gutendex returned no results; using the {len(ids)} titles in the catalog.")
+        print(f"  Gutendex listed {listed} of {limit}; topped up from the catalog.")
 
     print(f"  {len(ids[:limit])} IDs collected.")
     return ids[:limit]
@@ -229,11 +233,11 @@ def ingest_book(book_id: int, catalog: dict, map_version: str, force: bool = Fal
             meta.update(fetched)
             changed = True
 
-    if not is_english(meta):
-        return False
-
     if changed and known:
         books[key] = meta
+
+    if not is_english(meta):
+        return changed and known
 
     stripped_path = RAW_DIR / f"{book_id}_stripped.txt"
     if not force and (is_built(book_id, map_version) or (known and stripped_path.exists())):
@@ -264,6 +268,15 @@ def ingest_book(book_id: int, catalog: dict, map_version: str, force: bool = Fal
     return True
 
 
+def untitled_built_ids(catalog: dict) -> list[int]:
+    """Catalog books dist/ holds whose title is still missing."""
+    return [
+        int(book_id)
+        for book_id, meta in catalog.get("books", {}).items()
+        if not meta.get("title") and (built.DIST_BOOKS / book_id / "meta.json").exists()
+    ]
+
+
 def load_catalog() -> dict:
     if CATALOG_PATH.exists():
         return json.loads(CATALOG_PATH.read_text())
@@ -291,6 +304,8 @@ def main():
         book_ids = args.ids
     else:
         book_ids = fetch_top_ids(args.limit, catalog)
+        untitled = untitled_built_ids(catalog)
+        book_ids = untitled + [i for i in book_ids if i not in set(untitled)]
 
     map_version = get_map_version()
     deadline = time.monotonic() + args.time_budget * 60 if args.time_budget else None
