@@ -157,6 +157,14 @@ def test_time_budget_defers_the_remaining_books(tree, monkeypatch, capsys):
     assert list(json.loads(catalog_path.read_text())["books"]) == ["84"]
 
 
+def test_recovered_metadata_is_kept_for_a_non_english_book(tree, monkeypatch):
+    write_built(tree, 105)
+    monkeypatch.setattr(ingest, "fetch_metadata_rdf", lambda book_id: {"id": 105, "title": "Candide", "language": "fr"})
+    catalog = {"books": {"105": {"id": 105}}}
+    assert ingest.ingest_book(105, catalog, "v1") is True
+    assert ingest.untitled_built_ids(catalog) == []
+
+
 def test_chunk_carries_a_recovered_title_into_a_built_book(tree):
     meta_path = write_built(tree, 84, title="Book 84", author="Unknown")
     chunk.refresh_metadata(meta_path, {"id": 84, "title": "Frankenstein", "author": "Shelley"})

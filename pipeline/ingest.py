@@ -233,11 +233,11 @@ def ingest_book(book_id: int, catalog: dict, map_version: str, force: bool = Fal
             meta.update(fetched)
             changed = True
 
-    if not is_english(meta):
-        return False
-
     if changed and known:
         books[key] = meta
+
+    if not is_english(meta):
+        return changed and known
 
     stripped_path = RAW_DIR / f"{book_id}_stripped.txt"
     if not force and (is_built(book_id, map_version) or (known and stripped_path.exists())):
