@@ -21,11 +21,17 @@ on:
         required: false
         default: "500"
 
+concurrency:
+  group: build-books
+
 jobs:
   build-books:
     runs-on: ubuntu-latest
+    timeout-minutes: 300
     permissions:
       contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
 
     steps:
       - name: Checkout
@@ -60,13 +66,14 @@ jobs:
               nltk.download(corpus, quiet=False)
           EOF
 
-      # ── Restore previous dist/ from artifact cache ──────────────────────
-      - name: Restore dist artifact
-        uses: actions/cache@v4
-        with:
-          path: dist
-          key: dist-books-${{ github.run_id }}
-          restore-keys: dist-books-
+      # ── Restore the published books; Actions caches expire after 7 idle days ─
+      - name: Restore published books
+        run: |
+          .github/scripts/restore-books.sh
+          mkdir -p dist/books
+          PREVIOUS=$(find dist/books -mindepth 2 -maxdepth 2 -name meta.json | wc -l | tr -d ' ')
+          echo "PREVIOUS_BOOKS=$PREVIOUS" >> "$GITHUB_ENV"
+          echo "Books published before this run: $PREVIOUS"
 
       # ── Restore raw/stripped book text (avoids re-downloading on every run) ─
       - name: Restore raw book cache
@@ -88,7 +95,7 @@ jobs:
           if [ "${{ inputs.force }}" = "true" ]; then
             EXTRA_FLAGS="$EXTRA_FLAGS --force"
           fi
-          python pipeline/ingest.py $EXTRA_FLAGS
+          python pipeline/ingest.py --time-budget 150 $EXTRA_FLAGS
 
       # ── Step 2: Transform ─────────────────────────────────────────────────
       - name: Transform books → AntiBooks
@@ -116,7 +123,7 @@ jobs:
 
       # ── Step 4: Build search catalog ─────────────────────────────────────
       - name: Build search catalog
-        run: python pipeline/index.py
+        run: python pipeline/index.py --min-books "$PREVIOUS_BOOKS"
 
       # ── Stats ─────────────────────────────────────────────────────────────
       - name: Print build stats
@@ -157,12 +164,19 @@ jobs:
             git push
           fi
 
-      # ── Upload dist/ as artifact for deploy job ───────────────────────────
-      - name: Upload dist artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: dist-books
-          path: dist/
-          retention-days: 7
+      # ── Publish dist/ where the next run and the deploy job read it ───────
+      - name: Publish books archive
+        run: |
+          ARCHIVE="dist-books-${{ github.run_id }}.tar.gz"
+          tar -czf "$RUNNER_TEMP/$ARCHIVE" -C dist .
+          if gh release view books-data > /dev/null 2>&1; then
+            gh release upload books-data "$RUNNER_TEMP/$ARCHIVE" --clobber
+          else
+            gh release create books-data "$RUNNER_TEMP/$ARCHIVE" --latest=false --title "Built books" \
+              --notes "The chunked books the site serves. The Build Books workflow replaces the archive on every run."
+          fi
+          gh release view books-data --json assets --jq '.assets[].name' \
+            | { grep -vxF "$ARCHIVE" || true; } \
+            | xargs -r -n1 gh release delete-asset books-data --yes
 
       # Deploy is triggered automatically via workflow_run on deploy.yml

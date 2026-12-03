@@ -23,6 +23,8 @@ from pathlib import Path
 
 from tqdm import tqdm
 
+from built import get_map_version, is_built
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 ANTIBOOK_DIR = DATA_DIR / "antibooks"
@@ -66,14 +68,6 @@ def split_original_by_word_counts(text: str, word_counts: list[int]) -> list[str
     if pos < len(tokens) and segments:
         segments[-1] += "".join(tok for tok, _ in tokens[pos:])
     return segments
-
-
-def get_map_version() -> str:
-    """Read antonym-map.json mtime as a version hash proxy."""
-    map_path = DATA_DIR / "antonym-map.json"
-    if map_path.exists():
-        return str(int(map_path.stat().st_mtime))
-    return "unknown"
 
 
 def split_into_chunks(text: str, chunk_chars: int) -> list[dict]:
@@ -122,15 +116,26 @@ def make_preview(antibook_text: str, word_limit: int = 200) -> str:
     return " ".join(words[:word_limit])
 
 
+def refresh_metadata(meta_path: Path, meta: dict) -> None:
+    """Carry catalog title, author, and subjects into an already-built book."""
+    try:
+        book_meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    except ValueError:
+        return
+    fresh = {k: meta[k] for k in ("title", "author", "subjects") if meta.get(k)}
+    if any(book_meta.get(k) != v for k, v in fresh.items()):
+        book_meta.update(fresh)
+        meta_path.write_text(json.dumps(book_meta, indent=2, ensure_ascii=False), encoding="utf-8")
+
+
 def chunk_book(book_id: int, meta: dict, chunk_chars: int, map_version: str, force: bool) -> bool:
     out_dir = DIST_DIR / str(book_id)
     meta_path = out_dir / "meta.json"
 
-    # Check manifest for already-processed books
-    if not force and meta_path.exists():
-        existing_meta = json.loads(meta_path.read_text())
-        if existing_meta.get("map_version") == map_version:
-            return False
+    if meta_path.exists():
+        refresh_metadata(meta_path, meta)
+    if not force and is_built(book_id, map_version):
+        return False
 
     antibook_path = ANTIBOOK_DIR / f"{book_id}.txt"
     if not antibook_path.exists():

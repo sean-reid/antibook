@@ -20,6 +20,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -35,44 +36,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # ── Download book assets built by build-books workflow ────────────────
-      # When triggered by workflow_run, we know the exact run that has the artifact.
-      - name: Download dist artifact (from build-books run)
-        if: github.event_name == 'workflow_run'
-        uses: actions/download-artifact@v4
-        with:
-          name: dist-books
-          path: dist/
-          run-id: ${{ github.event.workflow_run.id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-        continue-on-error: true
-
-      # For push/workflow_dispatch, find the latest successful build-books run and use its artifact.
-      - name: Find latest build-books run ID
-        if: github.event_name != 'workflow_run'
-        id: find-run
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const runs = await github.rest.actions.listWorkflowRuns({
-              owner: context.repo.owner,
-              repo:  context.repo.repo,
-              workflow_id: 'build-books.yml',
-              status: 'success',
-              per_page: 1,
-            });
-            const run = runs.data.workflow_runs[0];
-            core.setOutput('run_id', run ? String(run.id) : '');
-
-      - name: Download dist artifact (from latest build-books run)
-        if: github.event_name != 'workflow_run' && steps.find-run.outputs.run_id != ''
-        uses: actions/download-artifact@v4
-        with:
-          name: dist-books
-          path: dist/
-          run-id: ${{ steps.find-run.outputs.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-        continue-on-error: true
+      # ── Fetch the books published by the build-books workflow ─────────────
+      - name: Restore published books
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: .github/scripts/restore-books.sh
 
       # ── Bundle frontend with esbuild ──────────────────────────────────────
       - name: Set up Node
@@ -121,7 +89,7 @@ jobs:
       # ── Merge book assets into publish directory ──────────────────────────
       - name: Merge dist assets
         run: |
-          if [ -d dist ]; then
+          if [ -f dist/catalog.json ]; then
             # Copy catalog, manifest, and book chunks
             cp -r dist/. publish/
             echo "Merged dist/ into publish/:"
