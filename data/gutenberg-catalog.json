@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_updated": "2026-12-03T02:04:58.500291+00:00",
-    "total_titles": 1240
+    "last_updated": "2026-12-06T13:27:31.685696+00:00",
+    "total_titles": 1316
   },
   "books": {
     "84": {
@@ -33,9 +33,9 @@
         "Tipping",
         "HD"
       ],
-      "word_count": 28992,
+      "word_count": 28978,
       "raw_path": "data/raw/33170.txt",
-      "ingested_at": "2026-03-07T06:05:57.852626+00:00",
+      "ingested_at": "2026-12-06T13:12:23.054876+00:00",
       "stripped_path": "data/raw/33170_stripped.txt"
     },
     "45304": {
@@ -50,7 +50,7 @@
       ],
       "word_count": 231170,
       "raw_path": "data/raw/45304.txt",
-      "ingested_at": "2026-03-07T06:06:03.415972+00:00",
+      "ingested_at": "2026-12-06T13:12:29.508460+00:00",
       "stripped_path": "data/raw/45304_stripped.txt"
     },
     "1342": {
@@ -841,7 +841,7 @@
       "language": "en",
       "word_count": 4947,
       "raw_path": "data/raw/78116.txt",
-      "ingested_at": "2026-03-07T06:06:50.089998+00:00",
+      "ingested_at": "2026-12-06T13:09:49.736064+00:00",
       "stripped_path": "data/raw/78116_stripped.txt"
     },
     "1400": {
@@ -914,9 +914,9 @@
         "Oedipus (Greek mythological figure) -- Drama",
         "PA"
       ],
-      "word_count": 18289,
+      "word_count": 18260,
       "raw_path": "data/raw/27673.txt",
-      "ingested_at": "2026-03-07T06:06:53.923346+00:00",
+      "ingested_at": "2026-12-06T13:12:30.587765+00:00",
       "stripped_path": "data/raw/27673_stripped.txt"
     },
     "408": {
@@ -930,7 +930,7 @@
       ],
       "word_count": 68628,
       "raw_path": "data/raw/408.txt",
-      "ingested_at": "2026-03-07T06:06:54.704857+00:00",
+      "ingested_at": "2026-12-06T13:05:37.215083+00:00",
       "stripped_path": "data/raw/408_stripped.txt"
     },
     "244": {
@@ -955,14 +955,38 @@
       "word_count": 59260,
       "raw_path": "data/raw/2852.txt",
       "ingested_at": "2026-11-29T13:19:21.989526+00:00",
-      "stripped_path": "data/raw/2852_stripped.txt"
+      "stripped_path": "data/raw/2852_stripped.txt",
+      "title": "The Hound of the Baskervilles",
+      "author": "Doyle, Arthur Conan",
+      "language": "en",
+      "subjects": [
+        "Holmes, Sherlock (Fictitious character) -- Fiction",
+        "Private investigators -- England -- Fiction",
+        "Dogs -- Fiction",
+        "Detective and mystery stories",
+        "Blessing and cursing -- Fiction",
+        "Dartmoor (England) -- Fiction",
+        "PR"
+      ]
     },
     "219": {
       "id": 219,
       "word_count": 37917,
       "raw_path": "data/raw/219.txt",
       "ingested_at": "2026-11-29T13:42:13.902101+00:00",
-      "stripped_path": "data/raw/219_stripped.txt"
+      "stripped_path": "data/raw/219_stripped.txt",
+      "title": "Heart of Darkness",
+      "author": "Conrad, Joseph",
+      "language": "en",
+      "subjects": [
+        "Africa -- Fiction",
+        "Europeans -- Africa -- Fiction",
+        "Trading posts -- Fiction",
+        "Degeneration -- Fiction",
+        "Imperialism -- Fiction",
+        "Psychological fiction",
+        "PR"
+      ]
     },
     "2680": {
       "id": 2680,
@@ -1011,7 +1035,7 @@
       ],
       "word_count": 105079,
       "raw_path": "data/raw/829.txt",
-      "ingested_at": "2026-03-07T06:06:59.989337+00:00",
+      "ingested_at": "2026-12-06T13:12:35.424686+00:00",
       "stripped_path": "data/raw/829_stripped.txt"
     },
     "205": {
@@ -1104,7 +1128,7 @@
       ],
       "word_count": 108629,
       "raw_path": "data/raw/8800.txt",
-      "ingested_at": "2026-03-07T06:07:04.273868+00:00",
+      "ingested_at": "2026-12-06T13:10:09.743513+00:00",
       "stripped_path": "data/raw/8800_stripped.txt"
     },
     "36034": {
@@ -1117,9 +1141,9 @@
         "Dostoyevsky, Fyodor, 1821-1881 -- Translations into English",
         "PG"
       ],
-      "word_count": 118706,
+      "word_count": 118662,
       "raw_path": "data/raw/36034.txt",
-      "ingested_at": "2026-03-07T06:07:05.271061+00:00",
+      "ingested_at": "2026-12-06T13:06:12.259033+00:00",
       "stripped_path": "data/raw/36034_stripped.txt"
     },
     "26184": {
@@ -1131,9 +1155,9 @@
         "Sabotage",
         "UH"
       ],
-      "word_count": 9147,
+      "word_count": 9146,
       "raw_path": "data/raw/26184.txt",
-      "ingested_at": "2026-03-07T06:07:05.964698+00:00",
+      "ingested_at": "2026-12-06T13:12:36.240968+00:00",
       "stripped_path": "data/raw/26184_stripped.txt"
     },
     "55": {
@@ -1167,8 +1191,16 @@
       "id": 1998,
       "word_count": 110900,
       "raw_path": "data/raw/1998.txt",
-      "ingested_at": "2026-11-22T12:26:26.048083+00:00",
-      "stripped_path": "data/raw/1998_stripped.txt"
+      "ingested_at": "2026-12-06T13:05:47.327124+00:00",
+      "stripped_path": "data/raw/1998_stripped.txt",
+      "title": "Thus Spake Zarathustra: A Book for All and None",
+      "author": "Nietzsche, Friedrich Wilhelm",
+      "language": "en",
+      "subjects": [
+        "Superman (Philosophical concept)",
+        "Philosophy, German",
+        "B"
+      ]
     },
     "120": {
       "id": 120,
@@ -1199,7 +1231,7 @@
       ],
       "word_count": 204653,
       "raw_path": "data/raw/7142.txt",
-      "ingested_at": "2026-03-07T06:07:10.024300+00:00",
+      "ingested_at": "2026-12-06T13:12:43.318459+00:00",
       "stripped_path": "data/raw/7142_stripped.txt"
     },
     "72679": {
@@ -1214,15 +1246,26 @@
       ],
       "word_count": 21210,
       "raw_path": "data/raw/72679.txt",
-      "ingested_at": "2026-03-07T06:07:10.761569+00:00",
+      "ingested_at": "2026-12-06T13:12:44.163646+00:00",
       "stripped_path": "data/raw/72679_stripped.txt"
     },
     "1399": {
       "id": 1399,
       "word_count": 349763,
       "raw_path": "data/raw/1399.txt",
-      "ingested_at": "2026-11-22T12:26:21.881777+00:00",
-      "stripped_path": "data/raw/1399_stripped.txt"
+      "ingested_at": "2026-12-06T13:12:52.176989+00:00",
+      "stripped_path": "data/raw/1399_stripped.txt",
+      "title": "Anna Karenina",
+      "author": "Tolstoy, Leo, graf",
+      "language": "en",
+      "subjects": [
+        "Adultery -- Fiction",
+        "Didactic fiction",
+        "Love stories",
+        "Married women -- Fiction",
+        "Russia -- Fiction",
+        "PG"
+      ]
     },
     "78112": {
       "id": 78112,
@@ -1231,7 +1274,7 @@
       "language": "en",
       "word_count": 13665,
       "raw_path": "data/raw/78112.txt",
-      "ingested_at": "2026-03-07T06:07:13.774627+00:00",
+      "ingested_at": "2026-12-06T13:08:56.389604+00:00",
       "stripped_path": "data/raw/78112_stripped.txt"
     },
     "15399": {
@@ -1247,7 +1290,7 @@
       ],
       "word_count": 82569,
       "raw_path": "data/raw/15399.txt",
-      "ingested_at": "2026-03-07T06:07:14.596399+00:00",
+      "ingested_at": "2026-12-06T13:12:53.937144+00:00",
       "stripped_path": "data/raw/15399_stripped.txt"
     },
     "16": {
@@ -1266,7 +1309,7 @@
       ],
       "word_count": 47268,
       "raw_path": "data/raw/16.txt",
-      "ingested_at": "2026-03-07T06:07:15.380368+00:00",
+      "ingested_at": "2026-12-06T13:06:21.830196+00:00",
       "stripped_path": "data/raw/16_stripped.txt"
     },
     "41445": {
@@ -1286,7 +1329,7 @@
       ],
       "word_count": 72699,
       "raw_path": "data/raw/41445.txt",
-      "ingested_at": "2026-03-07T06:07:16.159665+00:00",
+      "ingested_at": "2026-12-06T13:09:35.511137+00:00",
       "stripped_path": "data/raw/41445_stripped.txt"
     },
     "78118": {
@@ -1314,9 +1357,9 @@
         "Frankenstein's monster (Fictitious character) -- Fiction",
         "PR"
       ],
-      "word_count": 77977,
+      "word_count": 77965,
       "raw_path": "data/raw/42324.txt",
-      "ingested_at": "2026-03-07T06:07:17.708582+00:00",
+      "ingested_at": "2026-12-06T13:12:55.621183+00:00",
       "stripped_path": "data/raw/42324_stripped.txt"
     },
     "161": {
@@ -1352,9 +1395,9 @@
         "World history",
         "D"
       ],
-      "word_count": 463818,
+      "word_count": 463795,
       "raw_path": "data/raw/45368.txt",
-      "ingested_at": "2026-03-07T06:07:20.055982+00:00",
+      "ingested_at": "2026-12-06T13:13:08.048497+00:00",
       "stripped_path": "data/raw/45368_stripped.txt"
     },
     "1497": {
@@ -1372,7 +1415,7 @@
       ],
       "word_count": 216285,
       "raw_path": "data/raw/1497.txt",
-      "ingested_at": "2026-03-07T06:07:20.946739+00:00",
+      "ingested_at": "2026-12-06T13:06:02.663350+00:00",
       "stripped_path": "data/raw/1497_stripped.txt"
     },
     "209": {
@@ -1390,7 +1433,7 @@
       ],
       "word_count": 42277,
       "raw_path": "data/raw/209.txt",
-      "ingested_at": "2026-03-07T06:07:21.719947+00:00",
+      "ingested_at": "2026-12-06T13:05:41.697391+00:00",
       "stripped_path": "data/raw/209_stripped.txt"
     },
     "215": {
@@ -1411,7 +1454,7 @@
       ],
       "word_count": 31824,
       "raw_path": "data/raw/215.txt",
-      "ingested_at": "2026-03-07T06:07:22.461137+00:00",
+      "ingested_at": "2026-12-06T13:13:09.040662+00:00",
       "stripped_path": "data/raw/215_stripped.txt"
     },
     "3268": {
@@ -1432,7 +1475,7 @@
       ],
       "word_count": 290378,
       "raw_path": "data/raw/3268.txt",
-      "ingested_at": "2026-03-07T06:07:23.497561+00:00",
+      "ingested_at": "2026-12-06T13:13:16.634953+00:00",
       "stripped_path": "data/raw/3268_stripped.txt"
     },
     "165": {
@@ -1450,9 +1493,9 @@
         "Dentists -- Fiction",
         "PS"
       ],
-      "word_count": 112642,
+      "word_count": 112631,
       "raw_path": "data/raw/165.txt",
-      "ingested_at": "2026-03-07T06:07:24.320977+00:00",
+      "ingested_at": "2026-12-06T13:13:19.314092+00:00",
       "stripped_path": "data/raw/165_stripped.txt"
     },
     "4363": {
@@ -1460,7 +1503,15 @@
       "word_count": 62655,
       "raw_path": "data/raw/4363.txt",
       "ingested_at": "2026-11-29T14:10:54.377773+00:00",
-      "stripped_path": "data/raw/4363_stripped.txt"
+      "stripped_path": "data/raw/4363_stripped.txt",
+      "title": "Beyond Good and Evil",
+      "author": "Nietzsche, Friedrich Wilhelm",
+      "language": "en",
+      "subjects": [
+        "Ethics",
+        "Philosophy, German",
+        "B"
+      ]
     },
     "28189": {
       "id": 28189,
@@ -1472,9 +1523,9 @@
         "Senoi (Southeast Asian people)",
         "DS"
       ],
-      "word_count": 68321,
+      "word_count": 68306,
       "raw_path": "data/raw/28189.txt",
-      "ingested_at": "2026-03-07T06:07:26.518228+00:00",
+      "ingested_at": "2026-12-06T13:13:21.111925+00:00",
       "stripped_path": "data/raw/28189_stripped.txt"
     },
     "7735": {
@@ -1488,22 +1539,47 @@
       ],
       "word_count": 179789,
       "raw_path": "data/raw/7735.txt",
-      "ingested_at": "2026-03-07T06:07:27.401150+00:00",
+      "ingested_at": "2026-12-06T13:13:26.029194+00:00",
       "stripped_path": "data/raw/7735_stripped.txt"
     },
     "46": {
       "id": 46,
       "word_count": 28541,
       "raw_path": "data/raw/46.txt",
-      "ingested_at": "2026-11-22T12:24:44.298576+00:00",
-      "stripped_path": "data/raw/46_stripped.txt"
+      "ingested_at": "2026-12-06T13:05:44.531195+00:00",
+      "stripped_path": "data/raw/46_stripped.txt",
+      "title": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+      "author": "Dickens, Charles",
+      "language": "en",
+      "subjects": [
+        "Christmas stories",
+        "London (England) -- Fiction",
+        "Poor families -- Fiction",
+        "Ghost stories",
+        "Misers -- Fiction",
+        "Sick children -- Fiction",
+        "Scrooge, Ebenezer (Fictitious character) -- Fiction",
+        "PR"
+      ]
     },
     "730": {
       "id": 730,
       "word_count": 157969,
       "raw_path": "data/raw/730.txt",
       "ingested_at": "2026-11-29T13:30:58.998440+00:00",
-      "stripped_path": "data/raw/730_stripped.txt"
+      "stripped_path": "data/raw/730_stripped.txt",
+      "title": "Oliver Twist",
+      "author": "Dickens, Charles",
+      "language": "en",
+      "subjects": [
+        "Orphans -- Fiction",
+        "London (England) -- Fiction",
+        "Bildungsromans",
+        "Boys -- Fiction",
+        "Criminals -- Fiction",
+        "Kidnapping victims -- Fiction",
+        "PR"
+      ]
     },
     "3206": {
       "id": 3206,
@@ -1516,7 +1592,7 @@
       ],
       "word_count": 421,
       "raw_path": "data/raw/3206.txt",
-      "ingested_at": "2026-03-07T06:07:30.980097+00:00",
+      "ingested_at": "2026-12-06T13:13:26.336129+00:00",
       "stripped_path": "data/raw/3206_stripped.txt"
     },
     "2148": {
@@ -1524,7 +1600,17 @@
       "word_count": 95043,
       "raw_path": "data/raw/2148.txt",
       "ingested_at": "2026-11-29T13:41:59.899589+00:00",
-      "stripped_path": "data/raw/2148_stripped.txt"
+      "stripped_path": "data/raw/2148_stripped.txt",
+      "title": "The Works of Edgar Allan Poe — Volume 2",
+      "author": "Poe, Edgar Allan",
+      "language": "en",
+      "subjects": [
+        "Short stories",
+        "Fantasy fiction",
+        "Horror tales, American",
+        "American fiction -- 19th century",
+        "PS"
+      ]
     },
     "1946": {
       "id": 1946,
@@ -1536,9 +1622,9 @@
         "War",
         "U"
       ],
-      "word_count": 293756,
+      "word_count": 293743,
       "raw_path": "data/raw/1946.txt",
-      "ingested_at": "2026-03-07T06:07:33.186633+00:00",
+      "ingested_at": "2026-12-06T13:13:32.899651+00:00",
       "stripped_path": "data/raw/1946_stripped.txt"
     },
     "10636": {
@@ -1555,7 +1641,7 @@
       ],
       "word_count": 370127,
       "raw_path": "data/raw/10636.txt",
-      "ingested_at": "2026-03-07T06:07:34.127352+00:00",
+      "ingested_at": "2026-12-06T13:13:38.657892+00:00",
       "stripped_path": "data/raw/10636_stripped.txt"
     },
     "1001": {
@@ -1571,7 +1657,7 @@
       ],
       "word_count": 38044,
       "raw_path": "data/raw/1001.txt",
-      "ingested_at": "2026-03-07T06:07:34.907988+00:00",
+      "ingested_at": "2026-12-06T13:13:39.687046+00:00",
       "stripped_path": "data/raw/1001_stripped.txt"
     },
     "69087": {
@@ -1589,15 +1675,25 @@
       ],
       "word_count": 70727,
       "raw_path": "data/raw/69087.txt",
-      "ingested_at": "2026-03-07T06:07:35.728771+00:00",
+      "ingested_at": "2026-12-06T13:05:34.592337+00:00",
       "stripped_path": "data/raw/69087_stripped.txt"
     },
     "996": {
       "id": 996,
       "word_count": 427246,
       "raw_path": "data/raw/996.txt",
-      "ingested_at": "2026-11-22T12:25:43.616157+00:00",
-      "stripped_path": "data/raw/996_stripped.txt"
+      "ingested_at": "2026-12-06T13:12:19.327074+00:00",
+      "stripped_path": "data/raw/996_stripped.txt",
+      "title": "Don Quixote",
+      "author": "Cervantes Saavedra, Miguel de",
+      "language": "en",
+      "subjects": [
+        "Spain -- Social life and customs -- 16th century -- Fiction",
+        "Knights and knighthood -- Spain -- Fiction",
+        "Picaresque literature",
+        "Romances",
+        "PQ"
+      ]
     },
     "6271": {
       "id": 6271,
@@ -1610,7 +1706,7 @@
       ],
       "word_count": 20135,
       "raw_path": "data/raw/6271.txt",
-      "ingested_at": "2026-03-07T06:07:37.413754+00:00",
+      "ingested_at": "2026-12-06T13:13:40.456239+00:00",
       "stripped_path": "data/raw/6271_stripped.txt"
     },
     "34901": {
@@ -1622,9 +1718,9 @@
         "Liberty",
         "JC"
       ],
-      "word_count": 52067,
+      "word_count": 52040,
       "raw_path": "data/raw/34901.txt",
-      "ingested_at": "2026-03-07T06:07:42.604354+00:00",
+      "ingested_at": "2026-12-06T13:05:33.316469+00:00",
       "stripped_path": "data/raw/34901_stripped.txt"
     },
     "20417": {
@@ -1636,9 +1732,9 @@
         "Science",
         "Q"
       ],
-      "word_count": 106829,
+      "word_count": 106810,
       "raw_path": "data/raw/20417.txt",
-      "ingested_at": "2026-03-07T06:07:43.597834+00:00",
+      "ingested_at": "2026-12-06T13:13:43.179602+00:00",
       "stripped_path": "data/raw/20417_stripped.txt"
     },
     "20738": {
@@ -1654,7 +1750,7 @@
       ],
       "word_count": 140841,
       "raw_path": "data/raw/20738.txt",
-      "ingested_at": "2026-03-07T06:07:51.442648+00:00",
+      "ingested_at": "2026-12-06T13:13:46.650632+00:00",
       "stripped_path": "data/raw/20738_stripped.txt"
     },
     "39647": {
@@ -1668,7 +1764,7 @@
       ],
       "word_count": 114158,
       "raw_path": "data/raw/39647.txt",
-      "ingested_at": "2026-03-07T06:07:59.783370+00:00",
+      "ingested_at": "2026-12-06T13:13:49.277775+00:00",
       "stripped_path": "data/raw/39647_stripped.txt"
     },
     "20203": {
@@ -1681,17 +1777,25 @@
         "Statesmen -- United States -- Biography",
         "E300"
       ],
-      "word_count": 76195,
+      "word_count": 76203,
       "raw_path": "data/raw/20203.txt",
-      "ingested_at": "2026-03-07T06:08:00.757381+00:00",
+      "ingested_at": "2026-12-06T13:06:09.539638+00:00",
       "stripped_path": "data/raw/20203_stripped.txt"
     },
     "2814": {
       "id": 2814,
       "word_count": 67559,
       "raw_path": "data/raw/2814.txt",
-      "ingested_at": "2026-11-22T12:25:49.449846+00:00",
-      "stripped_path": "data/raw/2814_stripped.txt"
+      "ingested_at": "2026-12-06T13:10:58.440764+00:00",
+      "stripped_path": "data/raw/2814_stripped.txt",
+      "title": "Dubliners",
+      "author": "Joyce, James",
+      "language": "en",
+      "subjects": [
+        "Short stories",
+        "Dublin (Ireland) -- Fiction",
+        "PR"
+      ]
     },
     "10": {
       "id": 10,
@@ -1703,7 +1807,7 @@
       ],
       "word_count": 821496,
       "raw_path": "data/raw/10.txt",
-      "ingested_at": "2026-03-07T06:08:02.646932+00:00",
+      "ingested_at": "2026-12-06T13:07:53.645774+00:00",
       "stripped_path": "data/raw/10_stripped.txt"
     },
     "1719": {
@@ -1722,7 +1826,7 @@
       ],
       "word_count": 17495,
       "raw_path": "data/raw/1719.txt",
-      "ingested_at": "2026-03-07T06:08:04.722840+00:00",
+      "ingested_at": "2026-12-06T13:13:49.882679+00:00",
       "stripped_path": "data/raw/1719_stripped.txt"
     },
     "73887": {
@@ -1737,7 +1841,7 @@
       ],
       "word_count": 109904,
       "raw_path": "data/raw/73887.txt",
-      "ingested_at": "2026-03-07T06:08:05.557276+00:00",
+      "ingested_at": "2026-12-06T13:13:51.863650+00:00",
       "stripped_path": "data/raw/73887_stripped.txt"
     },
     "19315": {
@@ -1751,7 +1855,7 @@
       ],
       "word_count": 28364,
       "raw_path": "data/raw/19315.txt",
-      "ingested_at": "2026-03-07T06:08:06.732922+00:00",
+      "ingested_at": "2026-12-06T13:13:52.912015+00:00",
       "stripped_path": "data/raw/19315_stripped.txt"
     },
     "51912": {
@@ -1765,9 +1869,9 @@
         "Politicians -- Fiction",
         "PS"
       ],
-      "word_count": 98410,
+      "word_count": 98389,
       "raw_path": "data/raw/51912.txt",
-      "ingested_at": "2026-03-07T06:08:07.557560+00:00",
+      "ingested_at": "2026-12-06T13:13:55.252745+00:00",
       "stripped_path": "data/raw/51912_stripped.txt"
     },
     "50498": {
@@ -1780,9 +1884,9 @@
         "Marriage -- Fiction",
         "PS"
       ],
-      "word_count": 142932,
+      "word_count": 142920,
       "raw_path": "data/raw/50498.txt",
-      "ingested_at": "2026-03-07T06:08:08.394479+00:00",
+      "ingested_at": "2026-12-06T13:13:58.624242+00:00",
       "stripped_path": "data/raw/50498_stripped.txt"
     },
     "1023": {
@@ -1803,7 +1907,7 @@
       ],
       "word_count": 353463,
       "raw_path": "data/raw/1023.txt",
-      "ingested_at": "2026-03-07T20:11:22.680062+00:00",
+      "ingested_at": "2026-12-06T13:14:06.957253+00:00",
       "stripped_path": "data/raw/1023_stripped.txt"
     },
     "78120": {
@@ -1813,7 +1917,7 @@
       "language": "en",
       "word_count": 55058,
       "raw_path": "data/raw/78120.txt",
-      "ingested_at": "2026-03-07T20:11:28.321184+00:00",
+      "ingested_at": "2026-12-06T13:07:20.260992+00:00",
       "stripped_path": "data/raw/78120_stripped.txt"
     },
     "46415": {
@@ -1826,9 +1930,9 @@
         "Botanists -- Great Britain -- Biography",
         "QK"
       ],
-      "word_count": 120811,
+      "word_count": 120791,
       "raw_path": "data/raw/46415.txt",
-      "ingested_at": "2026-03-07T20:11:33.171613+00:00",
+      "ingested_at": "2026-12-06T13:14:09.580063+00:00",
       "stripped_path": "data/raw/46415_stripped.txt"
     },
     "15272": {
@@ -1842,9 +1946,9 @@
         "Virtues -- Poetry",
         "PR"
       ],
-      "word_count": 74563,
+      "word_count": 74562,
       "raw_path": "data/raw/15272.txt",
-      "ingested_at": "2026-03-07T20:11:36.070303+00:00",
+      "ingested_at": "2026-12-06T13:14:10.872422+00:00",
       "stripped_path": "data/raw/15272_stripped.txt"
     },
     "78121": {
@@ -1858,7 +1962,7 @@
       ],
       "word_count": 19108,
       "raw_path": "data/raw/78121.txt",
-      "ingested_at": "2026-03-07T20:11:36.958615+00:00",
+      "ingested_at": "2026-12-06T13:09:10.000680+00:00",
       "stripped_path": "data/raw/78121_stripped.txt"
     },
     "78126": {
@@ -1868,7 +1972,7 @@
       "language": "en",
       "word_count": 80523,
       "raw_path": "data/raw/78126.txt",
-      "ingested_at": "2026-03-07T20:11:37.552081+00:00",
+      "ingested_at": "2026-12-06T13:08:34.068563+00:00",
       "stripped_path": "data/raw/78126_stripped.txt"
     },
     "12116": {
@@ -1885,9 +1989,9 @@
         "Children's poetry, German -- Translations into English",
         "PZ"
       ],
-      "word_count": 2377,
+      "word_count": 2361,
       "raw_path": "data/raw/12116.txt",
-      "ingested_at": "2026-03-07T20:11:38.534897+00:00",
+      "ingested_at": "2026-12-06T13:14:11.209435+00:00",
       "stripped_path": "data/raw/12116_stripped.txt"
     },
     "16966": {
@@ -1899,9 +2003,9 @@
         "Shakespeare, William, 1564-1616 -- Tragedies",
         "PR"
       ],
-      "word_count": 171240,
+      "word_count": 171227,
       "raw_path": "data/raw/16966.txt",
-      "ingested_at": "2026-03-07T20:11:40.538985+00:00",
+      "ingested_at": "2026-12-06T13:14:14.118167+00:00",
       "stripped_path": "data/raw/16966_stripped.txt"
     },
     "10007": {
@@ -1916,7 +2020,7 @@
       ],
       "word_count": 28103,
       "raw_path": "data/raw/10007.txt",
-      "ingested_at": "2026-03-07T20:11:41.209524+00:00",
+      "ingested_at": "2026-12-06T13:10:04.266211+00:00",
       "stripped_path": "data/raw/10007_stripped.txt"
     },
     "3825": {
@@ -1935,7 +2039,7 @@
       ],
       "word_count": 33555,
       "raw_path": "data/raw/3825.txt",
-      "ingested_at": "2026-03-07T20:11:41.895655+00:00",
+      "ingested_at": "2026-12-06T13:14:14.850592+00:00",
       "stripped_path": "data/raw/3825_stripped.txt"
     },
     "78122": {
@@ -1945,7 +2049,7 @@
       "language": "en",
       "word_count": 300431,
       "raw_path": "data/raw/78122.txt",
-      "ingested_at": "2026-03-07T20:11:42.558490+00:00",
+      "ingested_at": "2026-12-06T13:06:50.170469+00:00",
       "stripped_path": "data/raw/78122_stripped.txt"
     },
     "27827": {
@@ -1958,9 +2062,9 @@
         "Sex",
         "HQ"
       ],
-      "word_count": 59080,
+      "word_count": 59053,
       "raw_path": "data/raw/27827.txt",
-      "ingested_at": "2026-03-07T20:11:43.820530+00:00",
+      "ingested_at": "2026-12-06T13:08:14.142911+00:00",
       "stripped_path": "data/raw/27827_stripped.txt"
     },
     "37683": {
@@ -1981,22 +2085,57 @@
       "id": 135,
       "word_count": 565612,
       "raw_path": "data/raw/135.txt",
-      "ingested_at": "2026-11-22T12:25:34.624331+00:00",
-      "stripped_path": "data/raw/135_stripped.txt"
+      "ingested_at": "2026-12-06T13:14:27.846354+00:00",
+      "stripped_path": "data/raw/135_stripped.txt",
+      "title": "Les Misérables",
+      "author": "Hugo, Victor",
+      "language": "en",
+      "subjects": [
+        "Historical fiction",
+        "Orphans -- Fiction",
+        "Paris (France) -- Fiction",
+        "Epic literature",
+        "Ex-convicts -- Fiction",
+        "PQ"
+      ]
     },
     "521": {
       "id": 521,
       "word_count": 120920,
       "raw_path": "data/raw/521.txt",
-      "ingested_at": "2026-11-22T12:26:30.081160+00:00",
-      "stripped_path": "data/raw/521_stripped.txt"
+      "ingested_at": "2026-12-06T13:14:30.409168+00:00",
+      "stripped_path": "data/raw/521_stripped.txt",
+      "title": "The Life and Adventures of Robinson Crusoe",
+      "author": "Defoe, Daniel",
+      "language": "en",
+      "subjects": [
+        "Shipwreck survival -- Fiction",
+        "Islands -- Fiction",
+        "Crusoe, Robinson (Fictitious character) -- Fiction",
+        "Atlantic Ocean -- Fiction",
+        "Adventure stories",
+        "Castaways -- Fiction",
+        "PR"
+      ]
     },
     "30254": {
       "id": 30254,
       "word_count": 188899,
       "raw_path": "data/raw/30254.txt",
-      "ingested_at": "2026-11-22T12:26:05.800510+00:00",
-      "stripped_path": "data/raw/30254_stripped.txt"
+      "ingested_at": "2026-12-06T13:14:34.353934+00:00",
+      "stripped_path": "data/raw/30254_stripped.txt",
+      "title": "The Romance of Lust: A classic Victorian erotic novel",
+      "author": "Anonymous",
+      "language": "en",
+      "subjects": [
+        "Incest -- Fiction",
+        "Erotic fiction",
+        "Pornography",
+        "Sexual dominance and submission -- Fiction",
+        "Corporal punishment -- Fiction",
+        "Rape -- Fiction",
+        "PR"
+      ]
     },
     "45109": {
       "id": 45109,
@@ -2010,7 +2149,7 @@
       ],
       "word_count": 11064,
       "raw_path": "data/raw/45109.txt",
-      "ingested_at": "2026-03-07T21:08:44.781423+00:00",
+      "ingested_at": "2026-12-06T13:14:34.951234+00:00",
       "stripped_path": "data/raw/45109_stripped.txt"
     },
     "132": {
@@ -2025,7 +2164,7 @@
       ],
       "word_count": 55121,
       "raw_path": "data/raw/132.txt",
-      "ingested_at": "2026-03-07T21:08:47.827473+00:00",
+      "ingested_at": "2026-12-06T13:12:05.859052+00:00",
       "stripped_path": "data/raw/132_stripped.txt"
     },
     "6130": {
@@ -2042,7 +2181,7 @@
       ],
       "word_count": 189218,
       "raw_path": "data/raw/6130.txt",
-      "ingested_at": "2026-03-07T21:08:49.557919+00:00",
+      "ingested_at": "2026-12-06T13:14:40.543730+00:00",
       "stripped_path": "data/raw/6130_stripped.txt"
     },
     "10676": {
@@ -2058,7 +2197,7 @@
       ],
       "word_count": 115137,
       "raw_path": "data/raw/10676.txt",
-      "ingested_at": "2026-03-07T21:08:50.176806+00:00",
+      "ingested_at": "2026-12-06T13:14:43.945020+00:00",
       "stripped_path": "data/raw/10676_stripped.txt"
     },
     "45502": {
@@ -2073,7 +2212,7 @@
       ],
       "word_count": 81813,
       "raw_path": "data/raw/45502.txt",
-      "ingested_at": "2026-03-07T21:08:50.986537+00:00",
+      "ingested_at": "2026-12-06T13:14:46.319032+00:00",
       "stripped_path": "data/raw/45502_stripped.txt"
     },
     "1524": {
@@ -2094,7 +2233,7 @@
       ],
       "word_count": 31960,
       "raw_path": "data/raw/1524.txt",
-      "ingested_at": "2026-03-07T21:08:52.133592+00:00",
+      "ingested_at": "2026-12-06T13:14:47.709932+00:00",
       "stripped_path": "data/raw/1524_stripped.txt"
     },
     "41": {
@@ -2124,9 +2263,9 @@
         "Bible. Genesis -- History of Biblical events -- Poetry",
         "PR"
       ],
-      "word_count": 80272,
+      "word_count": 80284,
       "raw_path": "data/raw/26.txt",
-      "ingested_at": "2026-03-07T21:08:53.563858+00:00",
+      "ingested_at": "2026-12-06T13:14:51.114785+00:00",
       "stripped_path": "data/raw/26_stripped.txt"
     },
     "779": {
@@ -2143,7 +2282,7 @@
       ],
       "word_count": 19716,
       "raw_path": "data/raw/779.txt",
-      "ingested_at": "2026-03-07T21:08:55.053938+00:00",
+      "ingested_at": "2026-12-06T13:14:52.199234+00:00",
       "stripped_path": "data/raw/779_stripped.txt"
     },
     "158": {
@@ -2151,14 +2290,43 @@
       "word_count": 157558,
       "raw_path": "data/raw/158.txt",
       "ingested_at": "2026-11-29T13:45:03.351107+00:00",
-      "stripped_path": "data/raw/158_stripped.txt"
+      "stripped_path": "data/raw/158_stripped.txt",
+      "title": "Emma",
+      "author": "Austen, Jane",
+      "language": "en",
+      "subjects": [
+        "Humorous stories",
+        "England -- Fiction",
+        "Young women -- Fiction",
+        "Love stories",
+        "Fathers and daughters -- Fiction",
+        "Bildungsromans",
+        "Mate selection -- Fiction",
+        "Female friendship -- Fiction",
+        "PR"
+      ]
     },
     "514": {
       "id": 514,
       "word_count": 186112,
       "raw_path": "data/raw/514.txt",
       "ingested_at": "2026-11-29T13:17:15.072930+00:00",
-      "stripped_path": "data/raw/514_stripped.txt"
+      "stripped_path": "data/raw/514_stripped.txt",
+      "title": "Little Women",
+      "author": "Alcott, Louisa May",
+      "language": "en",
+      "subjects": [
+        "Autobiographical fiction",
+        "Young women -- Fiction",
+        "Sisters -- Fiction",
+        "Domestic fiction",
+        "Family life -- New England -- Fiction",
+        "New England -- Fiction",
+        "Bildungsromans",
+        "Mothers and daughters -- Fiction",
+        "March family (Fictitious characters) -- Fiction",
+        "PS"
+      ]
     },
     "3300": {
       "id": 3300,
@@ -2171,7 +2339,7 @@
       ],
       "word_count": 381076,
       "raw_path": "data/raw/3300.txt",
-      "ingested_at": "2026-03-07T21:08:57.147653+00:00",
+      "ingested_at": "2026-12-06T13:05:59.523790+00:00",
       "stripped_path": "data/raw/3300_stripped.txt"
     },
     "600": {
@@ -2187,7 +2355,7 @@
       ],
       "word_count": 44132,
       "raw_path": "data/raw/600.txt",
-      "ingested_at": "2026-03-07T21:08:57.731044+00:00",
+      "ingested_at": "2026-12-06T13:14:53.639721+00:00",
       "stripped_path": "data/raw/600_stripped.txt"
     },
     "2638": {
@@ -2202,7 +2370,7 @@
       ],
       "word_count": 241545,
       "raw_path": "data/raw/2638.txt",
-      "ingested_at": "2026-03-07T21:08:58.390336+00:00",
+      "ingested_at": "2026-12-06T13:15:01.961656+00:00",
       "stripped_path": "data/raw/2638_stripped.txt"
     },
     "8438": {
@@ -2217,7 +2385,7 @@
       ],
       "word_count": 113322,
       "raw_path": "data/raw/8438.txt",
-      "ingested_at": "2026-03-07T21:08:59.006559+00:00",
+      "ingested_at": "2026-12-06T13:15:04.928284+00:00",
       "stripped_path": "data/raw/8438_stripped.txt"
     },
     "3011": {
@@ -2230,9 +2398,9 @@
         "Lady of the Lake (Legendary character) -- Romances",
         "PR"
       ],
-      "word_count": 78511,
+      "word_count": 78494,
       "raw_path": "data/raw/3011.txt",
-      "ingested_at": "2026-03-07T21:08:59.727883+00:00",
+      "ingested_at": "2026-12-06T13:15:08.150657+00:00",
       "stripped_path": "data/raw/3011_stripped.txt"
     },
     "245": {
@@ -2248,9 +2416,9 @@
         "Twain, Mark, 1835-1910 -- Travel -- Mississippi River",
         "PS"
       ],
-      "word_count": 144504,
+      "word_count": 144485,
       "raw_path": "data/raw/245.txt",
-      "ingested_at": "2026-03-07T21:09:00.340994+00:00",
+      "ingested_at": "2026-12-06T13:11:59.711234+00:00",
       "stripped_path": "data/raw/245_stripped.txt"
     },
     "1934": {
@@ -2265,7 +2433,7 @@
       ],
       "word_count": 5539,
       "raw_path": "data/raw/1934.txt",
-      "ingested_at": "2026-03-07T21:09:01.034457+00:00",
+      "ingested_at": "2026-12-06T13:15:08.677604+00:00",
       "stripped_path": "data/raw/1934_stripped.txt"
     },
     "1228": {
@@ -2280,7 +2448,7 @@
       ],
       "word_count": 155526,
       "raw_path": "data/raw/1228.txt",
-      "ingested_at": "2026-03-07T21:09:01.674765+00:00",
+      "ingested_at": "2026-12-06T13:11:19.850190+00:00",
       "stripped_path": "data/raw/1228_stripped.txt"
     },
     "2097": {
@@ -2288,7 +2456,16 @@
       "word_count": 43095,
       "raw_path": "data/raw/2097.txt",
       "ingested_at": "2026-11-29T13:51:24.860296+00:00",
-      "stripped_path": "data/raw/2097_stripped.txt"
+      "stripped_path": "data/raw/2097_stripped.txt",
+      "title": "The Sign of the Four",
+      "author": "Doyle, Arthur Conan",
+      "language": "en",
+      "subjects": [
+        "Holmes, Sherlock (Fictitious character) -- Fiction",
+        "Private investigators -- England -- Fiction",
+        "Detective and mystery stories",
+        "PR"
+      ]
     },
     "110": {
       "id": 110,
@@ -2311,7 +2488,7 @@
       ],
       "word_count": 150042,
       "raw_path": "data/raw/110.txt",
-      "ingested_at": "2026-03-07T21:09:03.378790+00:00",
+      "ingested_at": "2026-12-06T13:15:13.799405+00:00",
       "stripped_path": "data/raw/110_stripped.txt"
     },
     "11030": {
@@ -2328,7 +2505,7 @@
       ],
       "word_count": 83372,
       "raw_path": "data/raw/11030.txt",
-      "ingested_at": "2026-03-07T21:09:03.985568+00:00",
+      "ingested_at": "2026-12-06T13:15:16.792245+00:00",
       "stripped_path": "data/raw/11030_stripped.txt"
     },
     "67098": {
@@ -2348,7 +2525,7 @@
       ],
       "word_count": 23055,
       "raw_path": "data/raw/67098.txt",
-      "ingested_at": "2026-03-07T21:09:04.636353+00:00",
+      "ingested_at": "2026-12-06T13:15:17.690923+00:00",
       "stripped_path": "data/raw/67098_stripped.txt"
     },
     "35": {
@@ -2356,7 +2533,16 @@
       "word_count": 32454,
       "raw_path": "data/raw/35.txt",
       "ingested_at": "2026-11-29T14:12:29.628375+00:00",
-      "stripped_path": "data/raw/35_stripped.txt"
+      "stripped_path": "data/raw/35_stripped.txt",
+      "title": "The Time Machine",
+      "author": "Wells, H. G. (Herbert George)",
+      "language": "en",
+      "subjects": [
+        "Science fiction",
+        "Time travel -- Fiction",
+        "Dystopias -- Fiction",
+        "PR"
+      ]
     },
     "1322": {
       "id": 1322,
@@ -2369,7 +2555,7 @@
       ],
       "word_count": 121712,
       "raw_path": "data/raw/1322.txt",
-      "ingested_at": "2026-03-07T21:09:06.456066+00:00",
+      "ingested_at": "2026-12-06T13:15:21.488393+00:00",
       "stripped_path": "data/raw/1322_stripped.txt"
     },
     "2147": {
@@ -2386,7 +2572,7 @@
       ],
       "word_count": 90359,
       "raw_path": "data/raw/2147.txt",
-      "ingested_at": "2026-03-07T21:09:07.069346+00:00",
+      "ingested_at": "2026-12-06T13:09:45.751133+00:00",
       "stripped_path": "data/raw/2147_stripped.txt"
     },
     "164": {
@@ -2404,7 +2590,7 @@
       ],
       "word_count": 104672,
       "raw_path": "data/raw/164.txt",
-      "ingested_at": "2026-03-07T21:09:07.684652+00:00",
+      "ingested_at": "2026-12-06T13:15:24.249854+00:00",
       "stripped_path": "data/raw/164_stripped.txt"
     },
     "21765": {
@@ -2422,7 +2608,7 @@
       ],
       "word_count": 125333,
       "raw_path": "data/raw/21765.txt",
-      "ingested_at": "2026-03-07T21:09:08.302149+00:00",
+      "ingested_at": "2026-12-06T13:15:27.692181+00:00",
       "stripped_path": "data/raw/21765_stripped.txt"
     },
     "4280": {
@@ -2439,7 +2625,7 @@
       ],
       "word_count": 209061,
       "raw_path": "data/raw/4280.txt",
-      "ingested_at": "2026-03-07T21:09:08.949721+00:00",
+      "ingested_at": "2026-12-06T13:15:31.635462+00:00",
       "stripped_path": "data/raw/4280_stripped.txt"
     },
     "57724": {
@@ -2452,9 +2638,9 @@
         "Canada -- Biography -- Dictionaries",
         "F1001"
       ],
-      "word_count": 662995,
+      "word_count": 662975,
       "raw_path": "data/raw/57724.txt",
-      "ingested_at": "2026-03-07T21:09:09.699937+00:00",
+      "ingested_at": "2026-12-06T13:15:47.356506+00:00",
       "stripped_path": "data/raw/57724_stripped.txt"
     },
     "4217": {
@@ -2472,7 +2658,7 @@
       ],
       "word_count": 84828,
       "raw_path": "data/raw/4217.txt",
-      "ingested_at": "2026-03-07T21:09:10.421437+00:00",
+      "ingested_at": "2026-12-06T13:15:50.240209+00:00",
       "stripped_path": "data/raw/4217_stripped.txt"
     },
     "24790": {
@@ -2492,7 +2678,7 @@
       ],
       "word_count": 212728,
       "raw_path": "data/raw/24790.txt",
-      "ingested_at": "2026-03-07T21:09:11.177533+00:00",
+      "ingested_at": "2026-12-06T13:15:55.879237+00:00",
       "stripped_path": "data/raw/24790_stripped.txt"
     },
     "65238": {
@@ -2528,7 +2714,7 @@
       ],
       "word_count": 302384,
       "raw_path": "data/raw/599.txt",
-      "ingested_at": "2026-03-07T21:09:12.676758+00:00",
+      "ingested_at": "2026-12-06T13:16:01.528511+00:00",
       "stripped_path": "data/raw/599_stripped.txt"
     },
     "10681": {
@@ -2540,9 +2726,9 @@
         "English language -- Synonyms and antonyms",
         "PE"
       ],
-      "word_count": 201098,
+      "word_count": 201094,
       "raw_path": "data/raw/10681.txt",
-      "ingested_at": "2026-03-07T21:09:13.332907+00:00",
+      "ingested_at": "2026-12-06T13:16:08.813757+00:00",
       "stripped_path": "data/raw/10681_stripped.txt"
     },
     "36": {
@@ -2550,7 +2736,20 @@
       "word_count": 60075,
       "raw_path": "data/raw/36.txt",
       "ingested_at": "2026-11-29T14:12:42.327372+00:00",
-      "stripped_path": "data/raw/36_stripped.txt"
+      "stripped_path": "data/raw/36_stripped.txt",
+      "title": "The war of the worlds",
+      "author": "Wells, H. G. (Herbert George)",
+      "language": "en",
+      "subjects": [
+        "Science fiction",
+        "War stories",
+        "Martians -- Fiction",
+        "Mars (Planet) -- Fiction",
+        "Space warfare -- Fiction",
+        "Imaginary wars and battles -- Fiction",
+        "Life on other planets -- Fiction",
+        "PR"
+      ]
     },
     "2527": {
       "id": 2527,
@@ -2565,7 +2764,7 @@
       ],
       "word_count": 42503,
       "raw_path": "data/raw/2527.txt",
-      "ingested_at": "2026-03-07T21:09:14.496555+00:00",
+      "ingested_at": "2026-12-06T13:16:10.468678+00:00",
       "stripped_path": "data/raw/2527_stripped.txt"
     },
     "815": {
@@ -2581,7 +2780,7 @@
       ],
       "word_count": 187675,
       "raw_path": "data/raw/815.txt",
-      "ingested_at": "2026-03-07T21:09:15.144054+00:00",
+      "ingested_at": "2026-12-06T13:16:14.899828+00:00",
       "stripped_path": "data/raw/815_stripped.txt"
     },
     "49402": {
@@ -2594,9 +2793,9 @@
         "Black Hawk War, 1832",
         "E011"
       ],
-      "word_count": 155394,
+      "word_count": 155372,
       "raw_path": "data/raw/49402.txt",
-      "ingested_at": "2026-03-07T21:09:15.791177+00:00",
+      "ingested_at": "2026-12-06T13:16:17.893174+00:00",
       "stripped_path": "data/raw/49402_stripped.txt"
     },
     "12": {
@@ -2614,15 +2813,30 @@
       ],
       "word_count": 29752,
       "raw_path": "data/raw/12.txt",
-      "ingested_at": "2026-03-07T21:09:16.342713+00:00",
+      "ingested_at": "2026-12-06T13:16:18.723602+00:00",
       "stripped_path": "data/raw/12_stripped.txt"
     },
     "236": {
       "id": 236,
       "word_count": 50839,
       "raw_path": "data/raw/236.txt",
-      "ingested_at": "2026-11-22T12:25:12.656272+00:00",
-      "stripped_path": "data/raw/236_stripped.txt"
+      "ingested_at": "2026-12-06T13:16:20.135596+00:00",
+      "stripped_path": "data/raw/236_stripped.txt",
+      "title": "The Jungle Book",
+      "author": "Kipling, Rudyard",
+      "language": "en",
+      "subjects": [
+        "Short stories",
+        "Animals -- Fiction",
+        "Jungles -- Fiction",
+        "India -- Fiction",
+        "Jungle animals -- Fiction",
+        "Mowgli (Fictitious character) -- Fiction",
+        "Adventure stories, English",
+        "Feral children -- Fiction",
+        "India -- History -- 19th century -- Fiction",
+        "PR"
+      ]
     },
     "6133": {
       "id": 6133,
@@ -2639,7 +2853,7 @@
       ],
       "word_count": 53924,
       "raw_path": "data/raw/6133.txt",
-      "ingested_at": "2026-03-07T21:09:17.510573+00:00",
+      "ingested_at": "2026-12-06T13:16:21.387792+00:00",
       "stripped_path": "data/raw/6133_stripped.txt"
     },
     "19942": {
@@ -2652,9 +2866,9 @@
         "Optimism -- Fiction",
         "PQ"
       ],
-      "word_count": 35887,
+      "word_count": 35877,
       "raw_path": "data/raw/19942.txt",
-      "ingested_at": "2026-03-07T21:09:18.201071+00:00",
+      "ingested_at": "2026-12-06T13:16:22.225558+00:00",
       "stripped_path": "data/raw/19942_stripped.txt"
     },
     "1560": {
@@ -2670,9 +2884,9 @@
         "San Francisco (Calif.) -- Biography",
         "F850.5"
       ],
-      "word_count": 124443,
+      "word_count": 124430,
       "raw_path": "data/raw/1560.txt",
-      "ingested_at": "2026-03-07T21:09:18.816734+00:00",
+      "ingested_at": "2026-12-06T13:16:24.477227+00:00",
       "stripped_path": "data/raw/1560_stripped.txt"
     },
     "4367": {
@@ -2691,7 +2905,7 @@
       ],
       "word_count": 281128,
       "raw_path": "data/raw/4367.txt",
-      "ingested_at": "2026-03-07T21:09:19.472086+00:00",
+      "ingested_at": "2026-12-06T13:16:29.514498+00:00",
       "stripped_path": "data/raw/4367_stripped.txt"
     },
     "2848": {
@@ -2705,7 +2919,7 @@
       ],
       "word_count": 546148,
       "raw_path": "data/raw/2848.txt",
-      "ingested_at": "2026-03-07T21:09:20.185249+00:00",
+      "ingested_at": "2026-12-06T13:16:41.353408+00:00",
       "stripped_path": "data/raw/2848_stripped.txt"
     },
     "52319": {
@@ -2717,17 +2931,25 @@
         "Ethics",
         "B"
       ],
-      "word_count": 55362,
+      "word_count": 55347,
       "raw_path": "data/raw/52319.txt",
-      "ingested_at": "2026-03-07T21:09:21.771959+00:00",
+      "ingested_at": "2026-12-06T13:16:43.124069+00:00",
       "stripped_path": "data/raw/52319_stripped.txt"
     },
     "1251": {
       "id": 1251,
       "word_count": 168768,
       "raw_path": "data/raw/1251.txt",
-      "ingested_at": "2026-11-22T12:26:51.753299+00:00",
-      "stripped_path": "data/raw/1251_stripped.txt"
+      "ingested_at": "2026-12-06T13:16:46.326714+00:00",
+      "stripped_path": "data/raw/1251_stripped.txt",
+      "title": "Le Morte d'Arthur: Volume 1",
+      "author": "Malory, Thomas, Sir",
+      "language": "en",
+      "subjects": [
+        "Arthurian romances",
+        "Arthur, King -- Legends",
+        "PR"
+      ]
     },
     "6818": {
       "id": 6818,
@@ -2746,7 +2968,7 @@
       ],
       "word_count": 66121,
       "raw_path": "data/raw/6818.txt",
-      "ingested_at": "2026-03-07T21:09:23.515208+00:00",
+      "ingested_at": "2026-12-06T13:16:47.935584+00:00",
       "stripped_path": "data/raw/6818_stripped.txt"
     },
     "175": {
@@ -2766,7 +2988,7 @@
       ],
       "word_count": 85563,
       "raw_path": "data/raw/175.txt",
-      "ingested_at": "2026-03-07T21:09:24.122621+00:00",
+      "ingested_at": "2026-12-06T13:09:55.051295+00:00",
       "stripped_path": "data/raw/175_stripped.txt"
     },
     "1257": {
@@ -2783,7 +3005,7 @@
       ],
       "word_count": 229429,
       "raw_path": "data/raw/1257.txt",
-      "ingested_at": "2026-03-07T21:09:25.105936+00:00",
+      "ingested_at": "2026-12-06T13:16:51.899464+00:00",
       "stripped_path": "data/raw/1257_stripped.txt"
     },
     "5827": {
@@ -2799,7 +3021,7 @@
       ],
       "word_count": 42756,
       "raw_path": "data/raw/5827.txt",
-      "ingested_at": "2026-03-07T21:09:25.688728+00:00",
+      "ingested_at": "2026-12-06T13:16:52.848920+00:00",
       "stripped_path": "data/raw/5827_stripped.txt"
     },
     "57333": {
@@ -2816,7 +3038,7 @@
       ],
       "word_count": 957687,
       "raw_path": "data/raw/57333.txt",
-      "ingested_at": "2026-03-07T21:09:26.456009+00:00",
+      "ingested_at": "2026-12-06T13:17:15.510053+00:00",
       "stripped_path": "data/raw/57333_stripped.txt"
     },
     "147": {
@@ -2832,15 +3054,25 @@
       ],
       "word_count": 21997,
       "raw_path": "data/raw/147.txt",
-      "ingested_at": "2026-03-07T21:09:27.010566+00:00",
+      "ingested_at": "2026-12-06T13:17:16.339625+00:00",
       "stripped_path": "data/raw/147_stripped.txt"
     },
     "863": {
       "id": 863,
       "word_count": 56535,
       "raw_path": "data/raw/863.txt",
-      "ingested_at": "2026-11-22T12:26:23.810515+00:00",
-      "stripped_path": "data/raw/863_stripped.txt"
+      "ingested_at": "2026-12-06T13:07:10.326109+00:00",
+      "stripped_path": "data/raw/863_stripped.txt",
+      "title": "The Mysterious Affair at Styles",
+      "author": "Christie, Agatha",
+      "language": "en",
+      "subjects": [
+        "Private investigators -- England -- Fiction",
+        "Detective and mystery stories",
+        "Belgians -- England -- Fiction",
+        "Poirot, Hercule (Fictitious character) -- Fiction",
+        "PR"
+      ]
     },
     "52190": {
       "id": 52190,
@@ -2854,7 +3086,7 @@
       ],
       "word_count": 46898,
       "raw_path": "data/raw/52190.txt",
-      "ingested_at": "2026-03-07T21:09:28.275945+00:00",
+      "ingested_at": "2026-12-06T13:17:17.941082+00:00",
       "stripped_path": "data/raw/52190_stripped.txt"
     },
     "1600": {
@@ -2870,9 +3102,9 @@
         "B",
         "PA"
       ],
-      "word_count": 32603,
+      "word_count": 32593,
       "raw_path": "data/raw/1600.txt",
-      "ingested_at": "2026-03-07T21:09:28.942276+00:00",
+      "ingested_at": "2026-12-06T13:17:19.110222+00:00",
       "stripped_path": "data/raw/1600_stripped.txt"
     },
     "44646": {
@@ -2886,9 +3118,9 @@
         "France -- Foreign relations -- 1830-1848",
         "DC"
       ],
-      "word_count": 159800,
+      "word_count": 159781,
       "raw_path": "data/raw/44646.txt",
-      "ingested_at": "2026-03-07T21:09:29.691224+00:00",
+      "ingested_at": "2026-12-06T13:17:23.823196+00:00",
       "stripped_path": "data/raw/44646_stripped.txt"
     },
     "105": {
@@ -2896,7 +3128,23 @@
       "word_count": 83335,
       "raw_path": "data/raw/105.txt",
       "ingested_at": "2026-11-29T13:58:32.145327+00:00",
-      "stripped_path": "data/raw/105_stripped.txt"
+      "stripped_path": "data/raw/105_stripped.txt",
+      "title": "Persuasion",
+      "author": "Austen, Jane",
+      "language": "en",
+      "subjects": [
+        "England -- Social life and customs -- 19th century -- Fiction",
+        "Psychological fiction",
+        "Young women -- Fiction",
+        "Motherless families -- Fiction",
+        "Rejection (Psychology) -- Fiction",
+        "First loves -- Fiction",
+        "Dysfunctional families -- Fiction",
+        "Ship captains -- Fiction",
+        "Love stories",
+        "Regency fiction",
+        "PR"
+      ]
     },
     "108": {
       "id": 108,
@@ -2911,7 +3159,7 @@
       ],
       "word_count": 112116,
       "raw_path": "data/raw/108.txt",
-      "ingested_at": "2026-03-07T21:09:32.115167+00:00",
+      "ingested_at": "2026-12-06T13:09:24.671074+00:00",
       "stripped_path": "data/raw/108_stripped.txt"
     },
     "851": {
@@ -2929,7 +3177,7 @@
       ],
       "word_count": 20220,
       "raw_path": "data/raw/851.txt",
-      "ingested_at": "2026-03-07T21:09:32.786725+00:00",
+      "ingested_at": "2026-12-06T13:11:05.992816+00:00",
       "stripped_path": "data/raw/851_stripped.txt"
     },
     "204": {
@@ -2947,7 +3195,7 @@
       ],
       "word_count": 78917,
       "raw_path": "data/raw/204.txt",
-      "ingested_at": "2026-03-07T21:09:33.396152+00:00",
+      "ingested_at": "2026-12-06T13:06:33.867122+00:00",
       "stripped_path": "data/raw/204_stripped.txt"
     },
     "2465": {
@@ -2962,7 +3210,7 @@
       ],
       "word_count": 23955,
       "raw_path": "data/raw/2465.txt",
-      "ingested_at": "2026-03-07T21:09:34.738523+00:00",
+      "ingested_at": "2026-12-06T13:05:49.584070+00:00",
       "stripped_path": "data/raw/2465_stripped.txt"
     },
     "3600": {
@@ -2976,7 +3224,7 @@
       ],
       "word_count": 525864,
       "raw_path": "data/raw/3600.txt",
-      "ingested_at": "2026-03-07T21:09:35.616989+00:00",
+      "ingested_at": "2026-12-06T13:17:41.944799+00:00",
       "stripped_path": "data/raw/3600_stripped.txt"
     },
     "11339": {
@@ -2988,9 +3236,9 @@
         "Fables, Greek -- Translations into English",
         "PA"
       ],
-      "word_count": 41434,
+      "word_count": 41423,
       "raw_path": "data/raw/11339.txt",
-      "ingested_at": "2026-03-07T21:09:36.194359+00:00",
+      "ingested_at": "2026-12-06T13:17:43.816156+00:00",
       "stripped_path": "data/raw/11339_stripped.txt"
     },
     "140": {
@@ -3010,7 +3258,7 @@
       ],
       "word_count": 149189,
       "raw_path": "data/raw/140.txt",
-      "ingested_at": "2026-03-07T21:09:37.014601+00:00",
+      "ingested_at": "2026-12-06T13:17:47.708025+00:00",
       "stripped_path": "data/raw/140_stripped.txt"
     },
     "1695": {
@@ -3029,7 +3277,7 @@
       ],
       "word_count": 58186,
       "raw_path": "data/raw/1695.txt",
-      "ingested_at": "2026-03-07T21:09:37.597620+00:00",
+      "ingested_at": "2026-12-06T13:06:13.777440+00:00",
       "stripped_path": "data/raw/1695_stripped.txt"
     },
     "1063": {
@@ -3042,9 +3290,9 @@
         "Revenge -- Fiction",
         "PS"
       ],
-      "word_count": 2329,
+      "word_count": 2317,
       "raw_path": "data/raw/1063.txt",
-      "ingested_at": "2026-03-07T21:09:38.086676+00:00",
+      "ingested_at": "2026-12-06T13:10:00.706058+00:00",
       "stripped_path": "data/raw/1063_stripped.txt"
     },
     "2868": {
@@ -3057,9 +3305,9 @@
         "Detective and mystery stories",
         "PR"
       ],
-      "word_count": 87867,
+      "word_count": 87847,
       "raw_path": "data/raw/2868.txt",
-      "ingested_at": "2026-03-07T21:09:38.699445+00:00",
+      "ingested_at": "2026-12-06T13:17:50.320813+00:00",
       "stripped_path": "data/raw/2868_stripped.txt"
     },
     "21700": {
@@ -3073,7 +3321,7 @@
       ],
       "word_count": 125122,
       "raw_path": "data/raw/21700.txt",
-      "ingested_at": "2026-03-07T21:09:40.220822+00:00",
+      "ingested_at": "2026-12-06T13:17:53.410233+00:00",
       "stripped_path": "data/raw/21700_stripped.txt"
     },
     "121": {
@@ -3096,7 +3344,7 @@
       ],
       "word_count": 77223,
       "raw_path": "data/raw/121.txt",
-      "ingested_at": "2026-03-07T21:09:43.392333+00:00",
+      "ingested_at": "2026-12-06T13:17:55.368184+00:00",
       "stripped_path": "data/raw/121_stripped.txt"
     },
     "19846": {
@@ -3108,9 +3356,9 @@
         "Encyclopedias and dictionaries",
         "AE"
       ],
-      "word_count": 347281,
+      "word_count": 347264,
       "raw_path": "data/raw/19846.txt",
-      "ingested_at": "2026-03-07T21:09:44.815856+00:00",
+      "ingested_at": "2026-12-06T13:18:02.891314+00:00",
       "stripped_path": "data/raw/19846_stripped.txt"
     },
     "834": {
@@ -3126,7 +3374,7 @@
       ],
       "word_count": 95486,
       "raw_path": "data/raw/834.txt",
-      "ingested_at": "2026-03-07T21:09:46.741097+00:00",
+      "ingested_at": "2026-12-06T13:10:08.160589+00:00",
       "stripped_path": "data/raw/834_stripped.txt"
     },
     "22903": {
@@ -3140,9 +3388,9 @@
         "Pirates -- Borneo",
         "DS"
       ],
-      "word_count": 171999,
+      "word_count": 171979,
       "raw_path": "data/raw/22903.txt",
-      "ingested_at": "2026-03-07T21:09:47.993610+00:00",
+      "ingested_at": "2026-12-06T13:18:06.699674+00:00",
       "stripped_path": "data/raw/22903_stripped.txt"
     },
     "68283": {
@@ -3157,7 +3405,7 @@
       ],
       "word_count": 11968,
       "raw_path": "data/raw/68283.txt",
-      "ingested_at": "2026-03-07T21:09:48.516133+00:00",
+      "ingested_at": "2026-12-06T13:05:35.234927+00:00",
       "stripped_path": "data/raw/68283_stripped.txt"
     },
     "103": {
@@ -3172,7 +3420,7 @@
       ],
       "word_count": 63334,
       "raw_path": "data/raw/103.txt",
-      "ingested_at": "2026-03-07T21:09:49.097124+00:00",
+      "ingested_at": "2026-12-06T13:12:21.983315+00:00",
       "stripped_path": "data/raw/103_stripped.txt"
     },
     "18047": {
@@ -3186,7 +3434,7 @@
       ],
       "word_count": 92774,
       "raw_path": "data/raw/18047.txt",
-      "ingested_at": "2026-03-07T21:09:50.293453+00:00",
+      "ingested_at": "2026-12-06T13:18:08.766267+00:00",
       "stripped_path": "data/raw/18047_stripped.txt"
     },
     "766": {
@@ -3207,7 +3455,7 @@
       ],
       "word_count": 354826,
       "raw_path": "data/raw/766.txt",
-      "ingested_at": "2026-03-07T21:09:52.536054+00:00",
+      "ingested_at": "2026-12-06T13:18:17.738054+00:00",
       "stripped_path": "data/raw/766_stripped.txt"
     },
     "39459": {
@@ -3221,9 +3469,9 @@
         "Literature -- Periodicals",
         "AP"
       ],
-      "word_count": 96855,
+      "word_count": 96894,
       "raw_path": "data/raw/39459.txt",
-      "ingested_at": "2026-03-07T21:09:53.610590+00:00",
+      "ingested_at": "2026-12-06T13:18:20.628575+00:00",
       "stripped_path": "data/raw/39459_stripped.txt"
     },
     "7700": {
@@ -3241,9 +3489,9 @@
         "Aristophanes -- Translations into English",
         "PA"
       ],
-      "word_count": 14505,
+      "word_count": 14495,
       "raw_path": "data/raw/7700.txt",
-      "ingested_at": "2026-03-07T21:09:54.334562+00:00",
+      "ingested_at": "2026-12-06T13:18:21.484894+00:00",
       "stripped_path": "data/raw/7700_stripped.txt"
     },
     "33944": {
@@ -3259,7 +3507,7 @@
       ],
       "word_count": 66206,
       "raw_path": "data/raw/33944.txt",
-      "ingested_at": "2026-03-07T21:09:56.460476+00:00",
+      "ingested_at": "2026-12-06T13:18:23.994013+00:00",
       "stripped_path": "data/raw/33944_stripped.txt"
     },
     "3008": {
@@ -3273,9 +3521,9 @@
         "Computers -- Slang -- Dictionaries",
         "TK"
       ],
-      "word_count": 241225,
+      "word_count": 241209,
       "raw_path": "data/raw/3008.txt",
-      "ingested_at": "2026-03-07T21:09:58.257484+00:00",
+      "ingested_at": "2026-12-06T13:18:30.130089+00:00",
       "stripped_path": "data/raw/3008_stripped.txt"
     },
     "10623": {
@@ -3287,9 +3535,9 @@
         "American drama",
         "PS"
       ],
-      "word_count": 57199,
+      "word_count": 57188,
       "raw_path": "data/raw/10623.txt",
-      "ingested_at": "2026-03-07T21:09:58.840415+00:00",
+      "ingested_at": "2026-12-06T13:18:31.232247+00:00",
       "stripped_path": "data/raw/10623_stripped.txt"
     },
     "160": {
@@ -3307,7 +3555,7 @@
       ],
       "word_count": 64028,
       "raw_path": "data/raw/160.txt",
-      "ingested_at": "2026-03-07T21:09:59.423103+00:00",
+      "ingested_at": "2026-12-06T13:18:33.307590+00:00",
       "stripped_path": "data/raw/160_stripped.txt"
     },
     "14591": {
@@ -3324,7 +3572,7 @@
       ],
       "word_count": 38019,
       "raw_path": "data/raw/14591.txt",
-      "ingested_at": "2026-03-07T21:10:00.249820+00:00",
+      "ingested_at": "2026-12-06T13:18:34.723248+00:00",
       "stripped_path": "data/raw/14591_stripped.txt"
     },
     "3800": {
@@ -3336,9 +3584,9 @@
         "Ethics",
         "B"
       ],
-      "word_count": 87968,
+      "word_count": 87955,
       "raw_path": "data/raw/3800.txt",
-      "ingested_at": "2026-03-07T21:10:01.012472+00:00",
+      "ingested_at": "2026-12-06T13:18:37.359129+00:00",
       "stripped_path": "data/raw/3800_stripped.txt"
     },
     "71046": {
@@ -3350,9 +3598,9 @@
         "Great Britain -- Biography -- Dictionaries",
         "CT"
       ],
-      "word_count": 712409,
+      "word_count": 712404,
       "raw_path": "data/raw/71046.txt",
-      "ingested_at": "2026-03-07T21:10:01.766315+00:00",
+      "ingested_at": "2026-12-06T13:11:42.872208+00:00",
       "stripped_path": "data/raw/71046_stripped.txt"
     },
     "6400": {
@@ -3365,9 +3613,9 @@
         "Emperors -- Rome -- Biography -- Early works to 1800",
         "DG"
       ],
-      "word_count": 233509,
+      "word_count": 233484,
       "raw_path": "data/raw/6400.txt",
-      "ingested_at": "2026-03-07T21:10:02.427361+00:00",
+      "ingested_at": "2026-12-06T13:18:44.074639+00:00",
       "stripped_path": "data/raw/6400_stripped.txt"
     },
     "1837": {
@@ -3387,9 +3635,9 @@
         "Lookalikes -- Fiction",
         "PS"
       ],
-      "word_count": 70077,
+      "word_count": 70059,
       "raw_path": "data/raw/1837.txt",
-      "ingested_at": "2026-03-07T21:10:03.091526+00:00",
+      "ingested_at": "2026-12-06T13:18:45.983502+00:00",
       "stripped_path": "data/raw/1837_stripped.txt"
     },
     "17396": {
@@ -3406,7 +3654,7 @@
       ],
       "word_count": 81016,
       "raw_path": "data/raw/17396.txt",
-      "ingested_at": "2026-03-07T21:10:03.814224+00:00",
+      "ingested_at": "2026-12-06T13:18:48.147380+00:00",
       "stripped_path": "data/raw/17396_stripped.txt"
     },
     "45249": {
@@ -3419,9 +3667,9 @@
         "Signs and signboards -- History",
         "GT"
       ],
-      "word_count": 236219,
+      "word_count": 236201,
       "raw_path": "data/raw/45249.txt",
-      "ingested_at": "2026-03-07T21:10:05.020526+00:00",
+      "ingested_at": "2026-12-06T13:18:53.182989+00:00",
       "stripped_path": "data/raw/45249_stripped.txt"
     },
     "37134": {
@@ -3435,9 +3683,9 @@
         "Report writing",
         "PE"
       ],
-      "word_count": 13916,
+      "word_count": 13902,
       "raw_path": "data/raw/37134.txt",
-      "ingested_at": "2026-03-07T21:10:05.695517+00:00",
+      "ingested_at": "2026-12-06T13:18:53.933275+00:00",
       "stripped_path": "data/raw/37134_stripped.txt"
     },
     "10615": {
@@ -3451,7 +3699,7 @@
       ],
       "word_count": 149762,
       "raw_path": "data/raw/10615.txt",
-      "ingested_at": "2026-03-07T21:10:06.333367+00:00",
+      "ingested_at": "2026-12-06T13:18:56.961357+00:00",
       "stripped_path": "data/raw/10615_stripped.txt"
     },
     "29433": {
@@ -3464,9 +3712,9 @@
         "Philosophy, American",
         "PS"
       ],
-      "word_count": 15352,
+      "word_count": 15340,
       "raw_path": "data/raw/29433.txt",
-      "ingested_at": "2026-03-07T21:10:06.993677+00:00",
+      "ingested_at": "2026-12-06T13:18:57.653759+00:00",
       "stripped_path": "data/raw/29433_stripped.txt"
     },
     "69566": {
@@ -3481,7 +3729,7 @@
       ],
       "word_count": 136159,
       "raw_path": "data/raw/69566.txt",
-      "ingested_at": "2026-03-07T21:10:08.423112+00:00",
+      "ingested_at": "2026-12-06T13:19:00.166242+00:00",
       "stripped_path": "data/raw/69566_stripped.txt"
     },
     "12758": {
@@ -3493,9 +3741,9 @@
         "Detective and mystery stories",
         "PN"
       ],
-      "word_count": 101661,
+      "word_count": 101640,
       "raw_path": "data/raw/12758.txt",
-      "ingested_at": "2026-03-07T21:10:09.035825+00:00",
+      "ingested_at": "2026-12-06T13:19:03.793753+00:00",
       "stripped_path": "data/raw/12758_stripped.txt"
     },
     "16643": {
@@ -3509,7 +3757,7 @@
       ],
       "word_count": 92766,
       "raw_path": "data/raw/16643.txt",
-      "ingested_at": "2026-03-07T21:10:09.658615+00:00",
+      "ingested_at": "2026-12-06T13:19:08.260075+00:00",
       "stripped_path": "data/raw/16643_stripped.txt"
     },
     "1514": {
@@ -3526,7 +3774,7 @@
       ],
       "word_count": 17284,
       "raw_path": "data/raw/1514.txt",
-      "ingested_at": "2026-03-07T21:10:10.201327+00:00",
+      "ingested_at": "2026-12-06T13:19:09.103864+00:00",
       "stripped_path": "data/raw/1514_stripped.txt"
     },
     "5131": {
@@ -3542,7 +3790,7 @@
       ],
       "word_count": 37421,
       "raw_path": "data/raw/5131.txt",
-      "ingested_at": "2026-03-07T21:10:11.718990+00:00",
+      "ingested_at": "2026-12-06T13:19:10.848637+00:00",
       "stripped_path": "data/raw/5131_stripped.txt"
     },
     "203": {
@@ -3550,7 +3798,23 @@
       "word_count": 180924,
       "raw_path": "data/raw/203.txt",
       "ingested_at": "2026-11-29T13:55:06.265158+00:00",
-      "stripped_path": "data/raw/203_stripped.txt"
+      "stripped_path": "data/raw/203_stripped.txt",
+      "title": "Uncle Tom's Cabin",
+      "author": "Stowe, Harriet Beecher",
+      "language": "en",
+      "subjects": [
+        "Slavery -- Fiction",
+        "Didactic fiction",
+        "Political fiction",
+        "Master and servant -- Fiction",
+        "African Americans -- Fiction",
+        "Southern States -- Fiction",
+        "Fugitive slaves -- Fiction",
+        "Plantation life -- Fiction",
+        "Uncle Tom (Fictitious character) -- Fiction",
+        "Enslaved persons -- Fiction",
+        "PS"
+      ]
     },
     "13240": {
       "id": 13240,
@@ -3563,9 +3827,9 @@
         "PR",
         "PS"
       ],
-      "word_count": 235470,
+      "word_count": 235452,
       "raw_path": "data/raw/13240.txt",
-      "ingested_at": "2026-03-07T21:10:13.652133+00:00",
+      "ingested_at": "2026-12-06T13:19:18.731394+00:00",
       "stripped_path": "data/raw/13240_stripped.txt"
     },
     "75883": {
@@ -3580,7 +3844,7 @@
       ],
       "word_count": 803701,
       "raw_path": "data/raw/75883.txt",
-      "ingested_at": "2026-03-07T21:10:14.414691+00:00",
+      "ingested_at": "2026-12-06T13:19:37.812839+00:00",
       "stripped_path": "data/raw/75883_stripped.txt"
     },
     "910": {
@@ -3596,7 +3860,7 @@
       ],
       "word_count": 72179,
       "raw_path": "data/raw/910.txt",
-      "ingested_at": "2026-03-07T21:10:15.005215+00:00",
+      "ingested_at": "2026-12-06T13:19:40.150947+00:00",
       "stripped_path": "data/raw/910_stripped.txt"
     },
     "2413": {
@@ -3614,9 +3878,9 @@
         "Suicide victims -- Fiction",
         "PQ"
       ],
-      "word_count": 115663,
+      "word_count": 115664,
       "raw_path": "data/raw/2413.txt",
-      "ingested_at": "2026-03-07T21:10:15.628046+00:00",
+      "ingested_at": "2026-12-06T13:19:44.388242+00:00",
       "stripped_path": "data/raw/2413_stripped.txt"
     },
     "12242": {
@@ -3628,9 +3892,9 @@
         "American poetry",
         "PS"
       ],
-      "word_count": 31215,
+      "word_count": 31204,
       "raw_path": "data/raw/12242.txt",
-      "ingested_at": "2026-03-07T21:10:16.179612+00:00",
+      "ingested_at": "2026-12-06T13:19:45.531009+00:00",
       "stripped_path": "data/raw/12242_stripped.txt"
     },
     "3090": {
@@ -3643,9 +3907,9 @@
         "French fiction -- Translations into English",
         "PQ"
       ],
-      "word_count": 491573,
+      "word_count": 491567,
       "raw_path": "data/raw/3090.txt",
-      "ingested_at": "2026-03-07T21:10:16.985757+00:00",
+      "ingested_at": "2026-12-06T13:19:57.356353+00:00",
       "stripped_path": "data/raw/3090_stripped.txt"
     },
     "8696": {
@@ -3660,7 +3924,7 @@
       ],
       "word_count": 67777,
       "raw_path": "data/raw/8696.txt",
-      "ingested_at": "2026-03-07T21:10:18.246362+00:00",
+      "ingested_at": "2026-12-06T13:19:59.386531+00:00",
       "stripped_path": "data/raw/8696_stripped.txt"
     },
     "61": {
@@ -3668,7 +3932,15 @@
       "word_count": 11467,
       "raw_path": "data/raw/61.txt",
       "ingested_at": "2026-11-29T14:24:39.733694+00:00",
-      "stripped_path": "data/raw/61_stripped.txt"
+      "stripped_path": "data/raw/61_stripped.txt",
+      "title": "The Communist Manifesto",
+      "author": "Marx, Karl",
+      "language": "en",
+      "subjects": [
+        "Socialism",
+        "Communism",
+        "HX"
+      ]
     },
     "52263": {
       "id": 52263,
@@ -3681,7 +3953,7 @@
       ],
       "word_count": 70519,
       "raw_path": "data/raw/52263.txt",
-      "ingested_at": "2026-03-07T21:10:19.440421+00:00",
+      "ingested_at": "2026-12-06T13:20:01.383095+00:00",
       "stripped_path": "data/raw/52263_stripped.txt"
     },
     "77328": {
@@ -3698,7 +3970,7 @@
       ],
       "word_count": 167133,
       "raw_path": "data/raw/77328.txt",
-      "ingested_at": "2026-03-07T21:10:20.086265+00:00",
+      "ingested_at": "2026-12-06T13:20:05.505357+00:00",
       "stripped_path": "data/raw/77328_stripped.txt"
     },
     "786": {
@@ -3717,7 +3989,7 @@
       ],
       "word_count": 103253,
       "raw_path": "data/raw/786.txt",
-      "ingested_at": "2026-03-07T21:10:20.703152+00:00",
+      "ingested_at": "2026-12-06T13:20:07.853826+00:00",
       "stripped_path": "data/raw/786_stripped.txt"
     },
     "8581": {
@@ -3732,7 +4004,7 @@
       ],
       "word_count": 13593,
       "raw_path": "data/raw/8581.txt",
-      "ingested_at": "2026-03-07T21:10:21.889122+00:00",
+      "ingested_at": "2026-12-06T13:20:08.373580+00:00",
       "stripped_path": "data/raw/8581_stripped.txt"
     },
     "40769": {
@@ -3744,9 +4016,9 @@
         "Encyclopedias and dictionaries",
         "AE"
       ],
-      "word_count": 181631,
+      "word_count": 181614,
       "raw_path": "data/raw/40769.txt",
-      "ingested_at": "2026-03-07T21:10:22.540396+00:00",
+      "ingested_at": "2026-12-06T13:20:13.347664+00:00",
       "stripped_path": "data/raw/40769_stripped.txt"
     },
     "22": {
@@ -3760,7 +4032,7 @@
       ],
       "word_count": 197404,
       "raw_path": "data/raw/22.txt",
-      "ingested_at": "2026-03-07T21:10:23.700792+00:00",
+      "ingested_at": "2026-12-06T13:20:18.252337+00:00",
       "stripped_path": "data/raw/22_stripped.txt"
     },
     "34751": {
@@ -3772,9 +4044,9 @@
         "Encyclopedias and dictionaries",
         "AE"
       ],
-      "word_count": 196266,
+      "word_count": 196249,
       "raw_path": "data/raw/34751.txt",
-      "ingested_at": "2026-03-07T21:10:24.465889+00:00",
+      "ingested_at": "2026-12-06T13:20:24.484879+00:00",
       "stripped_path": "data/raw/34751_stripped.txt"
     },
     "25305": {
@@ -3790,7 +4062,7 @@
       ],
       "word_count": 84611,
       "raw_path": "data/raw/25305.txt",
-      "ingested_at": "2026-03-07T21:10:25.070845+00:00",
+      "ingested_at": "2026-12-06T13:20:26.542489+00:00",
       "stripped_path": "data/raw/25305_stripped.txt"
     },
     "583": {
@@ -3813,7 +4085,7 @@
       ],
       "word_count": 244765,
       "raw_path": "data/raw/583.txt",
-      "ingested_at": "2026-03-07T21:10:25.828623+00:00",
+      "ingested_at": "2026-12-06T13:11:14.733857+00:00",
       "stripped_path": "data/raw/583_stripped.txt"
     },
     "223": {
@@ -3829,9 +4101,9 @@
         "Brown, Father (Fictitious character) -- Fiction",
         "PR"
       ],
-      "word_count": 71669,
+      "word_count": 71652,
       "raw_path": "data/raw/223.txt",
-      "ingested_at": "2026-03-07T21:10:26.434516+00:00",
+      "ingested_at": "2026-12-06T13:10:17.136455+00:00",
       "stripped_path": "data/raw/223_stripped.txt"
     },
     "75201": {
@@ -3853,7 +4125,7 @@
       ],
       "word_count": 88662,
       "raw_path": "data/raw/75201.txt",
-      "ingested_at": "2026-03-07T21:10:27.699285+00:00",
+      "ingested_at": "2026-12-06T13:11:51.893584+00:00",
       "stripped_path": "data/raw/75201_stripped.txt"
     },
     "18269": {
@@ -3867,9 +4139,9 @@
         "Catholic Church -- Apologetic works -- Early works to 1800",
         "B"
       ],
-      "word_count": 110954,
+      "word_count": 110958,
       "raw_path": "data/raw/18269.txt",
-      "ingested_at": "2026-03-07T21:10:28.317786+00:00",
+      "ingested_at": "2026-12-06T13:20:29.120968+00:00",
       "stripped_path": "data/raw/18269_stripped.txt"
     },
     "46976": {
@@ -3886,7 +4158,7 @@
       ],
       "word_count": 148528,
       "raw_path": "data/raw/46976.txt",
-      "ingested_at": "2026-03-07T21:10:28.965308+00:00",
+      "ingested_at": "2026-12-06T13:20:32.334531+00:00",
       "stripped_path": "data/raw/46976_stripped.txt"
     },
     "25525": {
@@ -3905,7 +4177,7 @@
       ],
       "word_count": 443628,
       "raw_path": "data/raw/25525.txt",
-      "ingested_at": "2026-03-07T21:10:29.681286+00:00",
+      "ingested_at": "2026-12-06T13:20:47.204119+00:00",
       "stripped_path": "data/raw/25525_stripped.txt"
     },
     "76810": {
@@ -3920,7 +4192,7 @@
       ],
       "word_count": 95565,
       "raw_path": "data/raw/76810.txt",
-      "ingested_at": "2026-03-07T21:10:30.299122+00:00",
+      "ingested_at": "2026-12-06T13:20:50.509852+00:00",
       "stripped_path": "data/raw/76810_stripped.txt"
     },
     "51155": {
@@ -3934,7 +4206,7 @@
       ],
       "word_count": 122141,
       "raw_path": "data/raw/51155.txt",
-      "ingested_at": "2026-03-07T21:10:30.943473+00:00",
+      "ingested_at": "2026-12-06T13:20:54.798494+00:00",
       "stripped_path": "data/raw/51155_stripped.txt"
     },
     "4488": {
@@ -3947,9 +4219,9 @@
         "Marriage -- Fiction",
         "PR"
       ],
-      "word_count": 156240,
+      "word_count": 156239,
       "raw_path": "data/raw/4488.txt",
-      "ingested_at": "2026-03-07T21:10:31.583129+00:00",
+      "ingested_at": "2026-12-06T13:20:59.155277+00:00",
       "stripped_path": "data/raw/4488_stripped.txt"
     },
     "155": {
@@ -3968,7 +4240,7 @@
       ],
       "word_count": 194909,
       "raw_path": "data/raw/155.txt",
-      "ingested_at": "2026-03-07T21:10:32.232066+00:00",
+      "ingested_at": "2026-12-06T13:11:24.152623+00:00",
       "stripped_path": "data/raw/155_stripped.txt"
     },
     "61113": {
@@ -3980,9 +4252,9 @@
         "Natural history -- Pre-Linnean works",
         "QH"
       ],
-      "word_count": 222766,
+      "word_count": 222746,
       "raw_path": "data/raw/61113.txt",
-      "ingested_at": "2026-03-07T21:10:32.889569+00:00",
+      "ingested_at": "2026-12-06T13:21:05.436398+00:00",
       "stripped_path": "data/raw/61113_stripped.txt"
     },
     "48438": {
@@ -3997,7 +4269,7 @@
       ],
       "word_count": 12791,
       "raw_path": "data/raw/48438.txt",
-      "ingested_at": "2026-03-07T21:10:33.512437+00:00",
+      "ingested_at": "2026-12-06T13:21:06.072476+00:00",
       "stripped_path": "data/raw/48438_stripped.txt"
     },
     "50559": {
@@ -4011,7 +4283,7 @@
       ],
       "word_count": 139194,
       "raw_path": "data/raw/50559.txt",
-      "ingested_at": "2026-03-07T21:10:34.150609+00:00",
+      "ingested_at": "2026-12-06T13:21:09.296799+00:00",
       "stripped_path": "data/raw/50559_stripped.txt"
     },
     "601": {
@@ -4028,7 +4300,7 @@
       ],
       "word_count": 137140,
       "raw_path": "data/raw/601.txt",
-      "ingested_at": "2026-03-07T21:10:34.771730+00:00",
+      "ingested_at": "2026-12-06T13:10:15.631189+00:00",
       "stripped_path": "data/raw/601_stripped.txt"
     },
     "2002": {
@@ -4041,9 +4313,9 @@
         "Love poetry, English",
         "PR"
       ],
-      "word_count": 5567,
+      "word_count": 5555,
       "raw_path": "data/raw/2002.txt",
-      "ingested_at": "2026-03-07T21:10:35.294401+00:00",
+      "ingested_at": "2026-12-06T13:21:10.303589+00:00",
       "stripped_path": "data/raw/2002_stripped.txt"
     },
     "16679": {
@@ -4058,9 +4330,9 @@
         "Great Britain -- History -- 14th century",
         "DA"
       ],
-      "word_count": 198676,
+      "word_count": 198662,
       "raw_path": "data/raw/16679.txt",
-      "ingested_at": "2026-03-07T21:10:36.394633+00:00",
+      "ingested_at": "2026-12-06T13:21:14.637625+00:00",
       "stripped_path": "data/raw/16679_stripped.txt"
     },
     "10800": {
@@ -4074,7 +4346,7 @@
       ],
       "word_count": 544284,
       "raw_path": "data/raw/10800.txt",
-      "ingested_at": "2026-03-07T21:10:37.131598+00:00",
+      "ingested_at": "2026-12-06T13:21:31.682571+00:00",
       "stripped_path": "data/raw/10800_stripped.txt"
     },
     "8954": {
@@ -4093,7 +4365,7 @@
       ],
       "word_count": 148989,
       "raw_path": "data/raw/8954.txt",
-      "ingested_at": "2026-03-07T21:10:39.465628+00:00",
+      "ingested_at": "2026-12-06T13:21:35.418162+00:00",
       "stripped_path": "data/raw/8954_stripped.txt"
     },
     "75288": {
@@ -4109,7 +4381,7 @@
       ],
       "word_count": 65332,
       "raw_path": "data/raw/75288.txt",
-      "ingested_at": "2026-03-07T21:10:40.050495+00:00",
+      "ingested_at": "2026-12-06T13:21:38.176566+00:00",
       "stripped_path": "data/raw/75288_stripped.txt"
     },
     "921": {
@@ -4126,7 +4398,7 @@
       ],
       "word_count": 17753,
       "raw_path": "data/raw/921.txt",
-      "ingested_at": "2026-03-07T21:10:40.716041+00:00",
+      "ingested_at": "2026-12-06T13:21:38.985675+00:00",
       "stripped_path": "data/raw/921_stripped.txt"
     },
     "25717": {
@@ -4142,7 +4414,7 @@
       ],
       "word_count": 1597504,
       "raw_path": "data/raw/25717.txt",
-      "ingested_at": "2026-03-07T21:10:41.599940+00:00",
+      "ingested_at": "2026-12-06T13:22:18.865998+00:00",
       "stripped_path": "data/raw/25717_stripped.txt"
     },
     "72": {
@@ -4158,7 +4430,7 @@
       ],
       "word_count": 47143,
       "raw_path": "data/raw/72.txt",
-      "ingested_at": "2026-03-07T21:10:42.736267+00:00",
+      "ingested_at": "2026-12-06T13:22:20.200954+00:00",
       "stripped_path": "data/raw/72_stripped.txt"
     },
     "59101": {
@@ -4170,9 +4442,9 @@
         "Printing -- Virginia -- Williamsburg -- History -- 18th century",
         "Z"
       ],
-      "word_count": 8740,
+      "word_count": 8725,
       "raw_path": "data/raw/59101.txt",
-      "ingested_at": "2026-03-07T21:10:43.257493+00:00",
+      "ingested_at": "2026-12-06T13:22:20.771077+00:00",
       "stripped_path": "data/raw/59101_stripped.txt"
     },
     "831": {
@@ -4189,7 +4461,7 @@
       ],
       "word_count": 191088,
       "raw_path": "data/raw/831.txt",
-      "ingested_at": "2026-03-07T21:10:43.911818+00:00",
+      "ingested_at": "2026-12-06T13:11:05.199111+00:00",
       "stripped_path": "data/raw/831_stripped.txt"
     },
     "2620": {
@@ -4203,9 +4475,9 @@
         "Children's poetry",
         "PR"
       ],
-      "word_count": 182043,
+      "word_count": 180051,
       "raw_path": "data/raw/2620.txt",
-      "ingested_at": "2026-03-07T21:10:44.688640+00:00",
+      "ingested_at": "2026-12-06T13:22:24.598424+00:00",
       "stripped_path": "data/raw/2620_stripped.txt"
     },
     "15474": {
@@ -4217,9 +4489,9 @@
         "Epic literature, Sanskrit",
         "PK"
       ],
-      "word_count": 631912,
+      "word_count": 631898,
       "raw_path": "data/raw/15474.txt",
-      "ingested_at": "2026-03-07T21:10:45.429095+00:00",
+      "ingested_at": "2026-12-06T13:22:41.182899+00:00",
       "stripped_path": "data/raw/15474_stripped.txt"
     },
     "20": {
@@ -4234,9 +4506,9 @@
         "Bible. Genesis -- History of Biblical events -- Poetry",
         "PR"
       ],
-      "word_count": 80029,
+      "word_count": 80045,
       "raw_path": "data/raw/20.txt",
-      "ingested_at": "2026-03-07T21:10:46.045535+00:00",
+      "ingested_at": "2026-12-06T13:22:44.335559+00:00",
       "stripped_path": "data/raw/20_stripped.txt"
     },
     "42108": {
@@ -4252,7 +4524,7 @@
       ],
       "word_count": 157309,
       "raw_path": "data/raw/42108.txt",
-      "ingested_at": "2026-03-07T21:10:46.694582+00:00",
+      "ingested_at": "2026-12-06T13:22:50.060680+00:00",
       "stripped_path": "data/raw/42108_stripped.txt"
     },
     "2376": {
@@ -4269,7 +4541,7 @@
       ],
       "word_count": 76742,
       "raw_path": "data/raw/2376.txt",
-      "ingested_at": "2026-03-07T21:10:47.557233+00:00",
+      "ingested_at": "2026-12-06T13:22:52.142340+00:00",
       "stripped_path": "data/raw/2376_stripped.txt"
     },
     "41918": {
@@ -4282,9 +4554,9 @@
         "Philippines",
         "DS"
       ],
-      "word_count": 166330,
+      "word_count": 166310,
       "raw_path": "data/raw/41918.txt",
-      "ingested_at": "2026-03-07T21:10:49.979894+00:00",
+      "ingested_at": "2026-12-06T13:22:55.694507+00:00",
       "stripped_path": "data/raw/41918_stripped.txt"
     },
     "36965": {
@@ -4301,7 +4573,7 @@
       ],
       "word_count": 71397,
       "raw_path": "data/raw/36965.txt",
-      "ingested_at": "2026-03-07T21:10:50.703350+00:00",
+      "ingested_at": "2026-12-06T13:22:57.523762+00:00",
       "stripped_path": "data/raw/36965_stripped.txt"
     },
     "41360": {
@@ -4317,9 +4589,9 @@
         "Totemism",
         "GN"
       ],
-      "word_count": 219254,
+      "word_count": 219237,
       "raw_path": "data/raw/41360.txt",
-      "ingested_at": "2026-03-07T21:10:51.357098+00:00",
+      "ingested_at": "2026-12-06T13:23:01.960942+00:00",
       "stripped_path": "data/raw/41360_stripped.txt"
     },
     "61262": {
@@ -4334,9 +4606,9 @@
         "Poirot, Hercule (Fictitious character) -- Fiction",
         "PR"
       ],
-      "word_count": 52637,
+      "word_count": 52625,
       "raw_path": "data/raw/61262.txt",
-      "ingested_at": "2026-03-07T21:10:51.941339+00:00",
+      "ingested_at": "2026-12-06T13:05:38.815847+00:00",
       "stripped_path": "data/raw/61262_stripped.txt"
     },
     "2707": {
@@ -4352,7 +4624,7 @@
       ],
       "word_count": 162433,
       "raw_path": "data/raw/2707.txt",
-      "ingested_at": "2026-03-07T21:10:52.583134+00:00",
+      "ingested_at": "2026-12-06T13:23:05.642109+00:00",
       "stripped_path": "data/raw/2707_stripped.txt"
     },
     "1170": {
@@ -4370,7 +4642,7 @@
       ],
       "word_count": 94875,
       "raw_path": "data/raw/1170.txt",
-      "ingested_at": "2026-03-07T21:10:53.197711+00:00",
+      "ingested_at": "2026-12-06T13:23:08.754250+00:00",
       "stripped_path": "data/raw/1170_stripped.txt"
     },
     "86": {
@@ -4391,7 +4663,7 @@
       ],
       "word_count": 117810,
       "raw_path": "data/raw/86.txt",
-      "ingested_at": "2026-03-07T21:10:53.816957+00:00",
+      "ingested_at": "2026-12-06T13:23:12.482998+00:00",
       "stripped_path": "data/raw/86_stripped.txt"
     },
     "60976": {
@@ -4408,9 +4680,9 @@
         "PZ",
         "PS"
       ],
-      "word_count": 8418,
+      "word_count": 8405,
       "raw_path": "data/raw/60976.txt",
-      "ingested_at": "2026-03-07T21:10:54.338536+00:00",
+      "ingested_at": "2026-12-06T13:23:13.736507+00:00",
       "stripped_path": "data/raw/60976_stripped.txt"
     },
     "42": {
@@ -4418,7 +4690,20 @@
       "word_count": 25685,
       "raw_path": "data/raw/42.txt",
       "ingested_at": "2026-11-29T14:14:59.873400+00:00",
-      "stripped_path": "data/raw/42_stripped.txt"
+      "stripped_path": "data/raw/42_stripped.txt",
+      "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+      "author": "Stevenson, Robert Louis",
+      "language": "en",
+      "subjects": [
+        "Science fiction",
+        "Horror tales",
+        "London (England) -- Fiction",
+        "Physicians -- Fiction",
+        "Psychological fiction",
+        "Self-experimentation in medicine -- Fiction",
+        "Multiple personality -- Fiction",
+        "PR"
+      ]
     },
     "45315": {
       "id": 45315,
@@ -4433,7 +4718,7 @@
       ],
       "word_count": 4651,
       "raw_path": "data/raw/45315.txt",
-      "ingested_at": "2026-03-07T21:10:55.451604+00:00",
+      "ingested_at": "2026-12-06T13:23:14.059968+00:00",
       "stripped_path": "data/raw/45315_stripped.txt"
     },
     "59828": {
@@ -4475,7 +4760,7 @@
       ],
       "word_count": 108073,
       "raw_path": "data/raw/51143.txt",
-      "ingested_at": "2026-03-07T21:10:56.784327+00:00",
+      "ingested_at": "2026-12-06T13:23:19.957204+00:00",
       "stripped_path": "data/raw/51143_stripped.txt"
     },
     "1112": {
@@ -4494,7 +4779,7 @@
       ],
       "word_count": 25857,
       "raw_path": "data/raw/1112.txt",
-      "ingested_at": "2026-03-07T21:10:57.630395+00:00",
+      "ingested_at": "2026-12-06T13:23:21.706434+00:00",
       "stripped_path": "data/raw/1112_stripped.txt"
     },
     "1636": {
@@ -4513,9 +4798,9 @@
         "B",
         "PA"
       ],
-      "word_count": 38148,
+      "word_count": 38138,
       "raw_path": "data/raw/1636.txt",
-      "ingested_at": "2026-03-07T21:10:58.328897+00:00",
+      "ingested_at": "2026-12-06T13:23:23.467677+00:00",
       "stripped_path": "data/raw/1636_stripped.txt"
     },
     "3289": {
@@ -4531,7 +4816,7 @@
       ],
       "word_count": 57814,
       "raw_path": "data/raw/3289.txt",
-      "ingested_at": "2026-03-07T21:10:58.914709+00:00",
+      "ingested_at": "2026-12-06T13:23:25.470654+00:00",
       "stripped_path": "data/raw/3289_stripped.txt"
     },
     "1212": {
@@ -4547,7 +4832,7 @@
       ],
       "word_count": 33509,
       "raw_path": "data/raw/1212.txt",
-      "ingested_at": "2026-03-07T21:10:59.469653+00:00",
+      "ingested_at": "2026-12-06T13:23:26.608745+00:00",
       "stripped_path": "data/raw/1212_stripped.txt"
     },
     "57426": {
@@ -4570,9 +4855,9 @@
         "Youth and death -- Juvenile fiction",
         "PZ"
       ],
-      "word_count": 69304,
+      "word_count": 69289,
       "raw_path": "data/raw/57426.txt",
-      "ingested_at": "2026-03-07T21:11:00.077314+00:00",
+      "ingested_at": "2026-12-06T13:23:29.192131+00:00",
       "stripped_path": "data/raw/57426_stripped.txt"
     },
     "14244": {
@@ -4586,9 +4871,9 @@
         "Iseult (Legendary character) -- Romances -- Adaptations",
         "PQ"
       ],
-      "word_count": 25823,
+      "word_count": 25806,
       "raw_path": "data/raw/14244.txt",
-      "ingested_at": "2026-03-07T21:11:00.961386+00:00",
+      "ingested_at": "2026-12-06T13:23:30.204712+00:00",
       "stripped_path": "data/raw/14244_stripped.txt"
     },
     "13415": {
@@ -4601,9 +4886,9 @@
         "Chekhov, Anton Pavlovich, 1860-1904 -- Translations into English",
         "PG"
       ],
-      "word_count": 71533,
+      "word_count": 71515,
       "raw_path": "data/raw/13415.txt",
-      "ingested_at": "2026-03-07T21:11:01.571363+00:00",
+      "ingested_at": "2026-12-06T13:23:32.106186+00:00",
       "stripped_path": "data/raw/13415_stripped.txt"
     },
     "1155": {
@@ -4623,7 +4908,7 @@
       ],
       "word_count": 75307,
       "raw_path": "data/raw/1155.txt",
-      "ingested_at": "2026-03-07T21:11:02.178125+00:00",
+      "ingested_at": "2026-12-06T13:12:04.079709+00:00",
       "stripped_path": "data/raw/1155_stripped.txt"
     },
     "55059": {
@@ -4635,9 +4920,9 @@
         "Great Britain -- Biography -- Dictionaries",
         "CT"
       ],
-      "word_count": 674568,
+      "word_count": 674550,
       "raw_path": "data/raw/55059.txt",
-      "ingested_at": "2026-03-07T21:11:02.929476+00:00",
+      "ingested_at": "2026-12-06T13:23:47.773258+00:00",
       "stripped_path": "data/raw/55059_stripped.txt"
     },
     "45634": {
@@ -4653,9 +4938,9 @@
         "Cherokee Indians -- History",
         "E011"
       ],
-      "word_count": 297588,
+      "word_count": 297574,
       "raw_path": "data/raw/45634.txt",
-      "ingested_at": "2026-03-07T21:11:03.996377+00:00",
+      "ingested_at": "2026-12-06T13:23:54.153500+00:00",
       "stripped_path": "data/raw/45634_stripped.txt"
     },
     "51428": {
@@ -4669,7 +4954,7 @@
       ],
       "word_count": 183427,
       "raw_path": "data/raw/51428.txt",
-      "ingested_at": "2026-03-07T21:11:04.658001+00:00",
+      "ingested_at": "2026-12-06T13:23:58.359750+00:00",
       "stripped_path": "data/raw/51428_stripped.txt"
     },
     "7326": {
@@ -4686,7 +4971,7 @@
       ],
       "word_count": 125207,
       "raw_path": "data/raw/7326.txt",
-      "ingested_at": "2026-03-07T21:11:05.768455+00:00",
+      "ingested_at": "2026-12-06T13:24:00.613719+00:00",
       "stripped_path": "data/raw/7326_stripped.txt"
     },
     "4517": {
@@ -4694,7 +4979,19 @@
       "word_count": 34717,
       "raw_path": "data/raw/4517.txt",
       "ingested_at": "2026-11-29T13:38:40.871013+00:00",
-      "stripped_path": "data/raw/4517_stripped.txt"
+      "stripped_path": "data/raw/4517_stripped.txt",
+      "title": "Ethan Frome",
+      "author": "Wharton, Edith",
+      "language": "en",
+      "subjects": [
+        "Domestic fiction",
+        "New England -- Fiction",
+        "Married people -- Fiction",
+        "Triangles (Interpersonal relations) -- Fiction",
+        "Accident victims -- Fiction",
+        "Rural poor -- Fiction",
+        "PS"
+      ]
     },
     "389": {
       "id": 389,
@@ -4708,7 +5005,7 @@
       ],
       "word_count": 21715,
       "raw_path": "data/raw/389.txt",
-      "ingested_at": "2026-03-07T21:11:07.263059+00:00",
+      "ingested_at": "2026-12-06T13:24:01.422324+00:00",
       "stripped_path": "data/raw/389_stripped.txt"
     },
     "56456": {
@@ -4722,7 +5019,7 @@
       ],
       "word_count": 117479,
       "raw_path": "data/raw/56456.txt",
-      "ingested_at": "2026-03-07T21:11:10.014318+00:00",
+      "ingested_at": "2026-12-06T13:24:03.950896+00:00",
       "stripped_path": "data/raw/56456_stripped.txt"
     },
     "6081": {
@@ -4739,7 +5036,7 @@
       ],
       "word_count": 138392,
       "raw_path": "data/raw/6081.txt",
-      "ingested_at": "2026-03-07T21:11:11.028896+00:00",
+      "ingested_at": "2026-12-06T13:24:06.562557+00:00",
       "stripped_path": "data/raw/6081_stripped.txt"
     },
     "56144": {
@@ -4751,9 +5048,9 @@
         "Folklore -- India",
         "GR"
       ],
-      "word_count": 105037,
+      "word_count": 105020,
       "raw_path": "data/raw/56144.txt",
-      "ingested_at": "2026-03-07T21:11:11.645500+00:00",
+      "ingested_at": "2026-12-06T13:24:09.639589+00:00",
       "stripped_path": "data/raw/56144_stripped.txt"
     },
     "5921": {
@@ -4770,7 +5067,7 @@
       ],
       "word_count": 215846,
       "raw_path": "data/raw/5921.txt",
-      "ingested_at": "2026-03-07T21:11:12.299789+00:00",
+      "ingested_at": "2026-12-06T13:24:16.913832+00:00",
       "stripped_path": "data/raw/5921_stripped.txt"
     },
     "64488": {
@@ -4784,7 +5081,7 @@
       ],
       "word_count": 193000,
       "raw_path": "data/raw/64488.txt",
-      "ingested_at": "2026-03-07T21:11:12.956230+00:00",
+      "ingested_at": "2026-12-06T13:24:22.247436+00:00",
       "stripped_path": "data/raw/64488_stripped.txt"
     },
     "7889": {
@@ -4798,7 +5095,7 @@
       ],
       "word_count": 6744,
       "raw_path": "data/raw/7889.txt",
-      "ingested_at": "2026-03-07T21:11:13.593716+00:00",
+      "ingested_at": "2026-12-06T13:24:22.663643+00:00",
       "stripped_path": "data/raw/7889_stripped.txt"
     },
     "16713": {
@@ -4811,9 +5108,9 @@
         "Puzzles",
         "QA"
       ],
-      "word_count": 170119,
+      "word_count": 169926,
       "raw_path": "data/raw/16713.txt",
-      "ingested_at": "2026-03-07T21:11:14.769059+00:00",
+      "ingested_at": "2026-12-06T13:24:24.796170+00:00",
       "stripped_path": "data/raw/16713_stripped.txt"
     },
     "2760": {
@@ -4828,7 +5125,7 @@
       ],
       "word_count": 622961,
       "raw_path": "data/raw/2760.txt",
-      "ingested_at": "2026-03-07T21:11:15.492154+00:00",
+      "ingested_at": "2026-12-06T13:24:32.579215+00:00",
       "stripped_path": "data/raw/2760_stripped.txt"
     },
     "29728": {
@@ -4841,9 +5138,9 @@
         "Cookbooks",
         "TX"
       ],
-      "word_count": 107341,
+      "word_count": 107370,
       "raw_path": "data/raw/29728.txt",
-      "ingested_at": "2026-03-07T21:11:16.110464+00:00",
+      "ingested_at": "2026-12-06T13:24:34.508766+00:00",
       "stripped_path": "data/raw/29728_stripped.txt"
     },
     "22381": {
@@ -4855,9 +5152,9 @@
         "Mythology, Classical",
         "BL"
       ],
-      "word_count": 106493,
+      "word_count": 106475,
       "raw_path": "data/raw/22381.txt",
-      "ingested_at": "2026-03-07T21:11:16.934311+00:00",
+      "ingested_at": "2026-12-06T13:24:36.640856+00:00",
       "stripped_path": "data/raw/22381_stripped.txt"
     },
     "18857": {
@@ -4872,9 +5169,9 @@
         "Voyages, Imaginary -- Fiction",
         "PQ"
       ],
-      "word_count": 85837,
+      "word_count": 85819,
       "raw_path": "data/raw/18857.txt",
-      "ingested_at": "2026-03-07T21:11:17.658974+00:00",
+      "ingested_at": "2026-12-06T13:24:38.208119+00:00",
       "stripped_path": "data/raw/18857_stripped.txt"
     },
     "51356": {
@@ -4893,7 +5190,7 @@
       ],
       "word_count": 54026,
       "raw_path": "data/raw/51356.txt",
-      "ingested_at": "2026-03-07T21:11:18.241975+00:00",
+      "ingested_at": "2026-12-06T13:24:39.297966+00:00",
       "stripped_path": "data/raw/51356_stripped.txt"
     },
     "58585": {
@@ -4908,7 +5205,7 @@
       ],
       "word_count": 12603,
       "raw_path": "data/raw/58585.txt",
-      "ingested_at": "2026-03-07T21:11:18.767295+00:00",
+      "ingested_at": "2026-12-06T13:24:39.776816+00:00",
       "stripped_path": "data/raw/58585_stripped.txt"
     },
     "1250": {
@@ -4927,7 +5224,7 @@
       ],
       "word_count": 19153,
       "raw_path": "data/raw/1250.txt",
-      "ingested_at": "2026-03-07T21:11:19.640649+00:00",
+      "ingested_at": "2026-12-06T13:24:40.305982+00:00",
       "stripped_path": "data/raw/1250_stripped.txt"
     },
     "3189": {
@@ -4940,9 +5237,9 @@
         "United States -- Social life and customs -- Fiction",
         "PS"
       ],
-      "word_count": 97827,
+      "word_count": 97810,
       "raw_path": "data/raw/3189.txt",
-      "ingested_at": "2026-03-07T21:11:20.254506+00:00",
+      "ingested_at": "2026-12-06T13:24:41.848328+00:00",
       "stripped_path": "data/raw/3189_stripped.txt"
     },
     "35561": {
@@ -4954,9 +5251,9 @@
         "Encyclopedias and dictionaries",
         "AE"
       ],
-      "word_count": 185704,
+      "word_count": 185687,
       "raw_path": "data/raw/35561.txt",
-      "ingested_at": "2026-03-07T21:11:21.019764+00:00",
+      "ingested_at": "2026-12-06T13:24:44.805088+00:00",
       "stripped_path": "data/raw/35561_stripped.txt"
     },
     "42671": {
@@ -4976,7 +5273,7 @@
       ],
       "word_count": 121942,
       "raw_path": "data/raw/42671.txt",
-      "ingested_at": "2026-03-07T21:11:21.638629+00:00",
+      "ingested_at": "2026-12-06T13:24:46.901293+00:00",
       "stripped_path": "data/raw/42671_stripped.txt"
     },
     "974": {
@@ -4994,7 +5291,7 @@
       ],
       "word_count": 90294,
       "raw_path": "data/raw/974.txt",
-      "ingested_at": "2026-03-07T21:11:22.729335+00:00",
+      "ingested_at": "2026-12-06T13:24:48.556749+00:00",
       "stripped_path": "data/raw/974_stripped.txt"
     },
     "58866": {
@@ -5010,7 +5307,7 @@
       ],
       "word_count": 64611,
       "raw_path": "data/raw/58866.txt",
-      "ingested_at": "2026-03-07T21:11:23.340622+00:00",
+      "ingested_at": "2026-12-06T13:05:40.448918+00:00",
       "stripped_path": "data/raw/58866_stripped.txt"
     },
     "27513": {
@@ -5022,9 +5319,9 @@
         "National parks and reserves -- United States",
         "E151"
       ],
-      "word_count": 100506,
+      "word_count": 100489,
       "raw_path": "data/raw/27513.txt",
-      "ingested_at": "2026-03-07T21:11:24.962093+00:00",
+      "ingested_at": "2026-12-06T13:24:50.520793+00:00",
       "stripped_path": "data/raw/27513_stripped.txt"
     },
     "35123": {
@@ -5038,9 +5335,9 @@
         "Etiquette -- United States -- Handbooks, manuals, etc.",
         "BJ"
       ],
-      "word_count": 85981,
+      "word_count": 85962,
       "raw_path": "data/raw/35123.txt",
-      "ingested_at": "2026-03-07T21:11:25.686049+00:00",
+      "ingested_at": "2026-12-06T13:24:51.960364+00:00",
       "stripped_path": "data/raw/35123_stripped.txt"
     },
     "7452": {
@@ -5055,7 +5352,7 @@
       ],
       "word_count": 155152,
       "raw_path": "data/raw/7452.txt",
-      "ingested_at": "2026-03-07T21:11:26.330555+00:00",
+      "ingested_at": "2026-12-06T13:24:54.650843+00:00",
       "stripped_path": "data/raw/7452_stripped.txt"
     },
     "73": {
@@ -5073,7 +5370,7 @@
       ],
       "word_count": 46094,
       "raw_path": "data/raw/73.txt",
-      "ingested_at": "2026-03-07T21:11:26.921291+00:00",
+      "ingested_at": "2026-12-06T13:24:55.690400+00:00",
       "stripped_path": "data/raw/73_stripped.txt"
     },
     "38539": {
@@ -5085,9 +5382,9 @@
         "Encyclopedias and dictionaries",
         "AE"
       ],
-      "word_count": 188293,
+      "word_count": 188276,
       "raw_path": "data/raw/38539.txt",
-      "ingested_at": "2026-03-07T21:11:27.682410+00:00",
+      "ingested_at": "2026-12-06T13:24:58.834351+00:00",
       "stripped_path": "data/raw/38539_stripped.txt"
     },
     "1533": {
@@ -5104,7 +5401,7 @@
       ],
       "word_count": 18393,
       "raw_path": "data/raw/1533.txt",
-      "ingested_at": "2026-03-07T21:11:28.232716+00:00",
+      "ingested_at": "2026-12-06T13:24:59.410781+00:00",
       "stripped_path": "data/raw/1533_stripped.txt"
     },
     "7178": {
@@ -5120,7 +5417,7 @@
       ],
       "word_count": 195237,
       "raw_path": "data/raw/7178.txt",
-      "ingested_at": "2026-03-07T21:11:28.885360+00:00",
+      "ingested_at": "2026-12-06T13:25:02.551333+00:00",
       "stripped_path": "data/raw/7178_stripped.txt"
     },
     "3177": {
@@ -5138,15 +5435,27 @@
       ],
       "word_count": 167937,
       "raw_path": "data/raw/3177.txt",
-      "ingested_at": "2026-03-07T21:11:29.673886+00:00",
+      "ingested_at": "2026-12-06T13:25:05.186602+00:00",
       "stripped_path": "data/raw/3177_stripped.txt"
     },
     "70652": {
       "id": 70652,
-      "word_count": 39946,
+      "word_count": 39944,
       "raw_path": "data/raw/70652.txt",
-      "ingested_at": "2026-03-07T21:11:35.080932+00:00",
-      "stripped_path": "data/raw/70652_stripped.txt"
+      "ingested_at": "2026-12-06T13:10:03.543689+00:00",
+      "stripped_path": "data/raw/70652_stripped.txt",
+      "title": "At the mountains of madness",
+      "author": "Lovecraft, H. P. (Howard Phillips)",
+      "language": "en",
+      "subjects": [
+        "Fantasy fiction",
+        "Horror tales",
+        "Antarctica -- Fiction",
+        "Fossils -- Collection and preservation -- Fiction",
+        "Scientific expeditions -- Fiction",
+        "Stone carving -- Fiction",
+        "PS"
+      ]
     },
     "17135": {
       "id": 17135,
@@ -5163,7 +5472,7 @@
       ],
       "word_count": 1120,
       "raw_path": "data/raw/17135.txt",
-      "ingested_at": "2026-03-07T21:11:35.548023+00:00",
+      "ingested_at": "2026-12-06T13:25:05.509337+00:00",
       "stripped_path": "data/raw/17135_stripped.txt"
     },
     "1974": {
@@ -5177,9 +5486,9 @@
         "PA",
         "PN"
       ],
-      "word_count": 15198,
+      "word_count": 15188,
       "raw_path": "data/raw/1974.txt",
-      "ingested_at": "2026-03-07T21:11:36.562493+00:00",
+      "ingested_at": "2026-12-06T13:25:06.014693+00:00",
       "stripped_path": "data/raw/1974_stripped.txt"
     },
     "10002": {
@@ -5193,7 +5502,7 @@
       ],
       "word_count": 50928,
       "raw_path": "data/raw/10002.txt",
-      "ingested_at": "2026-03-07T21:11:37.146007+00:00",
+      "ingested_at": "2026-12-06T13:25:06.961515+00:00",
       "stripped_path": "data/raw/10002_stripped.txt"
     },
     "308": {
@@ -5212,7 +5521,7 @@
       ],
       "word_count": 66823,
       "raw_path": "data/raw/308.txt",
-      "ingested_at": "2026-03-07T21:11:37.738999+00:00",
+      "ingested_at": "2026-12-06T13:25:08.587879+00:00",
       "stripped_path": "data/raw/308_stripped.txt"
     },
     "71324": {
@@ -5225,9 +5534,9 @@
         "American literature -- Bio-bibliography -- Dictionaries",
         "Z"
       ],
-      "word_count": 341592,
+      "word_count": 341590,
       "raw_path": "data/raw/71324.txt",
-      "ingested_at": "2026-03-07T21:11:38.431623+00:00",
+      "ingested_at": "2026-12-06T13:25:14.931308+00:00",
       "stripped_path": "data/raw/71324_stripped.txt"
     },
     "393": {
@@ -5245,9 +5554,9 @@
         "Castaways -- Fiction",
         "PR"
       ],
-      "word_count": 64496,
+      "word_count": 64481,
       "raw_path": "data/raw/393.txt",
-      "ingested_at": "2026-03-07T21:11:39.069225+00:00",
+      "ingested_at": "2026-12-06T13:11:53.364857+00:00",
       "stripped_path": "data/raw/393_stripped.txt"
     },
     "512": {
@@ -5262,7 +5571,7 @@
       ],
       "word_count": 156916,
       "raw_path": "data/raw/512.txt",
-      "ingested_at": "2026-03-07T21:11:40.121822+00:00",
+      "ingested_at": "2026-12-06T13:25:17.811870+00:00",
       "stripped_path": "data/raw/512_stripped.txt"
     },
     "2199": {
@@ -5279,7 +5588,7 @@
       ],
       "word_count": 152757,
       "raw_path": "data/raw/2199.txt",
-      "ingested_at": "2026-03-07T21:11:40.769155+00:00",
+      "ingested_at": "2026-12-06T13:25:20.516707+00:00",
       "stripped_path": "data/raw/2199_stripped.txt"
     },
     "11231": {
@@ -5297,7 +5606,7 @@
       ],
       "word_count": 14358,
       "raw_path": "data/raw/11231.txt",
-      "ingested_at": "2026-03-07T21:11:41.297667+00:00",
+      "ingested_at": "2026-12-06T13:25:21.068065+00:00",
       "stripped_path": "data/raw/11231_stripped.txt"
     },
     "34612": {
@@ -5309,9 +5618,9 @@
         "Encyclopedias and dictionaries",
         "AE"
       ],
-      "word_count": 152277,
+      "word_count": 152260,
       "raw_path": "data/raw/34612.txt",
-      "ingested_at": "2026-03-07T21:11:42.860298+00:00",
+      "ingested_at": "2026-12-06T13:25:23.986358+00:00",
       "stripped_path": "data/raw/34612_stripped.txt"
     },
     "7241": {
@@ -5325,7 +5634,7 @@
       ],
       "word_count": 98010,
       "raw_path": "data/raw/7241.txt",
-      "ingested_at": "2026-03-07T21:11:43.598388+00:00",
+      "ingested_at": "2026-12-06T13:25:26.138274+00:00",
       "stripped_path": "data/raw/7241_stripped.txt"
     },
     "53419": {
@@ -5340,7 +5649,7 @@
       ],
       "word_count": 55997,
       "raw_path": "data/raw/53419.txt",
-      "ingested_at": "2026-03-07T21:11:44.189380+00:00",
+      "ingested_at": "2026-12-06T13:25:27.444361+00:00",
       "stripped_path": "data/raw/53419_stripped.txt"
     },
     "3176": {
@@ -5356,7 +5665,7 @@
       ],
       "word_count": 193213,
       "raw_path": "data/raw/3176.txt",
-      "ingested_at": "2026-03-07T21:11:44.843828+00:00",
+      "ingested_at": "2026-12-06T13:25:31.145521+00:00",
       "stripped_path": "data/raw/3176_stripped.txt"
     },
     "51252": {
@@ -5369,9 +5678,9 @@
         "Fairy tales -- Arab countries",
         "PJ"
       ],
-      "word_count": 177837,
+      "word_count": 177814,
       "raw_path": "data/raw/51252.txt",
-      "ingested_at": "2026-03-07T21:11:45.490039+00:00",
+      "ingested_at": "2026-12-06T13:25:35.139328+00:00",
       "stripped_path": "data/raw/51252_stripped.txt"
     },
     "558": {
@@ -5388,7 +5697,7 @@
       ],
       "word_count": 40977,
       "raw_path": "data/raw/558.txt",
-      "ingested_at": "2026-03-07T21:11:46.078164+00:00",
+      "ingested_at": "2026-12-06T13:25:36.136630+00:00",
       "stripped_path": "data/raw/558_stripped.txt"
     },
     "2383": {
@@ -5404,7 +5713,7 @@
       ],
       "word_count": 279774,
       "raw_path": "data/raw/2383.txt",
-      "ingested_at": "2026-03-07T21:11:46.743401+00:00",
+      "ingested_at": "2026-12-06T13:25:40.849630+00:00",
       "stripped_path": "data/raw/2383_stripped.txt"
     },
     "77145": {
@@ -5421,7 +5730,7 @@
       ],
       "word_count": 150586,
       "raw_path": "data/raw/77145.txt",
-      "ingested_at": "2026-03-07T21:11:47.387579+00:00",
+      "ingested_at": "2026-12-06T13:25:43.138596+00:00",
       "stripped_path": "data/raw/77145_stripped.txt"
     },
     "12345": {
@@ -5439,7 +5748,7 @@
       ],
       "word_count": 47373,
       "raw_path": "data/raw/12345.txt",
-      "ingested_at": "2026-03-07T21:11:47.975032+00:00",
+      "ingested_at": "2026-12-06T13:25:44.025464+00:00",
       "stripped_path": "data/raw/12345_stripped.txt"
     },
     "43427": {
@@ -5451,9 +5760,9 @@
         "Encyclopedias and dictionaries",
         "AE"
       ],
-      "word_count": 200687,
+      "word_count": 200670,
       "raw_path": "data/raw/43427.txt",
-      "ingested_at": "2026-03-07T21:11:48.624466+00:00",
+      "ingested_at": "2026-12-06T13:25:47.643479+00:00",
       "stripped_path": "data/raw/43427_stripped.txt"
     },
     "61963": {
@@ -5468,9 +5777,9 @@
         "Totalitarianism -- Fiction",
         "PG"
       ],
-      "word_count": 64174,
+      "word_count": 64163,
       "raw_path": "data/raw/61963.txt",
-      "ingested_at": "2026-03-07T21:11:49.215119+00:00",
+      "ingested_at": "2026-12-06T13:25:49.156692+00:00",
       "stripped_path": "data/raw/61963_stripped.txt"
     },
     "113": {
@@ -5478,7 +5787,17 @@
       "word_count": 80632,
       "raw_path": "data/raw/113.txt",
       "ingested_at": "2026-11-29T13:39:31.386411+00:00",
-      "stripped_path": "data/raw/113_stripped.txt"
+      "stripped_path": "data/raw/113_stripped.txt",
+      "title": "The Secret Garden",
+      "author": "Burnett, Frances Hodgson",
+      "language": "en",
+      "subjects": [
+        "Orphans -- Juvenile fiction",
+        "People with disabilities -- Juvenile fiction",
+        "Gardens -- Juvenile fiction",
+        "Yorkshire (England) -- Juvenile fiction",
+        "PZ"
+      ]
     },
     "70114": {
       "id": 70114,
@@ -5496,7 +5815,7 @@
       ],
       "word_count": 55561,
       "raw_path": "data/raw/70114.txt",
-      "ingested_at": "2026-03-07T21:11:50.418914+00:00",
+      "ingested_at": "2026-12-06T13:11:00.321725+00:00",
       "stripped_path": "data/raw/70114_stripped.txt"
     },
     "10554": {
@@ -5515,7 +5834,7 @@
       ],
       "word_count": 73804,
       "raw_path": "data/raw/10554.txt",
-      "ingested_at": "2026-03-07T21:11:51.006796+00:00",
+      "ingested_at": "2026-12-06T13:25:50.640063+00:00",
       "stripped_path": "data/raw/10554_stripped.txt"
     },
     "4499": {
@@ -5527,9 +5846,9 @@
         "English fiction -- 19th century",
         "PR"
       ],
-      "word_count": 168955,
+      "word_count": 168937,
       "raw_path": "data/raw/4499.txt",
-      "ingested_at": "2026-03-07T21:11:51.654970+00:00",
+      "ingested_at": "2026-12-06T13:25:53.812560+00:00",
       "stripped_path": "data/raw/4499_stripped.txt"
     },
     "2350": {
@@ -5545,7 +5864,7 @@
       ],
       "word_count": 59023,
       "raw_path": "data/raw/2350.txt",
-      "ingested_at": "2026-03-07T21:11:52.241363+00:00",
+      "ingested_at": "2026-12-06T13:25:55.169894+00:00",
       "stripped_path": "data/raw/2350_stripped.txt"
     },
     "1656": {
@@ -5560,9 +5879,9 @@
         "B",
         "PA"
       ],
-      "word_count": 16104,
+      "word_count": 16094,
       "raw_path": "data/raw/1656.txt",
-      "ingested_at": "2026-03-07T21:11:52.785777+00:00",
+      "ingested_at": "2026-12-06T13:25:55.732760+00:00",
       "stripped_path": "data/raw/1656_stripped.txt"
     },
     "49266": {
@@ -5575,9 +5894,9 @@
         "France -- History -- Wars of the Huguenots, 1562-1598",
         "DC"
       ],
-      "word_count": 273586,
+      "word_count": 273568,
       "raw_path": "data/raw/49266.txt",
-      "ingested_at": "2026-03-07T21:11:54.005342+00:00",
+      "ingested_at": "2026-12-06T13:25:59.886927+00:00",
       "stripped_path": "data/raw/49266_stripped.txt"
     },
     "63469": {
@@ -5590,9 +5909,9 @@
         "Washington (D.C.) -- Description and travel",
         "F106"
       ],
-      "word_count": 121448,
+      "word_count": 121433,
       "raw_path": "data/raw/63469.txt",
-      "ingested_at": "2026-03-07T21:11:54.983753+00:00",
+      "ingested_at": "2026-12-06T13:06:07.397111+00:00",
       "stripped_path": "data/raw/63469_stripped.txt"
     },
     "564": {
@@ -5613,7 +5932,7 @@
       ],
       "word_count": 95753,
       "raw_path": "data/raw/564.txt",
-      "ingested_at": "2026-03-07T21:11:56.104514+00:00",
+      "ingested_at": "2026-12-06T13:10:13.189425+00:00",
       "stripped_path": "data/raw/564_stripped.txt"
     },
     "48320": {
@@ -5629,7 +5948,7 @@
       ],
       "word_count": 106404,
       "raw_path": "data/raw/48320.txt",
-      "ingested_at": "2026-03-07T21:11:56.805560+00:00",
+      "ingested_at": "2026-12-06T13:26:01.329228+00:00",
       "stripped_path": "data/raw/48320_stripped.txt"
     },
     "2825": {
@@ -5646,9 +5965,9 @@
         "Water spirits -- Fiction",
         "PT"
       ],
-      "word_count": 33171,
+      "word_count": 33157,
       "raw_path": "data/raw/2825.txt",
-      "ingested_at": "2026-03-07T21:11:58.590403+00:00",
+      "ingested_at": "2026-12-06T13:26:01.924503+00:00",
       "stripped_path": "data/raw/2825_stripped.txt"
     },
     "59": {
@@ -5656,7 +5975,15 @@
       "word_count": 23039,
       "raw_path": "data/raw/59.txt",
       "ingested_at": "2026-11-29T14:23:28.773196+00:00",
-      "stripped_path": "data/raw/59_stripped.txt"
+      "stripped_path": "data/raw/59_stripped.txt",
+      "title": "Discourse on the Method of Rightly Conducting One's Reason and of Seeking Truth in the Sciences",
+      "author": "Descartes, René",
+      "language": "en",
+      "subjects": [
+        "Science -- Methodology",
+        "Methodology",
+        "B"
+      ]
     },
     "14328": {
       "id": 14328,
@@ -5670,7 +5997,7 @@
       ],
       "word_count": 42710,
       "raw_path": "data/raw/14328.txt",
-      "ingested_at": "2026-03-07T21:12:06.369633+00:00",
+      "ingested_at": "2026-12-06T13:26:02.654290+00:00",
       "stripped_path": "data/raw/14328_stripped.txt"
     },
     "75617": {
@@ -5686,7 +6013,7 @@
       ],
       "word_count": 60616,
       "raw_path": "data/raw/75617.txt",
-      "ingested_at": "2026-03-07T21:12:11.094864+00:00",
+      "ingested_at": "2026-12-06T13:26:03.534013+00:00",
       "stripped_path": "data/raw/75617_stripped.txt"
     },
     "972": {
@@ -5702,7 +6029,7 @@
       ],
       "word_count": 60109,
       "raw_path": "data/raw/972.txt",
-      "ingested_at": "2026-03-07T21:12:15.107763+00:00",
+      "ingested_at": "2026-12-06T13:26:04.525984+00:00",
       "stripped_path": "data/raw/972_stripped.txt"
     },
     "8710": {
@@ -5714,9 +6041,9 @@
         "Bible -- Illustrations",
         "N"
       ],
-      "word_count": 35587,
+      "word_count": 35567,
       "raw_path": "data/raw/8710.txt",
-      "ingested_at": "2026-03-07T21:12:20.687089+00:00",
+      "ingested_at": "2026-12-06T13:26:05.185216+00:00",
       "stripped_path": "data/raw/8710_stripped.txt"
     },
     "50922": {
@@ -5728,9 +6055,9 @@
         "Peace",
         "JX"
       ],
-      "word_count": 54142,
+      "word_count": 54126,
       "raw_path": "data/raw/50922.txt",
-      "ingested_at": "2026-03-07T21:12:25.258489+00:00",
+      "ingested_at": "2026-12-06T13:26:06.379035+00:00",
       "stripped_path": "data/raw/50922_stripped.txt"
     },
     "940": {
@@ -5750,7 +6077,7 @@
       ],
       "word_count": 148434,
       "raw_path": "data/raw/940.txt",
-      "ingested_at": "2026-03-07T21:12:29.215096+00:00",
+      "ingested_at": "2026-12-06T13:26:08.897344+00:00",
       "stripped_path": "data/raw/940_stripped.txt"
     },
     "6087": {
@@ -5764,9 +6091,9 @@
         "Vampires -- Fiction",
         "PR"
       ],
-      "word_count": 12659,
+      "word_count": 12640,
       "raw_path": "data/raw/6087.txt",
-      "ingested_at": "2026-03-07T21:12:36.123535+00:00",
+      "ingested_at": "2026-12-06T13:26:09.428601+00:00",
       "stripped_path": "data/raw/6087_stripped.txt"
     },
     "2488": {
@@ -5784,7 +6111,7 @@
       ],
       "word_count": 143868,
       "raw_path": "data/raw/2488.txt",
-      "ingested_at": "2026-03-07T21:12:39.898228+00:00",
+      "ingested_at": "2026-12-06T13:26:11.612877+00:00",
       "stripped_path": "data/raw/2488_stripped.txt"
     },
     "61168": {
@@ -5802,7 +6129,7 @@
       ],
       "word_count": 75235,
       "raw_path": "data/raw/61168.txt",
-      "ingested_at": "2026-03-07T21:12:42.961608+00:00",
+      "ingested_at": "2026-12-06T13:05:43.319275+00:00",
       "stripped_path": "data/raw/61168_stripped.txt"
     },
     "74039": {
@@ -5816,7 +6143,7 @@
       ],
       "word_count": 229970,
       "raw_path": "data/raw/74039.txt",
-      "ingested_at": "2026-03-07T21:12:47.712833+00:00",
+      "ingested_at": "2026-12-06T13:26:15.033309+00:00",
       "stripped_path": "data/raw/74039_stripped.txt"
     },
     "62": {
@@ -5834,7 +6161,7 @@
       ],
       "word_count": 67436,
       "raw_path": "data/raw/62.txt",
-      "ingested_at": "2026-03-07T21:12:50.049579+00:00",
+      "ingested_at": "2026-12-06T13:26:16.111909+00:00",
       "stripped_path": "data/raw/62_stripped.txt"
     },
     "41773": {
@@ -5846,9 +6173,9 @@
         "Encyclopedias and dictionaries",
         "AE"
       ],
-      "word_count": 182033,
+      "word_count": 182016,
       "raw_path": "data/raw/41773.txt",
-      "ingested_at": "2026-03-07T21:12:52.283742+00:00",
+      "ingested_at": "2026-12-06T13:26:18.783106+00:00",
       "stripped_path": "data/raw/41773_stripped.txt"
     },
     "589": {
@@ -5863,7 +6190,7 @@
       ],
       "word_count": 101063,
       "raw_path": "data/raw/589.txt",
-      "ingested_at": "2026-03-07T21:12:56.938496+00:00",
+      "ingested_at": "2026-12-06T13:26:20.545170+00:00",
       "stripped_path": "data/raw/589_stripped.txt"
     },
     "69700": {
@@ -5879,7 +6206,7 @@
       ],
       "word_count": 82828,
       "raw_path": "data/raw/69700.txt",
-      "ingested_at": "2026-03-07T21:12:58.679838+00:00",
+      "ingested_at": "2026-12-06T13:10:11.202955+00:00",
       "stripped_path": "data/raw/69700_stripped.txt"
     },
     "79": {
@@ -5894,9 +6221,9 @@
         "Records -- Access control -- Fiction",
         "PQ"
       ],
-      "word_count": 216489,
+      "word_count": 216477,
       "raw_path": "data/raw/79.txt",
-      "ingested_at": "2026-03-07T21:13:00.140382+00:00",
+      "ingested_at": "2026-12-06T13:26:24.152676+00:00",
       "stripped_path": "data/raw/79_stripped.txt"
     },
     "55201": {
@@ -5912,7 +6239,7 @@
       ],
       "word_count": 252707,
       "raw_path": "data/raw/55201.txt",
-      "ingested_at": "2026-03-07T21:13:00.905710+00:00",
+      "ingested_at": "2026-12-06T13:26:27.590056+00:00",
       "stripped_path": "data/raw/55201_stripped.txt"
     },
     "23042": {
@@ -5932,7 +6259,7 @@
       ],
       "word_count": 23433,
       "raw_path": "data/raw/23042.txt",
-      "ingested_at": "2026-03-07T21:13:01.487280+00:00",
+      "ingested_at": "2026-12-06T13:26:28.241560+00:00",
       "stripped_path": "data/raw/23042_stripped.txt"
     },
     "221": {
@@ -5946,9 +6273,9 @@
         "Detective and mystery stories, English",
         "PR"
       ],
-      "word_count": 112444,
+      "word_count": 112428,
       "raw_path": "data/raw/221.txt",
-      "ingested_at": "2026-03-07T21:13:02.224078+00:00",
+      "ingested_at": "2026-12-06T13:26:29.848981+00:00",
       "stripped_path": "data/raw/221_stripped.txt"
     },
     "42709": {
@@ -5960,9 +6287,9 @@
         "Poisons",
         "RA"
       ],
-      "word_count": 351800,
+      "word_count": 351784,
       "raw_path": "data/raw/42709.txt",
-      "ingested_at": "2026-03-07T21:13:02.920401+00:00",
+      "ingested_at": "2026-12-06T13:26:34.902062+00:00",
       "stripped_path": "data/raw/42709_stripped.txt"
     },
     "2360": {
@@ -5983,7 +6310,7 @@
       ],
       "word_count": 108493,
       "raw_path": "data/raw/2360.txt",
-      "ingested_at": "2026-03-07T21:13:03.643006+00:00",
+      "ingested_at": "2026-12-06T13:26:36.538209+00:00",
       "stripped_path": "data/raw/2360_stripped.txt"
     },
     "1404": {
@@ -5999,7 +6326,7 @@
       ],
       "word_count": 192347,
       "raw_path": "data/raw/1404.txt",
-      "ingested_at": "2026-03-07T21:13:04.297181+00:00",
+      "ingested_at": "2026-12-06T13:26:38.922070+00:00",
       "stripped_path": "data/raw/1404_stripped.txt"
     },
     "1874": {
@@ -6016,9 +6343,9 @@
         "PR",
         "PZ"
       ],
-      "word_count": 59366,
+      "word_count": 59353,
       "raw_path": "data/raw/1874.txt",
-      "ingested_at": "2026-03-07T21:13:04.897276+00:00",
+      "ingested_at": "2026-12-06T13:26:39.988634+00:00",
       "stripped_path": "data/raw/1874_stripped.txt"
     },
     "10441": {
@@ -6035,7 +6362,7 @@
       ],
       "word_count": 47644,
       "raw_path": "data/raw/10441.txt",
-      "ingested_at": "2026-03-07T21:13:05.481947+00:00",
+      "ingested_at": "2026-12-06T13:26:40.910570+00:00",
       "stripped_path": "data/raw/10441_stripped.txt"
     },
     "2739": {
@@ -6051,7 +6378,7 @@
       ],
       "word_count": 195870,
       "raw_path": "data/raw/2739.txt",
-      "ingested_at": "2026-03-07T21:13:06.243228+00:00",
+      "ingested_at": "2026-12-06T13:26:43.864656+00:00",
       "stripped_path": "data/raw/2739_stripped.txt"
     },
     "8486": {
@@ -6067,7 +6394,7 @@
       ],
       "word_count": 45404,
       "raw_path": "data/raw/8486.txt",
-      "ingested_at": "2026-03-07T21:13:06.824234+00:00",
+      "ingested_at": "2026-12-06T13:26:44.730814+00:00",
       "stripped_path": "data/raw/8486_stripped.txt"
     },
     "35690": {
@@ -6083,9 +6410,9 @@
         "Dravidians -- Folklore",
         "BF"
       ],
-      "word_count": 95639,
+      "word_count": 95623,
       "raw_path": "data/raw/35690.txt",
-      "ingested_at": "2026-03-07T21:13:07.561398+00:00",
+      "ingested_at": "2026-12-06T13:26:46.406113+00:00",
       "stripped_path": "data/raw/35690_stripped.txt"
     },
     "57628": {
@@ -6097,9 +6424,9 @@
         "Psychology",
         "BF"
       ],
-      "word_count": 278697,
+      "word_count": 278679,
       "raw_path": "data/raw/57628.txt",
-      "ingested_at": "2026-03-07T21:13:08.224184+00:00",
+      "ingested_at": "2026-12-06T13:26:50.947389+00:00",
       "stripped_path": "data/raw/57628_stripped.txt"
     },
     "12082": {
@@ -6113,7 +6440,7 @@
       ],
       "word_count": 3612,
       "raw_path": "data/raw/12082.txt",
-      "ingested_at": "2026-03-07T21:13:09.072809+00:00",
+      "ingested_at": "2026-12-06T13:26:51.316741+00:00",
       "stripped_path": "data/raw/12082_stripped.txt"
     },
     "72824": {
@@ -6133,7 +6460,7 @@
       ],
       "word_count": 70205,
       "raw_path": "data/raw/72824.txt",
-      "ingested_at": "2026-03-07T21:13:09.670119+00:00",
+      "ingested_at": "2026-12-06T13:26:52.490983+00:00",
       "stripped_path": "data/raw/72824_stripped.txt"
     },
     "1754": {
@@ -6148,9 +6475,9 @@
         "Authors, Russian -- 19th century -- Drama",
         "PG"
       ],
-      "word_count": 18944,
+      "word_count": 18932,
       "raw_path": "data/raw/1754.txt",
-      "ingested_at": "2026-03-07T21:13:11.015858+00:00",
+      "ingested_at": "2026-12-06T13:26:53.025050+00:00",
       "stripped_path": "data/raw/1754_stripped.txt"
     },
     "22328": {
@@ -6163,9 +6490,9 @@
         "Texas -- Fiction",
         "PS"
       ],
-      "word_count": 73026,
+      "word_count": 73012,
       "raw_path": "data/raw/22328.txt",
-      "ingested_at": "2026-03-07T21:13:11.825695+00:00",
+      "ingested_at": "2026-12-06T13:26:54.371544+00:00",
       "stripped_path": "data/raw/22328_stripped.txt"
     },
     "3922": {
@@ -6182,7 +6509,7 @@
       ],
       "word_count": 76678,
       "raw_path": "data/raw/3922.txt",
-      "ingested_at": "2026-03-07T21:13:12.436126+00:00",
+      "ingested_at": "2026-12-06T13:26:55.833430+00:00",
       "stripped_path": "data/raw/3922_stripped.txt"
     },
     "47018": {
@@ -6200,9 +6527,9 @@
         "Oxford (England) -- Languages -- Dictionaries",
         "PE"
       ],
-      "word_count": 87259,
+      "word_count": 87240,
       "raw_path": "data/raw/47018.txt",
-      "ingested_at": "2026-03-07T21:13:13.046783+00:00",
+      "ingested_at": "2026-12-06T13:26:57.730679+00:00",
       "stripped_path": "data/raw/47018_stripped.txt"
     },
     "43076": {
@@ -6220,7 +6547,7 @@
       ],
       "word_count": 117724,
       "raw_path": "data/raw/43076.txt",
-      "ingested_at": "2026-03-07T21:13:13.664395+00:00",
+      "ingested_at": "2026-12-06T13:27:00.104251+00:00",
       "stripped_path": "data/raw/43076_stripped.txt"
     },
     "10219": {
@@ -6233,9 +6560,9 @@
         "English poetry -- 18th century",
         "PR"
       ],
-      "word_count": 104556,
+      "word_count": 104539,
       "raw_path": "data/raw/10219.txt",
-      "ingested_at": "2026-03-07T21:13:14.284008+00:00",
+      "ingested_at": "2026-12-06T13:27:02.274089+00:00",
       "stripped_path": "data/raw/10219_stripped.txt"
     },
     "37499": {
@@ -6248,9 +6575,9 @@
         "Josephine, Empress, consort of Napoleon I, Emperor of the French, 1763-1814 -- Correspondence",
         "DC"
       ],
-      "word_count": 94814,
+      "word_count": 94799,
       "raw_path": "data/raw/37499.txt",
-      "ingested_at": "2026-03-07T21:13:15.186605+00:00",
+      "ingested_at": "2026-12-06T13:27:04.229409+00:00",
       "stripped_path": "data/raw/37499_stripped.txt"
     },
     "1849": {
@@ -6265,7 +6592,7 @@
       ],
       "word_count": 75781,
       "raw_path": "data/raw/1849.txt",
-      "ingested_at": "2026-03-07T21:13:15.797349+00:00",
+      "ingested_at": "2026-12-06T13:27:05.687813+00:00",
       "stripped_path": "data/raw/1849_stripped.txt"
     },
     "68957": {
@@ -6282,9 +6609,9 @@
         "PR",
         "PS"
       ],
-      "word_count": 116001,
+      "word_count": 115997,
       "raw_path": "data/raw/68957.txt",
-      "ingested_at": "2026-03-07T21:13:16.413992+00:00",
+      "ingested_at": "2026-12-06T13:11:08.792699+00:00",
       "stripped_path": "data/raw/68957_stripped.txt"
     },
     "46954": {
@@ -6298,9 +6625,9 @@
         "San Gimignano (Italy) -- History",
         "DG"
       ],
-      "word_count": 115965,
+      "word_count": 115947,
       "raw_path": "data/raw/46954.txt",
-      "ingested_at": "2026-03-07T21:13:17.034852+00:00",
+      "ingested_at": "2026-12-06T13:27:08.134867+00:00",
       "stripped_path": "data/raw/46954_stripped.txt"
     },
     "14471": {
@@ -6312,9 +6639,9 @@
         "Ghost stories, English",
         "PR"
       ],
-      "word_count": 66899,
+      "word_count": 66882,
       "raw_path": "data/raw/14471.txt",
-      "ingested_at": "2026-03-07T21:13:17.622224+00:00",
+      "ingested_at": "2026-12-06T13:27:09.442525+00:00",
       "stripped_path": "data/raw/14471_stripped.txt"
     },
     "4200": {
@@ -6332,7 +6659,7 @@
       ],
       "word_count": 1277817,
       "raw_path": "data/raw/4200.txt",
-      "ingested_at": "2026-03-07T21:13:18.423585+00:00",
+      "ingested_at": "2026-12-06T13:27:21.957181+00:00",
       "stripped_path": "data/raw/4200_stripped.txt"
     },
     "224": {
@@ -6350,7 +6677,7 @@
       ],
       "word_count": 130332,
       "raw_path": "data/raw/224.txt",
-      "ingested_at": "2026-03-07T21:13:19.206880+00:00",
+      "ingested_at": "2026-12-06T13:27:24.132865+00:00",
       "stripped_path": "data/raw/224_stripped.txt"
     },
     "2500": {
@@ -6358,7 +6685,21 @@
       "word_count": 39157,
       "raw_path": "data/raw/2500.txt",
       "ingested_at": "2026-11-29T14:05:24.453824+00:00",
-      "stripped_path": "data/raw/2500_stripped.txt"
+      "stripped_path": "data/raw/2500_stripped.txt",
+      "title": "Siddhartha",
+      "author": "Hesse, Hermann",
+      "language": "en",
+      "subjects": [
+        "Gautama Buddha -- Fiction",
+        "India -- Social life and customs -- Fiction",
+        "Spiritual life -- Fiction",
+        "Self-realization -- Fiction",
+        "Buddhism -- Fiction",
+        "Buddhist philosophy -- Fiction",
+        "Brahmans -- Fiction",
+        "India -- Religion -- Fiction",
+        "PT"
+      ]
     },
     "6737": {
       "id": 6737,
@@ -6370,9 +6711,9 @@
         "Philippines -- History -- 1812-1898 -- Fiction",
         "PQ"
       ],
-      "word_count": 175872,
+      "word_count": 175859,
       "raw_path": "data/raw/6737.txt",
-      "ingested_at": "2026-03-07T21:13:20.925302+00:00",
+      "ingested_at": "2026-12-06T13:27:26.513988+00:00",
       "stripped_path": "data/raw/6737_stripped.txt"
     },
     "16119": {
@@ -6387,9 +6728,9 @@
         "Block books -- Facsimiles",
         "PL"
       ],
-      "word_count": 30209,
+      "word_count": 30198,
       "raw_path": "data/raw/16119.txt",
-      "ingested_at": "2026-03-07T21:13:21.598849+00:00",
+      "ingested_at": "2026-12-06T13:27:27.070063+00:00",
       "stripped_path": "data/raw/16119_stripped.txt"
     },
     "42884": {
@@ -6404,9 +6745,9 @@
         "Demarcation line of Alexander VI",
         "DS"
       ],
-      "word_count": 99145,
+      "word_count": 99128,
       "raw_path": "data/raw/42884.txt",
-      "ingested_at": "2026-03-07T21:13:22.234517+00:00",
+      "ingested_at": "2026-12-06T13:27:28.671579+00:00",
       "stripped_path": "data/raw/42884_stripped.txt"
     },
     "1523": {
@@ -6423,7 +6764,7 @@
       ],
       "word_count": 23145,
       "raw_path": "data/raw/1523.txt",
-      "ingested_at": "2026-03-07T21:13:22.785091+00:00",
+      "ingested_at": "2026-12-06T13:27:29.331046+00:00",
       "stripped_path": "data/raw/1523_stripped.txt"
     },
     "1685": {
@@ -6439,7 +6780,7 @@
       ],
       "word_count": 74094,
       "raw_path": "data/raw/1685.txt",
-      "ingested_at": "2026-03-07T21:13:23.615966+00:00",
+      "ingested_at": "2026-12-06T13:27:30.638483+00:00",
       "stripped_path": "data/raw/1685_stripped.txt"
     },
     "271": {
@@ -6455,9 +6796,9 @@
         "PR",
         "PZ"
       ],
-      "word_count": 59982,
+      "word_count": 59961,
       "raw_path": "data/raw/271.txt",
-      "ingested_at": "2026-03-07T21:13:24.199668+00:00",
+      "ingested_at": "2026-12-06T13:27:31.685395+00:00",
       "stripped_path": "data/raw/271_stripped.txt"
     },
     "468": {
@@ -6596,9 +6937,9 @@
         "Pastoral literature, English",
         "PR"
       ],
-      "word_count": 345009,
+      "word_count": 345007,
       "raw_path": "data/raw/70854.txt",
-      "ingested_at": "2026-03-07T21:13:31.476861+00:00",
+      "ingested_at": "2026-12-06T13:10:24.260261+00:00",
       "stripped_path": "data/raw/70854_stripped.txt"
     },
     "69608": {
@@ -6617,7 +6958,7 @@
       ],
       "word_count": 139671,
       "raw_path": "data/raw/69608.txt",
-      "ingested_at": "2026-03-07T21:13:32.101181+00:00",
+      "ingested_at": "2026-12-06T13:11:56.514154+00:00",
       "stripped_path": "data/raw/69608_stripped.txt"
     },
     "6635": {
@@ -7260,7 +7601,7 @@
       ],
       "word_count": 82946,
       "raw_path": "data/raw/70008.txt",
-      "ingested_at": "2026-03-07T21:14:03.390574+00:00",
+      "ingested_at": "2026-12-06T13:12:01.812035+00:00",
       "stripped_path": "data/raw/70008_stripped.txt"
     },
     "2813": {
@@ -7327,9 +7668,9 @@
         "Brown, Father (Fictitious character) -- Fiction",
         "PR"
       ],
-      "word_count": 63037,
+      "word_count": 63035,
       "raw_path": "data/raw/70175.txt",
-      "ingested_at": "2026-03-07T21:14:06.211246+00:00",
+      "ingested_at": "2026-12-06T13:10:01.987622+00:00",
       "stripped_path": "data/raw/70175_stripped.txt"
     },
     "398": {
@@ -7451,7 +7792,7 @@
       ],
       "word_count": 3259,
       "raw_path": "data/raw/67173.txt",
-      "ingested_at": "2026-03-07T21:14:10.865401+00:00",
+      "ingested_at": "2026-12-06T13:10:17.511100+00:00",
       "stripped_path": "data/raw/67173_stripped.txt"
     },
     "45839": {
@@ -7775,7 +8116,7 @@
       ],
       "word_count": 4847,
       "raw_path": "data/raw/66446.txt",
-      "ingested_at": "2026-03-07T21:15:13.943305+00:00",
+      "ingested_at": "2026-12-06T13:10:36.666815+00:00",
       "stripped_path": "data/raw/66446_stripped.txt"
     },
     "994": {
@@ -8022,7 +8363,7 @@
       ],
       "word_count": 4347,
       "raw_path": "data/raw/67160.txt",
-      "ingested_at": "2026-03-07T21:15:38.670550+00:00",
+      "ingested_at": "2026-12-06T13:10:56.135843+00:00",
       "stripped_path": "data/raw/67160_stripped.txt"
     },
     "11224": {
@@ -8612,7 +8953,7 @@
       ],
       "word_count": 58903,
       "raw_path": "data/raw/58820.txt",
-      "ingested_at": "2026-03-08T15:46:55.800936+00:00",
+      "ingested_at": "2026-12-06T13:05:50.974353+00:00",
       "stripped_path": "data/raw/58820_stripped.txt"
     },
     "14062": {
@@ -9406,7 +9747,7 @@
       ],
       "word_count": 86802,
       "raw_path": "data/raw/57641.txt",
-      "ingested_at": "2026-03-08T15:51:11.694849+00:00",
+      "ingested_at": "2026-12-06T13:11:44.279506+00:00",
       "stripped_path": "data/raw/57641_stripped.txt"
     },
     "3146": {
@@ -10171,7 +10512,7 @@
       ],
       "word_count": 92696,
       "raw_path": "data/raw/59892.txt",
-      "ingested_at": "2026-03-08T15:56:01.120679+00:00",
+      "ingested_at": "2026-12-06T13:06:04.260842+00:00",
       "stripped_path": "data/raw/59892_stripped.txt"
     },
     "49987": {
@@ -10207,7 +10548,7 @@
       ],
       "word_count": 77824,
       "raw_path": "data/raw/57669.txt",
-      "ingested_at": "2026-03-08T15:56:06.664231+00:00",
+      "ingested_at": "2026-12-06T13:05:48.851936+00:00",
       "stripped_path": "data/raw/57669_stripped.txt"
     },
     "2232": {
@@ -13161,7 +13502,19 @@
       "word_count": 91089,
       "raw_path": "data/raw/47.txt",
       "ingested_at": "2026-11-29T14:17:52.114964+00:00",
-      "stripped_path": "data/raw/47_stripped.txt"
+      "stripped_path": "data/raw/47_stripped.txt",
+      "title": "Anne of Avonlea",
+      "author": "Montgomery, L. M. (Lucy Maud)",
+      "language": "en",
+      "subjects": [
+        "Orphans -- Fiction",
+        "Islands -- Fiction",
+        "Teachers -- Fiction",
+        "Prince Edward Island -- History -- 20th century -- Fiction",
+        "Canada -- History -- 1914-1945 -- Fiction",
+        "Shirley, Anne (Fictitious character) -- Fiction",
+        "PZ"
+      ]
     },
     "1064": {
       "id": 1064,
@@ -13231,7 +13584,21 @@
       "word_count": 76559,
       "raw_path": "data/raw/51.txt",
       "ingested_at": "2026-11-29T14:21:21.802628+00:00",
-      "stripped_path": "data/raw/51_stripped.txt"
+      "stripped_path": "data/raw/51_stripped.txt",
+      "title": "Anne of the Island",
+      "author": "Montgomery, L. M. (Lucy Maud)",
+      "language": "en",
+      "subjects": [
+        "Orphans -- Fiction",
+        "Prince Edward Island -- History -- 20th century -- Fiction",
+        "Interpersonal relations -- Fiction",
+        "Canada -- History -- 1914-1945 -- Fiction",
+        "Self-perception -- Fiction",
+        "Universities and colleges -- Fiction",
+        "Nova Scotia -- History -- 20th century -- Fiction",
+        "Shirley, Anne (Fictitious character) -- Fiction",
+        "PZ"
+      ]
     },
     "60479": {
       "id": 60479,
@@ -16190,7 +16557,7 @@
       ],
       "word_count": 291320,
       "raw_path": "data/raw/78228.txt",
-      "ingested_at": "2026-04-05T05:51:13.243423+00:00",
+      "ingested_at": "2026-12-06T13:10:00.358781+00:00",
       "stripped_path": "data/raw/78228_stripped.txt"
     },
     "621": {
@@ -16404,7 +16771,7 @@
       ],
       "word_count": 793613,
       "raw_path": "data/raw/12342.txt",
-      "ingested_at": "2026-04-12T06:04:48.009875+00:00",
+      "ingested_at": "2026-12-06T13:10:55.684854+00:00",
       "stripped_path": "data/raw/12342_stripped.txt"
     },
     "25789": {
@@ -17015,7 +17382,7 @@
       ],
       "word_count": 169725,
       "raw_path": "data/raw/47715.txt",
-      "ingested_at": "2026-04-26T06:11:59.949421+00:00",
+      "ingested_at": "2026-12-06T13:12:09.722652+00:00",
       "stripped_path": "data/raw/47715_stripped.txt"
     },
     "49008": {
@@ -17502,7 +17869,7 @@
       ],
       "word_count": 193004,
       "raw_path": "data/raw/57342.txt",
-      "ingested_at": "2026-04-26T06:15:03.997269+00:00",
+      "ingested_at": "2026-12-06T13:10:06.976479+00:00",
       "stripped_path": "data/raw/57342_stripped.txt"
     },
     "44884": {
@@ -19147,14 +19514,32 @@
       "word_count": 7183,
       "raw_path": "data/raw/17192.txt",
       "ingested_at": "2026-11-29T14:05:05.794820+00:00",
-      "stripped_path": "data/raw/17192_stripped.txt"
+      "stripped_path": "data/raw/17192_stripped.txt",
+      "title": "The Raven",
+      "author": "Poe, Edgar Allan",
+      "language": "en",
+      "subjects": [
+        "Ravens -- Poetry",
+        "Fantasy poetry, American",
+        "PS"
+      ]
     },
     "516": {
       "id": 516,
       "word_count": 31341,
       "raw_path": "data/raw/516.txt",
       "ingested_at": "2026-11-29T14:05:29.675941+00:00",
-      "stripped_path": "data/raw/516_stripped.txt"
+      "stripped_path": "data/raw/516_stripped.txt",
+      "title": "The Silverado Squatters",
+      "author": "Stevenson, Robert Louis",
+      "language": "en",
+      "subjects": [
+        "California -- Description and travel",
+        "Stevenson, Robert Louis, 1850-1894 -- Travel -- California",
+        "Calistoga (Calif.) -- Description and travel",
+        "Napa Valley (Calif.) -- Description and travel",
+        "F850.5"
+      ]
     },
     "2800": {
       "id": 2800,
@@ -19168,28 +19553,69 @@
       "word_count": 22406,
       "raw_path": "data/raw/37.txt",
       "ingested_at": "2026-11-29T14:12:57.501957+00:00",
-      "stripped_path": "data/raw/37_stripped.txt"
+      "stripped_path": "data/raw/37_stripped.txt",
+      "title": "The 1990 United States Census",
+      "author": "United States. Bureau of the Census",
+      "language": "en",
+      "subjects": [
+        "United States -- Population -- Statistics",
+        "United States -- Census",
+        "Housing -- United States -- Statistics",
+        "HA"
+      ]
     },
     "38": {
       "id": 38,
       "word_count": 168318,
       "raw_path": "data/raw/38.txt",
       "ingested_at": "2026-11-29T14:13:53.309663+00:00",
-      "stripped_path": "data/raw/38_stripped.txt"
+      "stripped_path": "data/raw/38_stripped.txt",
+      "title": "The Jargon File, Version 2.9.10, 01 Jul 1992",
+      "author": "Raymond, Eric S.",
+      "language": "en",
+      "subjects": [
+        "Electronic data processing -- Terminology -- Humor",
+        "Computers -- Humor",
+        "Computers -- Slang -- Dictionaries",
+        "TK"
+      ]
     },
     "39": {
       "id": 39,
       "word_count": 7479,
       "raw_path": "data/raw/39.txt",
       "ingested_at": "2026-11-29T14:14:29.911539+00:00",
-      "stripped_path": "data/raw/39_stripped.txt"
+      "stripped_path": "data/raw/39_stripped.txt",
+      "title": "Hitchhiker's Guide to the Internet",
+      "author": "Krol, Ed",
+      "language": "en",
+      "subjects": [
+        "Internet",
+        "Computer networks",
+        "TK"
+      ]
     },
     "44": {
       "id": 44,
       "word_count": 151113,
       "raw_path": "data/raw/44.txt",
       "ingested_at": "2026-11-29T14:15:48.611242+00:00",
-      "stripped_path": "data/raw/44_stripped.txt"
+      "stripped_path": "data/raw/44_stripped.txt",
+      "title": "The Song of the Lark",
+      "author": "Cather, Willa",
+      "language": "en",
+      "subjects": [
+        "Musical fiction",
+        "Young women -- Fiction",
+        "Bildungsromans",
+        "Chicago (Ill.) -- Fiction",
+        "Swedish Americans -- Fiction",
+        "Colorado -- Fiction",
+        "Opera -- Fiction",
+        "Children of clergy -- Fiction",
+        "Women singers -- Fiction",
+        "PS"
+      ]
     },
     "48": {
       "id": 48,
@@ -19203,7 +19629,16 @@
       "word_count": 9012,
       "raw_path": "data/raw/49.txt",
       "ingested_at": "2026-11-29T14:20:43.466130+00:00",
-      "stripped_path": "data/raw/49_stripped.txt"
+      "stripped_path": "data/raw/49_stripped.txt",
+      "title": "Surfing the Internet: An Introduction&#13;\nVersion 2.0.2",
+      "author": "Polly, Jean Armour",
+      "language": "en",
+      "subjects": [
+        "Internet addresses -- Directories",
+        "Computer network resources -- Directories",
+        "Electronic mail systems -- Directories",
+        "TK"
+      ]
     },
     "50": {
       "id": 50,
@@ -19247,28 +19682,74 @@
       "word_count": 41878,
       "raw_path": "data/raw/54.txt",
       "ingested_at": "2026-11-29T14:22:51.042231+00:00",
-      "stripped_path": "data/raw/54_stripped.txt"
+      "stripped_path": "data/raw/54_stripped.txt",
+      "title": "The Marvelous Land of Oz",
+      "author": "Baum, L. Frank (Lyman Frank)",
+      "language": "en",
+      "subjects": [
+        "Oz (Imaginary place) -- Juvenile fiction",
+        "Fantasy literature",
+        "Conduct of life -- Juvenile fiction",
+        "Friendship -- Juvenile fiction",
+        "Voyages and travels -- Juvenile fiction",
+        "Magic -- Juvenile fiction",
+        "Practical jokes -- Juvenile fiction",
+        "Youth -- Conduct of life -- Juvenile fiction",
+        "Queens -- Juvenile fiction",
+        "Kings and rulers -- Juvenile fiction",
+        "Witches -- Juvenile fiction",
+        "Women soldiers -- Juvenile fiction",
+        "PZ"
+      ]
     },
     "56": {
       "id": 56,
       "word_count": 4113,
       "raw_path": "data/raw/56.txt",
       "ingested_at": "2026-11-29T14:23:09.898797+00:00",
-      "stripped_path": "data/raw/56_stripped.txt"
+      "stripped_path": "data/raw/56_stripped.txt",
+      "title": "NREN for All: Insurmountable Opportunity",
+      "author": "Polly, Jean Armour",
+      "language": "en",
+      "subjects": [
+        "Internet",
+        "National Research and Education Network (Computer network)",
+        "TK"
+      ]
     },
     "57": {
       "id": 57,
       "word_count": 5266,
       "raw_path": "data/raw/57.txt",
       "ingested_at": "2026-11-29T14:23:12.123783+00:00",
-      "stripped_path": "data/raw/57_stripped.txt"
+      "stripped_path": "data/raw/57_stripped.txt",
+      "title": "Aladdin and the Magic Lamp",
+      "author": "Unknown",
+      "language": "en",
+      "subjects": [
+        "Fairy tales",
+        "Children's stories",
+        "Arabs -- Folklore",
+        "Folklore -- Arab countries",
+        "PZ"
+      ]
     },
     "58": {
       "id": 58,
       "word_count": 15875,
       "raw_path": "data/raw/58.txt",
       "ingested_at": "2026-11-29T14:23:22.784220+00:00",
-      "stripped_path": "data/raw/58_stripped.txt"
+      "stripped_path": "data/raw/58_stripped.txt",
+      "title": "Paradise Regained",
+      "author": "Milton, John",
+      "language": "en",
+      "subjects": [
+        "English poetry",
+        "Epic poetry",
+        "Bible. Gospels -- History of Biblical events -- Poetry",
+        "Jesus Christ -- Temptation -- Poetry",
+        "PR"
+      ]
     },
     "58169": {
       "id": 58169,
@@ -19376,6 +19857,1218 @@
       "raw_path": "data/raw/78033.txt",
       "ingested_at": "2026-12-03T02:04:38.480913+00:00",
       "stripped_path": "data/raw/78033_stripped.txt"
+    },
+    "78102": {
+      "id": 78102,
+      "title": "The wheel of earth",
+      "author": "Sandburg, Helga",
+      "language": "en",
+      "subjects": [
+        "Young women -- Fiction",
+        "Farm life -- Fiction",
+        "Kentucky -- Fiction",
+        "Teenage girls -- Fiction",
+        "PS"
+      ],
+      "word_count": 113547,
+      "raw_path": "data/raw/78102.txt",
+      "ingested_at": "2026-12-06T13:06:18.552568+00:00",
+      "stripped_path": "data/raw/78102_stripped.txt"
+    },
+    "78084": {
+      "id": 78084,
+      "title": "The mysterious Mr. Quin",
+      "author": "Christie, Agatha",
+      "language": "en",
+      "subjects": [
+        "Detective and mystery stories, English",
+        "Short stories, English",
+        "PR"
+      ],
+      "word_count": 78542,
+      "raw_path": "data/raw/78084.txt",
+      "ingested_at": "2026-12-06T13:06:20.599510+00:00",
+      "stripped_path": "data/raw/78084_stripped.txt"
+    },
+    "78016": {
+      "id": 78016,
+      "title": "Herman Melville",
+      "author": "Mumford, Lewis",
+      "language": "en",
+      "subjects": [
+        "Novelists, American -- 19th century -- Biography",
+        "Melville, Herman, 1819-1891",
+        "PS"
+      ],
+      "word_count": 122519,
+      "raw_path": "data/raw/78016.txt",
+      "ingested_at": "2026-12-06T13:06:32.106146+00:00",
+      "stripped_path": "data/raw/78016_stripped.txt"
+    },
+    "78009": {
+      "id": 78009,
+      "title": "A guide to the history of physical education",
+      "author": "Leonard, Fred Eugene",
+      "language": "en",
+      "subjects": [
+        "Physical education and training",
+        "Physical education and training -- History",
+        "GV"
+      ],
+      "word_count": 139467,
+      "raw_path": "data/raw/78009.txt",
+      "ingested_at": "2026-12-06T13:06:38.477286+00:00",
+      "stripped_path": "data/raw/78009_stripped.txt"
+    },
+    "78017": {
+      "id": 78017,
+      "title": "The Swiss family Robinson",
+      "author": "Wyss, Johann David",
+      "language": "en",
+      "subjects": [
+        "Islands -- Fiction",
+        "Survival -- Fiction",
+        "Family life -- Fiction",
+        "PT",
+        "PZ"
+      ],
+      "word_count": 123763,
+      "raw_path": "data/raw/78017.txt",
+      "ingested_at": "2026-12-06T13:06:43.040706+00:00",
+      "stripped_path": "data/raw/78017_stripped.txt"
+    },
+    "78065": {
+      "id": 78065,
+      "title": "The anatomy of revolution",
+      "author": "Brinton, Crane",
+      "language": "en",
+      "subjects": [
+        "Revolutions",
+        "JC"
+      ],
+      "word_count": 95873,
+      "raw_path": "data/raw/78065.txt",
+      "ingested_at": "2026-12-06T13:06:45.881941+00:00",
+      "stripped_path": "data/raw/78065_stripped.txt"
+    },
+    "78105": {
+      "id": 78105,
+      "title": "Tales grotesque and curious",
+      "author": "Akutagawa, Ryūnosuke",
+      "language": "en",
+      "subjects": [
+        "Japan -- Social life and customs -- Fiction",
+        "Short stories, Japanese -- Translations into English",
+        "PL"
+      ],
+      "word_count": 32119,
+      "raw_path": "data/raw/78105.txt",
+      "ingested_at": "2026-12-06T13:06:51.256490+00:00",
+      "stripped_path": "data/raw/78105_stripped.txt"
+    },
+    "78119": {
+      "id": 78119,
+      "title": "Humanism and America : $b Essays on the outlook of modern civilisation",
+      "author": "Foerster, Norman",
+      "language": "en",
+      "subjects": [
+        "Philosophy, Modern",
+        "Literature -- Philosophy",
+        "Humanism",
+        "United States -- Civilization -- 20th century",
+        "B"
+      ],
+      "word_count": 94290,
+      "raw_path": "data/raw/78119.txt",
+      "ingested_at": "2026-12-06T13:06:53.436723+00:00",
+      "stripped_path": "data/raw/78119_stripped.txt"
+    },
+    "78025": {
+      "id": 78025,
+      "title": "Main currents in American thought : $b An interpretation of American literature from the beginnings to 1920",
+      "author": "Parrington, Vernon Louis",
+      "language": "en",
+      "subjects": [
+        "United States -- Politics and government",
+        "United States -- Civilization",
+        "American literature -- History and criticism",
+        "Philosophy, American",
+        "United States -- Religion",
+        "United States -- Intellectual life",
+        "PS"
+      ],
+      "word_count": 550854,
+      "raw_path": "data/raw/78025.txt",
+      "ingested_at": "2026-12-06T13:07:08.201136+00:00",
+      "stripped_path": "data/raw/78025_stripped.txt"
+    },
+    "78022": {
+      "id": 78022,
+      "title": "Præraphaelite diaries and letters",
+      "author": "Rossetti, William Michael",
+      "language": "en",
+      "subjects": [
+        "Rossetti, Dante Gabriel, 1828-1882",
+        "Pre-Raphaelitism -- Great Britain",
+        "Brown, Ford Madox, 1821-1893",
+        "Pre-Raphaelites -- Great Britain -- Diaries",
+        "Pre-Raphaelites -- Great Britain -- Correspondence",
+        "ND"
+      ],
+      "word_count": 74571,
+      "raw_path": "data/raw/78022.txt",
+      "ingested_at": "2026-12-06T13:07:12.853316+00:00",
+      "stripped_path": "data/raw/78022_stripped.txt"
+    },
+    "78013": {
+      "id": 78013,
+      "title": "Arrian on coursing : $b the Cynegeticus of the younger Xenophon, translated from the Greek, with classical and practical annotations, and a brief sketch of the life and writings of the author. To which is added an appendix, containing some account of the Canes Venatici of classical antiquity",
+      "author": "Arrian",
+      "language": "en",
+      "subjects": [
+        "Hunting",
+        "Coursing",
+        "SK"
+      ],
+      "word_count": 111541,
+      "raw_path": "data/raw/78013.txt",
+      "ingested_at": "2026-12-06T13:07:17.445863+00:00",
+      "stripped_path": "data/raw/78013_stripped.txt"
+    },
+    "78124": {
+      "id": 78124,
+      "title": "1066 and all that : $b A memorable history of England, comprising all the parts you can remember, including 103 good things, 5 bad kings and 2 genuine dates",
+      "author": "Sellar, Walter Carruthers",
+      "language": "en",
+      "subjects": [
+        "Great Britain -- History -- Humor",
+        "English wit and humor -- 20th century",
+        "DA"
+      ],
+      "word_count": 21621,
+      "raw_path": "data/raw/78124.txt",
+      "ingested_at": "2026-12-06T13:07:18.651264+00:00",
+      "stripped_path": "data/raw/78124_stripped.txt"
+    },
+    "78047": {
+      "id": 78047,
+      "title": "The dogaressas of Venice (the wives of the doges)",
+      "author": "Staley, Edgcumbe",
+      "language": "en",
+      "subjects": [
+        "Venice (Italy) -- Social life and customs",
+        "Venice (Italy) -- Dogaressas",
+        "DG"
+      ],
+      "word_count": 93804,
+      "raw_path": "data/raw/78047.txt",
+      "ingested_at": "2026-12-06T13:07:23.677442+00:00",
+      "stripped_path": "data/raw/78047_stripped.txt"
+    },
+    "78029": {
+      "id": 78029,
+      "title": "The dangerous game",
+      "author": "Le Queux, William",
+      "language": "en",
+      "subjects": [
+        "Detective and mystery stories",
+        "English fiction -- 19th century",
+        "Spy stories",
+        "PR"
+      ],
+      "word_count": 71374,
+      "raw_path": "data/raw/78029.txt",
+      "ingested_at": "2026-12-06T13:07:25.954837+00:00",
+      "stripped_path": "data/raw/78029_stripped.txt"
+    },
+    "78011": {
+      "id": 78011,
+      "title": "Three sevens : $b A detective story",
+      "author": "Sheehan, Perley Poore",
+      "language": "en",
+      "subjects": [
+        "Detective and mystery stories",
+        "Escapes -- Fiction",
+        "Escaped prisoners -- Fiction",
+        "Thrillers (Fiction)",
+        "PS"
+      ],
+      "word_count": 65405,
+      "raw_path": "data/raw/78011.txt",
+      "ingested_at": "2026-12-06T13:07:28.097879+00:00",
+      "stripped_path": "data/raw/78011_stripped.txt"
+    },
+    "78039": {
+      "id": 78039,
+      "title": "Boston : $b a novel",
+      "author": "Sinclair, Upton",
+      "language": "en",
+      "subjects": [
+        "Historical fiction",
+        "Legal stories",
+        "Sacco, Nicola, 1891-1927 -- Fiction",
+        "Vanzetti, Bartolomeo, 1888-1927 -- Fiction",
+        "Sacco-Vanzetti Trial, Dedham, Mass., 1921 -- Fiction",
+        "PS"
+      ],
+      "word_count": 291474,
+      "raw_path": "data/raw/78039.txt",
+      "ingested_at": "2026-12-06T13:07:35.267374+00:00",
+      "stripped_path": "data/raw/78039_stripped.txt"
+    },
+    "78053": {
+      "id": 78053,
+      "title": "Field Artillery Training. 1914",
+      "author": "Great Britain. War Office",
+      "language": "en",
+      "subjects": [
+        "Great Britain. Army. Royal Field Artillery",
+        "UF"
+      ],
+      "word_count": 118709,
+      "raw_path": "data/raw/78053.txt",
+      "ingested_at": "2026-12-06T13:07:38.155606+00:00",
+      "stripped_path": "data/raw/78053_stripped.txt"
+    },
+    "78020": {
+      "id": 78020,
+      "title": "The cruise of the Nona : $b The story of a cruise from Holyhead to the Wash, with reflections and judgments on life and letters, men and manners",
+      "author": "Belloc, Hilaire",
+      "language": "en",
+      "subjects": [
+        "England -- Description and travel",
+        "Nona (Cutter)",
+        "PR"
+      ],
+      "word_count": 112084,
+      "raw_path": "data/raw/78020.txt",
+      "ingested_at": "2026-12-06T13:07:56.438304+00:00",
+      "stripped_path": "data/raw/78020_stripped.txt"
+    },
+    "78077": {
+      "id": 78077,
+      "title": "Cartels : $b challenge to a free world",
+      "author": "Berge, Wendell",
+      "language": "en",
+      "subjects": [
+        "Trusts, Industrial",
+        "Monopolies",
+        "Restraint of trade",
+        "HD"
+      ],
+      "word_count": 78056,
+      "raw_path": "data/raw/78077.txt",
+      "ingested_at": "2026-12-06T13:07:58.549128+00:00",
+      "stripped_path": "data/raw/78077_stripped.txt"
+    },
+    "78044": {
+      "id": 78044,
+      "title": "Claribel : $b or, Rest at last",
+      "author": "Guernsey, Lucy Ellen",
+      "language": "en",
+      "subjects": [
+        "Christian life -- Juvenile fiction",
+        "Conduct of life -- Juvenile fiction",
+        "Schools -- Juvenile fiction",
+        "Sunday school literature",
+        "Teenage girls -- Juvenile fiction",
+        "People with disabilities -- Juvenile fiction",
+        "PZ"
+      ],
+      "word_count": 27947,
+      "raw_path": "data/raw/78044.txt",
+      "ingested_at": "2026-12-06T13:07:59.658429+00:00",
+      "stripped_path": "data/raw/78044_stripped.txt"
+    },
+    "78090": {
+      "id": 78090,
+      "title": "Blackwood's Edinburgh magazine, volume 456, no. 10, October 1853",
+      "author": "Various",
+      "language": "en",
+      "subjects": [
+        "Scotland -- Periodicals",
+        "England -- Periodicals",
+        "AP"
+      ],
+      "word_count": 88260,
+      "raw_path": "data/raw/78090.txt",
+      "ingested_at": "2026-12-06T13:08:02.311371+00:00",
+      "stripped_path": "data/raw/78090_stripped.txt"
+    },
+    "78092": {
+      "id": 78092,
+      "title": "Records of Captain Clapperton's last expedition to Africa, Vol. 2 (of 2)",
+      "author": "Lander, Richard",
+      "language": "en",
+      "subjects": [
+        "Sudan (Region) -- Description and travel",
+        "Clapperton, Hugh, 1788-1827",
+        "DT"
+      ],
+      "word_count": 53521,
+      "raw_path": "data/raw/78092.txt",
+      "ingested_at": "2026-12-06T13:08:04.189884+00:00",
+      "stripped_path": "data/raw/78092_stripped.txt"
+    },
+    "78087": {
+      "id": 78087,
+      "title": "The black pearl",
+      "author": "Lion, Marie",
+      "language": "en",
+      "subjects": [
+        "Young women -- Fiction",
+        "Man-woman relationships -- Fiction",
+        "Theosophy -- Fiction",
+        "French -- Australia -- Fiction",
+        "PR"
+      ],
+      "word_count": 36797,
+      "raw_path": "data/raw/78087.txt",
+      "ingested_at": "2026-12-06T13:08:05.961984+00:00",
+      "stripped_path": "data/raw/78087_stripped.txt"
+    },
+    "78078": {
+      "id": 78078,
+      "title": "The adventures of an ensign",
+      "author": "Williams, Valentine",
+      "language": "en",
+      "subjects": [
+        "World War, 1914-1918 -- Personal narratives, British",
+        "Somme, 1st Battle of the, France, 1916",
+        "D501"
+      ],
+      "word_count": 52962,
+      "raw_path": "data/raw/78078.txt",
+      "ingested_at": "2026-12-06T13:08:08.265929+00:00",
+      "stripped_path": "data/raw/78078_stripped.txt"
+    },
+    "78046": {
+      "id": 78046,
+      "title": "Joan and Co.",
+      "author": "Bartlett, Frederick Orin",
+      "language": "en",
+      "subjects": [
+        "New York (N.Y.) -- Fiction",
+        "Mate selection -- Fiction",
+        "Children of the rich -- Fiction",
+        "Rich people -- Fiction",
+        "Social classes -- Fiction",
+        "Man-woman relationships -- Fiction",
+        "Inventors -- Fiction",
+        "Business enterprises -- Fiction",
+        "PS"
+      ],
+      "word_count": 80716,
+      "raw_path": "data/raw/78046.txt",
+      "ingested_at": "2026-12-06T13:08:10.757757+00:00",
+      "stripped_path": "data/raw/78046_stripped.txt"
+    },
+    "78107": {
+      "id": 78107,
+      "title": "Body-build and its inheritance",
+      "author": "Davenport, Charles Benedict",
+      "language": "en",
+      "subjects": [
+        "Heredity",
+        "Human anatomy",
+        "QH"
+      ],
+      "word_count": 97988,
+      "raw_path": "data/raw/78107.txt",
+      "ingested_at": "2026-12-06T13:08:12.860967+00:00",
+      "stripped_path": "data/raw/78107_stripped.txt"
+    },
+    "78028": {
+      "id": 78028,
+      "title": "The loot of the Lazy A",
+      "author": "Tuttle, W. C. (Wilbur C.)",
+      "language": "en",
+      "subjects": [
+        "Western stories",
+        "Vendetta -- Fiction",
+        "Ranches -- Fiction",
+        "PS"
+      ],
+      "word_count": 34471,
+      "raw_path": "data/raw/78028.txt",
+      "ingested_at": "2026-12-06T13:08:15.274856+00:00",
+      "stripped_path": "data/raw/78028_stripped.txt"
+    },
+    "78040": {
+      "id": 78040,
+      "title": "Kate Mulhall : $b A romance of the Oregon Trail",
+      "author": "Meeker, Ezra",
+      "language": "en",
+      "subjects": [
+        "Western stories",
+        "Women pioneers -- Fiction",
+        "Oregon National Historic Trail -- Fiction",
+        "PS"
+      ],
+      "word_count": 77413,
+      "raw_path": "data/raw/78040.txt",
+      "ingested_at": "2026-12-06T13:08:17.372917+00:00",
+      "stripped_path": "data/raw/78040_stripped.txt"
+    },
+    "78104": {
+      "id": 78104,
+      "title": "An historical account of all the voyages round the world, performed by English navigators, vol. 4 of 4 : $b Including those lately undertaken by order of His present Majesty. The whole faithfully extracted from the journals of the voyagers",
+      "author": "Henry, David",
+      "language": "en",
+      "subjects": [
+        "Voyages around the world -- Early works to 1800",
+        "G"
+      ],
+      "word_count": 113161,
+      "raw_path": "data/raw/78104.txt",
+      "ingested_at": "2026-12-06T13:08:21.605085+00:00",
+      "stripped_path": "data/raw/78104_stripped.txt"
+    },
+    "78075": {
+      "id": 78075,
+      "title": "The eclipse of Russia",
+      "author": "Dillon, Emile Joseph",
+      "language": "en",
+      "subjects": [
+        "Russia -- Politics and government -- 1894-1917",
+        "Soviet Union -- Foreign relations",
+        "DK"
+      ],
+      "word_count": 153280,
+      "raw_path": "data/raw/78075.txt",
+      "ingested_at": "2026-12-06T13:08:25.560758+00:00",
+      "stripped_path": "data/raw/78075_stripped.txt"
+    },
+    "78005": {
+      "id": 78005,
+      "title": "The Green Dolphin",
+      "author": "Bassett, Sara Ware",
+      "language": "en",
+      "subjects": [
+        "Family-owned business enterprises -- Fiction",
+        "New England -- Social life and customs -- Fiction",
+        "Manners and customs -- Fiction",
+        "Man-woman relationships -- Fiction",
+        "Husband and wife -- Fiction",
+        "Tearooms -- Fiction",
+        "PS"
+      ],
+      "word_count": 64018,
+      "raw_path": "data/raw/78005.txt",
+      "ingested_at": "2026-12-06T13:08:27.182338+00:00",
+      "stripped_path": "data/raw/78005_stripped.txt"
+    },
+    "78117": {
+      "id": 78117,
+      "title": "Democracy—false or true? : $b A prologue and a dream",
+      "author": "Richmond, W. B. (William Blake), Sir",
+      "language": "en",
+      "subjects": [
+        "Great Britain -- Social conditions",
+        "Labor -- Great Britain",
+        "HN"
+      ],
+      "word_count": 56797,
+      "raw_path": "data/raw/78117.txt",
+      "ingested_at": "2026-12-06T13:08:28.969336+00:00",
+      "stripped_path": "data/raw/78117_stripped.txt"
+    },
+    "78095": {
+      "id": 78095,
+      "title": "Great rivers of the world : $b as seen and described by famous writers",
+      "author": "Singleton, Esther",
+      "language": "en",
+      "subjects": [
+        "Rivers",
+        "GB"
+      ],
+      "word_count": 99541,
+      "raw_path": "data/raw/78095.txt",
+      "ingested_at": "2026-12-06T13:08:31.768390+00:00",
+      "stripped_path": "data/raw/78095_stripped.txt"
+    },
+    "78083": {
+      "id": 78083,
+      "title": "Fawn in the wood",
+      "author": "Unknown",
+      "language": "en",
+      "subjects": [
+        "Fairy tales",
+        "PZ"
+      ],
+      "word_count": 2360,
+      "raw_path": "data/raw/78083.txt",
+      "ingested_at": "2026-12-06T13:08:35.371852+00:00",
+      "stripped_path": "data/raw/78083_stripped.txt"
+    },
+    "78111": {
+      "id": 78111,
+      "title": "How they loved him, Vol. 2 (of 3) : $b A novel",
+      "author": "Marryat, Florence",
+      "language": "en",
+      "subjects": [
+        "English fiction -- 19th century",
+        "PR"
+      ],
+      "word_count": 51671,
+      "raw_path": "data/raw/78111.txt",
+      "ingested_at": "2026-12-06T13:08:37.916749+00:00",
+      "stripped_path": "data/raw/78111_stripped.txt"
+    },
+    "78004": {
+      "id": 78004,
+      "title": "An historical account of all the voyages round the world, performed by English navigators, vol. 2 of 4 : $b Including those lately undertaken by order of His present Majesty. The whole faithfully extracted from the journals of the voyagers",
+      "author": "Henry, David",
+      "language": "en",
+      "subjects": [
+        "Voyages around the world -- Early works to 1800",
+        "G"
+      ],
+      "word_count": 114110,
+      "raw_path": "data/raw/78004.txt",
+      "ingested_at": "2026-12-06T13:08:42.341484+00:00",
+      "stripped_path": "data/raw/78004_stripped.txt"
+    },
+    "78019": {
+      "id": 78019,
+      "title": "An historical account of all the voyages round the world, performed by English navigators, vol. 3 of 4 : $b Including those lately undertaken by order of His present Majesty. The whole faithfully extracted from the journals of the voyagers",
+      "author": "Henry, David",
+      "language": "en",
+      "subjects": [
+        "Voyages around the world -- Early works to 1800",
+        "G"
+      ],
+      "word_count": 114044,
+      "raw_path": "data/raw/78019.txt",
+      "ingested_at": "2026-12-06T13:08:46.265476+00:00",
+      "stripped_path": "data/raw/78019_stripped.txt"
+    },
+    "78103": {
+      "id": 78103,
+      "title": "The trouble at Pinelands : $b A detective story",
+      "author": "Poate, Ernest M.",
+      "language": "en",
+      "subjects": [
+        "Distilling, Illicit -- Fiction",
+        "Detective and mystery stories",
+        "Murder -- Investigation -- Fiction",
+        "North Carolina -- Fiction",
+        "PS"
+      ],
+      "word_count": 74171,
+      "raw_path": "data/raw/78103.txt",
+      "ingested_at": "2026-12-06T13:08:48.399381+00:00",
+      "stripped_path": "data/raw/78103_stripped.txt"
+    },
+    "78106": {
+      "id": 78106,
+      "title": "Things near & far",
+      "author": "Machen, Arthur",
+      "language": "en",
+      "subjects": [
+        "Authors, English -- 20th century -- Biography",
+        "Machen, Arthur, 1863-1947",
+        "Autobiography",
+        "Authors, Welsh -- 20th century -- Biography",
+        "Fantasy fiction -- Authorship",
+        "Horror tales -- Authorship",
+        "PR"
+      ],
+      "word_count": 46711,
+      "raw_path": "data/raw/78106.txt",
+      "ingested_at": "2026-12-06T13:08:50.982222+00:00",
+      "stripped_path": "data/raw/78106_stripped.txt"
+    },
+    "78032": {
+      "id": 78032,
+      "title": "Twelve years in the army : $b or, The incidents of a soldier's life",
+      "author": "Gollan, John G.",
+      "language": "en",
+      "subjects": [
+        "Great Britain. Army. Queen's Own Cameron Highlanders",
+        "UA"
+      ],
+      "word_count": 25125,
+      "raw_path": "data/raw/78032.txt",
+      "ingested_at": "2026-12-06T13:08:52.548304+00:00",
+      "stripped_path": "data/raw/78032_stripped.txt"
+    },
+    "78012": {
+      "id": 78012,
+      "title": "Success",
+      "author": "Silberrad, Una L.",
+      "language": "en",
+      "subjects": [
+        "Engineers -- Fiction",
+        "Inventors -- Fiction",
+        "England -- Social life and customs -- 20th century -- Fiction",
+        "PR"
+      ],
+      "word_count": 96231,
+      "raw_path": "data/raw/78012.txt",
+      "ingested_at": "2026-12-06T13:08:55.729980+00:00",
+      "stripped_path": "data/raw/78012_stripped.txt"
+    },
+    "78015": {
+      "id": 78015,
+      "title": "Khartoum, and the Blue and White Niles, Vol. 2 (of 2)",
+      "author": "Melly, George",
+      "language": "en",
+      "subjects": [
+        "Nile River",
+        "Sudan -- Description and travel",
+        "Egypt -- Description and travel",
+        "DT"
+      ],
+      "word_count": 42586,
+      "raw_path": "data/raw/78015.txt",
+      "ingested_at": "2026-12-06T13:08:58.198915+00:00",
+      "stripped_path": "data/raw/78015_stripped.txt"
+    },
+    "78094": {
+      "id": 78094,
+      "title": "The haunting hand",
+      "author": "Roberts, Walter Adolphe",
+      "language": "en",
+      "subjects": [
+        "Detective and mystery stories",
+        "Young women -- Fiction",
+        "Man-woman relationships -- Fiction",
+        "Motion picture industry -- Fiction",
+        "Thrillers (Fiction)",
+        "Astoria (New York, N.Y.) -- Fiction",
+        "PS"
+      ],
+      "word_count": 58614,
+      "raw_path": "data/raw/78094.txt",
+      "ingested_at": "2026-12-06T13:09:00.998925+00:00",
+      "stripped_path": "data/raw/78094_stripped.txt"
+    },
+    "78024": {
+      "id": 78024,
+      "title": "The woman of Andros",
+      "author": "Wilder, Thornton",
+      "language": "en",
+      "subjects": [
+        "Historical fiction",
+        "Man-woman relationships -- Fiction",
+        "Courtesans -- Fiction",
+        "Shepherds -- Fiction",
+        "Greece -- Social life and customs -- Fiction",
+        "PS"
+      ],
+      "word_count": 22158,
+      "raw_path": "data/raw/78024.txt",
+      "ingested_at": "2026-12-06T13:09:02.601542+00:00",
+      "stripped_path": "data/raw/78024_stripped.txt"
+    },
+    "78010": {
+      "id": 78010,
+      "title": "The unknown seven : $b A detective story",
+      "author": "Landon, Herman",
+      "language": "en",
+      "subjects": [
+        "New York (N.Y.) -- Fiction",
+        "Detective and mystery stories",
+        "Private investigators -- Fiction",
+        "Secret societies -- Fiction",
+        "PS"
+      ],
+      "word_count": 79117,
+      "raw_path": "data/raw/78010.txt",
+      "ingested_at": "2026-12-06T13:09:05.348265+00:00",
+      "stripped_path": "data/raw/78010_stripped.txt"
+    },
+    "78060": {
+      "id": 78060,
+      "title": "A young man's story",
+      "author": "Doudney, Sarah",
+      "language": "en",
+      "subjects": [
+        "Short stories",
+        "Supernatural -- Fiction",
+        "Man-woman relationships -- Fiction",
+        "England -- Juvenile fiction",
+        "Betrothal -- Juvenile fiction",
+        "PZ"
+      ],
+      "word_count": 5942,
+      "raw_path": "data/raw/78060.txt",
+      "ingested_at": "2026-12-06T13:09:06.070767+00:00",
+      "stripped_path": "data/raw/78060_stripped.txt"
+    },
+    "78043": {
+      "id": 78043,
+      "title": "Bushy : $b a romance founded on fact",
+      "author": "Alden, Cynthia May Westover",
+      "language": "en",
+      "subjects": [
+        "Historical fiction",
+        "Fathers and daughters -- Fiction",
+        "Girls -- Fiction",
+        "Miners -- Fiction",
+        "Frontier and pioneer life -- Rocky Mountains -- Fiction",
+        "PS"
+      ],
+      "word_count": 71555,
+      "raw_path": "data/raw/78043.txt",
+      "ingested_at": "2026-12-06T13:09:08.389888+00:00",
+      "stripped_path": "data/raw/78043_stripped.txt"
+    },
+    "78114": {
+      "id": 78114,
+      "title": "Miniatures of French history",
+      "author": "Belloc, Hilaire",
+      "language": "en",
+      "subjects": [
+        "France -- History",
+        "DC"
+      ],
+      "word_count": 62505,
+      "raw_path": "data/raw/78114.txt",
+      "ingested_at": "2026-12-06T13:09:12.039643+00:00",
+      "stripped_path": "data/raw/78114_stripped.txt"
+    },
+    "78076": {
+      "id": 78076,
+      "title": "Robert Frost : $b A study in sensibility and good sense",
+      "author": "Munson, Gorham Bert",
+      "language": "en",
+      "subjects": [
+        "Poets, American -- 20th century -- Biography",
+        "Frost, Robert, 1874-1963",
+        "PS"
+      ],
+      "word_count": 25036,
+      "raw_path": "data/raw/78076.txt",
+      "ingested_at": "2026-12-06T13:09:13.172138+00:00",
+      "stripped_path": "data/raw/78076_stripped.txt"
+    },
+    "78048": {
+      "id": 78048,
+      "title": "Sandhills sketches",
+      "author": "Haynes, Williams",
+      "language": "en",
+      "subjects": [
+        "North Carolina -- Description and travel",
+        "F206"
+      ],
+      "word_count": 17435,
+      "raw_path": "data/raw/78048.txt",
+      "ingested_at": "2026-12-06T13:09:14.075461+00:00",
+      "stripped_path": "data/raw/78048_stripped.txt"
+    },
+    "78091": {
+      "id": 78091,
+      "title": "Records of Captain Clapperton's last expedition to Africa, Vol. 1 (of 2)",
+      "author": "Lander, Richard",
+      "language": "en",
+      "subjects": [
+        "Sudan (Region) -- Description and travel",
+        "Clapperton, Hugh, 1788-1827",
+        "DT"
+      ],
+      "word_count": 59762,
+      "raw_path": "data/raw/78091.txt",
+      "ingested_at": "2026-12-06T13:09:16.476052+00:00",
+      "stripped_path": "data/raw/78091_stripped.txt"
+    },
+    "78109": {
+      "id": 78109,
+      "title": "Grateful Peter's new year's gift",
+      "author": "Lamb, Ruth",
+      "language": "en",
+      "subjects": [
+        "Christian life -- Juvenile fiction",
+        "Orphans -- Juvenile fiction",
+        "Kindness -- Juvenile fiction",
+        "Poverty -- Juvenile fiction",
+        "Charity -- Juvenile fiction",
+        "Almshouses -- Juvenile fiction",
+        "PZ"
+      ],
+      "word_count": 10217,
+      "raw_path": "data/raw/78109.txt",
+      "ingested_at": "2026-12-06T13:09:17.417371+00:00",
+      "stripped_path": "data/raw/78109_stripped.txt"
+    },
+    "78031": {
+      "id": 78031,
+      "title": "How they loved him, Vol. 1 (of 3) : $b A novel",
+      "author": "Marryat, Florence",
+      "language": "en",
+      "subjects": [
+        "English fiction -- 19th century",
+        "PR"
+      ],
+      "word_count": 49517,
+      "raw_path": "data/raw/78031.txt",
+      "ingested_at": "2026-12-06T13:09:19.222479+00:00",
+      "stripped_path": "data/raw/78031_stripped.txt"
+    },
+    "78082": {
+      "id": 78082,
+      "title": "The yellow book, an illustrated quarterly. Vol. 3, October, 1894",
+      "author": "Harland, Henry",
+      "language": "en",
+      "subjects": [
+        "Literature, Modern -- 19th century -- Periodicals",
+        "Great Britain -- Periodicals",
+        "English literature -- 19th century -- Periodicals",
+        "AP"
+      ],
+      "word_count": 67372,
+      "raw_path": "data/raw/78082.txt",
+      "ingested_at": "2026-12-06T13:09:21.554875+00:00",
+      "stripped_path": "data/raw/78082_stripped.txt"
+    },
+    "78085": {
+      "id": 78085,
+      "title": "The Catholic Church and history",
+      "author": "Belloc, Hilaire",
+      "language": "en",
+      "subjects": [
+        "Catholic Church -- Controversial literature",
+        "Catholic Church -- Doctrines",
+        "Catholic Church -- History",
+        "BX"
+      ],
+      "word_count": 21037,
+      "raw_path": "data/raw/78085.txt",
+      "ingested_at": "2026-12-06T13:09:25.796857+00:00",
+      "stripped_path": "data/raw/78085_stripped.txt"
+    },
+    "78067": {
+      "id": 78067,
+      "title": "Joe Strong and his wings of steel : $b or, A young acrobat in the clouds",
+      "author": "Barnum, Vance",
+      "language": "en",
+      "subjects": [
+        "Circus performers -- Juvenile fiction",
+        "Flying-machines -- Juvenile fiction",
+        "PZ"
+      ],
+      "word_count": 47447,
+      "raw_path": "data/raw/78067.txt",
+      "ingested_at": "2026-12-06T13:09:27.657940+00:00",
+      "stripped_path": "data/raw/78067_stripped.txt"
+    },
+    "78108": {
+      "id": 78108,
+      "title": "The bitter tea of General Yen",
+      "author": "Stone, Grace Zaring",
+      "language": "en",
+      "subjects": [
+        "Missionaries, Medical -- Fiction",
+        "China -- History -- 20th century -- Fiction",
+        "PS"
+      ],
+      "word_count": 60289,
+      "raw_path": "data/raw/78108.txt",
+      "ingested_at": "2026-12-06T13:09:29.797428+00:00",
+      "stripped_path": "data/raw/78108_stripped.txt"
+    },
+    "78127": {
+      "id": 78127,
+      "title": "The golden journey of Mr. Paradyne",
+      "author": "Locke, William John",
+      "language": "en",
+      "subjects": [
+        "Voyages and travels -- Fiction",
+        "Runaway husbands -- Fiction",
+        "Middle-aged men -- Fiction",
+        "Lawyers -- Fiction",
+        "PR"
+      ],
+      "word_count": 9204,
+      "raw_path": "data/raw/78127.txt",
+      "ingested_at": "2026-12-06T13:09:30.858979+00:00",
+      "stripped_path": "data/raw/78127_stripped.txt"
+    },
+    "78014": {
+      "id": 78014,
+      "title": "Khartoum, and the Blue and White Niles, Vol. 1 (of 2)",
+      "author": "Melly, George",
+      "language": "en",
+      "subjects": [
+        "Nile River",
+        "Sudan -- Description and travel",
+        "Egypt -- Description and travel",
+        "DT"
+      ],
+      "word_count": 46883,
+      "raw_path": "data/raw/78014.txt",
+      "ingested_at": "2026-12-06T13:09:32.663115+00:00",
+      "stripped_path": "data/raw/78014_stripped.txt"
+    },
+    "78110": {
+      "id": 78110,
+      "title": "Verses",
+      "author": "Jacob, Violet",
+      "language": "en",
+      "subjects": [
+        "English poetry -- Scottish authors",
+        "PR"
+      ],
+      "word_count": 10200,
+      "raw_path": "data/raw/78110.txt",
+      "ingested_at": "2026-12-06T13:09:33.613767+00:00",
+      "stripped_path": "data/raw/78110_stripped.txt"
+    },
+    "78051": {
+      "id": 78051,
+      "title": "Borrowed feathers",
+      "author": "Lamb, Ruth",
+      "language": "en",
+      "subjects": [
+        "Short stories",
+        "Love stories",
+        "Young women -- Juvenile fiction",
+        "Rings -- Juvenile fiction",
+        "PZ"
+      ],
+      "word_count": 8449,
+      "raw_path": "data/raw/78051.txt",
+      "ingested_at": "2026-12-06T13:09:36.311819+00:00",
+      "stripped_path": "data/raw/78051_stripped.txt"
+    },
+    "78073": {
+      "id": 78073,
+      "title": "The winner and new...",
+      "author": "Melchior, Ib",
+      "language": "en",
+      "subjects": [
+        "Science fiction",
+        "Short stories",
+        "Television game shows -- Fiction",
+        "PS"
+      ],
+      "word_count": 1830,
+      "raw_path": "data/raw/78073.txt",
+      "ingested_at": "2026-12-06T13:09:37.044714+00:00",
+      "stripped_path": "data/raw/78073_stripped.txt"
+    },
+    "78023": {
+      "id": 78023,
+      "title": "Ash-Wednesday",
+      "author": "Eliot, T. S. (Thomas Stearns)",
+      "language": "en",
+      "subjects": [
+        "Poetry",
+        "PS"
+      ],
+      "word_count": 1691,
+      "raw_path": "data/raw/78023.txt",
+      "ingested_at": "2026-12-06T13:09:37.625469+00:00",
+      "stripped_path": "data/raw/78023_stripped.txt"
+    },
+    "78088": {
+      "id": 78088,
+      "title": "The hand of God",
+      "author": "Leinster, Murray",
+      "language": "en",
+      "subjects": [
+        "Short stories",
+        "Western stories",
+        "Murder -- Fiction",
+        "Sheriffs -- Fiction",
+        "PS"
+      ],
+      "word_count": 5376,
+      "raw_path": "data/raw/78088.txt",
+      "ingested_at": "2026-12-06T13:09:38.962572+00:00",
+      "stripped_path": "data/raw/78088_stripped.txt"
+    },
+    "78099": {
+      "id": 78099,
+      "title": "Household words, No. 2, April 6, 1850 : $b A weekly journal",
+      "author": "Dickens, Charles",
+      "language": "en",
+      "subjects": [
+        "English literature -- Periodicals",
+        "AP"
+      ],
+      "word_count": 24357,
+      "raw_path": "data/raw/78099.txt",
+      "ingested_at": "2026-12-06T13:09:40.689499+00:00",
+      "stripped_path": "data/raw/78099_stripped.txt"
+    },
+    "78066": {
+      "id": 78066,
+      "title": "How to write Little Blue Books",
+      "author": "Smith, Lloyd E. (Lloyd Edwin)",
+      "language": "en",
+      "subjects": [
+        "Books and reading",
+        "Authorship -- Handbooks, manuals, etc.",
+        "Publishers and publishing -- United States",
+        "Little blue book",
+        "PN",
+        "Z"
+      ],
+      "word_count": 7600,
+      "raw_path": "data/raw/78066.txt",
+      "ingested_at": "2026-12-06T13:09:42.159931+00:00",
+      "stripped_path": "data/raw/78066_stripped.txt"
+    },
+    "78045": {
+      "id": 78045,
+      "title": "The happiness of Hazelbrook",
+      "author": "O'Brien, Charlotte Grace",
+      "language": "en",
+      "subjects": [
+        "Christian life -- Juvenile fiction",
+        "Conduct of life -- Juvenile fiction",
+        "England -- Juvenile fiction",
+        "PZ"
+      ],
+      "word_count": 16425,
+      "raw_path": "data/raw/78045.txt",
+      "ingested_at": "2026-12-06T13:09:46.959440+00:00",
+      "stripped_path": "data/raw/78045_stripped.txt"
+    },
+    "78055": {
+      "id": 78055,
+      "title": "The white rain came",
+      "author": "Merwin, Sam, Jr.",
+      "language": "en",
+      "subjects": [
+        "Science fiction",
+        "Mars (Planet) -- Fiction",
+        "Telepathy -- Fiction",
+        "Spouses -- Fiction",
+        "Callisto (Satellite) -- Fiction",
+        "PS"
+      ],
+      "word_count": 16516,
+      "raw_path": "data/raw/78055.txt",
+      "ingested_at": "2026-12-06T13:09:48.220318+00:00",
+      "stripped_path": "data/raw/78055_stripped.txt"
+    },
+    "78115": {
+      "id": 78115,
+      "title": "The story of Nelson",
+      "author": "Sellar, Edmund Francis",
+      "language": "en",
+      "subjects": [
+        "Nelson, Horatio Nelson, Viscount, 1758-1805",
+        "Admirals -- Great Britain -- Biography",
+        "Great Britain. Royal Navy -- Biography",
+        "DA"
+      ],
+      "word_count": 21980,
+      "raw_path": "data/raw/78115.txt",
+      "ingested_at": "2026-12-06T13:09:49.267742+00:00",
+      "stripped_path": "data/raw/78115_stripped.txt"
+    },
+    "78072": {
+      "id": 78072,
+      "title": "Preview",
+      "author": "Long, Frank Belknap",
+      "language": "en",
+      "subjects": [
+        "Science fiction",
+        "Short stories",
+        "Motion pictures -- Fiction",
+        "PS"
+      ],
+      "word_count": 793,
+      "raw_path": "data/raw/78072.txt",
+      "ingested_at": "2026-12-06T13:09:50.262903+00:00",
+      "stripped_path": "data/raw/78072_stripped.txt"
+    },
+    "78062": {
+      "id": 78062,
+      "title": "The flower and the leaf",
+      "author": "Chaucer, Geoffrey",
+      "language": "en",
+      "subjects": [
+        "English poetry -- Middle English, 1100-1500",
+        "PR"
+      ],
+      "word_count": 5359,
+      "raw_path": "data/raw/78062.txt",
+      "ingested_at": "2026-12-06T13:09:50.944798+00:00",
+      "stripped_path": "data/raw/78062_stripped.txt"
+    },
+    "78061": {
+      "id": 78061,
+      "title": "Household words, No. 26, September 21, 1850 : $b A weekly journal",
+      "author": "Dickens, Charles",
+      "language": "en",
+      "subjects": [
+        "English literature -- Periodicals",
+        "AP"
+      ],
+      "word_count": 19062,
+      "raw_path": "data/raw/78061.txt",
+      "ingested_at": "2026-12-06T13:09:51.950682+00:00",
+      "stripped_path": "data/raw/78061_stripped.txt"
+    },
+    "78057": {
+      "id": 78057,
+      "title": "The vidiot",
+      "author": "Melchior, Ib",
+      "language": "en",
+      "subjects": [
+        "Science fiction",
+        "Short stories",
+        "Inventions -- Fiction",
+        "Television programs -- Fiction",
+        "Cameras -- Fiction",
+        "PS"
+      ],
+      "word_count": 3444,
+      "raw_path": "data/raw/78057.txt",
+      "ingested_at": "2026-12-06T13:09:52.514451+00:00",
+      "stripped_path": "data/raw/78057_stripped.txt"
+    },
+    "78086": {
+      "id": 78086,
+      "title": "A municipal feud",
+      "author": "Haycox, Ernest",
+      "language": "en",
+      "subjects": [
+        "Short stories",
+        "Western stories",
+        "Male friendship -- Fiction",
+        "PS"
+      ],
+      "word_count": 7293,
+      "raw_path": "data/raw/78086.txt",
+      "ingested_at": "2026-12-06T13:09:53.297726+00:00",
+      "stripped_path": "data/raw/78086_stripped.txt"
+    },
+    "78035": {
+      "id": 78035,
+      "title": "The Old Lady flies",
+      "author": "Whitfield, Raoul",
+      "language": "en",
+      "subjects": [
+        "Short stories",
+        "Motion picture industry -- Fiction",
+        "Air pilots -- Fiction",
+        "Stunt flying -- Fiction",
+        "PS"
+      ],
+      "word_count": 5166,
+      "raw_path": "data/raw/78035.txt",
+      "ingested_at": "2026-12-06T13:10:02.425402+00:00",
+      "stripped_path": "data/raw/78035_stripped.txt"
+    },
+    "40521": {
+      "id": 40521,
+      "title": "An Etymological Dictionary of the Scottish Language&#13;\nin which the words are explained in their different senses, authorized by the names of the writers by whom they are used, or the titles of the works in which they occur, and deduced from their originals",
+      "author": "Jamieson, John",
+      "language": "en",
+      "subjects": [
+        "Scots language -- Etymology -- Dictionaries",
+        "PE"
+      ],
+      "word_count": 226896,
+      "raw_path": "data/raw/40521.txt",
+      "ingested_at": "2026-12-06T13:11:49.945236+00:00",
+      "stripped_path": "data/raw/40521_stripped.txt"
     }
   }
 }
